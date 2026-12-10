@@ -1,0 +1,58 @@
+/* ==========================================
+   DASHBOARD BOTTOM INFORMATION
+========================================== */
+
+.dashboard-bottom-panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+    padding: 23px 26px;
+    overflow: hidden;
+    border: 1px solid #e7f0e9;
+    border-radius: 15px;
+    background: linear-gradient(105deg, #ffffff, #f4faf5);
+}
+
+.dashboard-bottom-icon {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f5e9;
+    color: #198754;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.dashboard-bottom-content {
+    position: relative;
+    z-index: 1;
+}
+
+.dashboard-bottom-content h4 {
+    color: #244331;
+    font-size: 14px;
+    font-weight: 800;
+    margin: 0 0 6px;
+}
+
+.dashboard-bottom-content p {
+    max-width: 650px;
+    color: #839087;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.dashboard-bottom-decoration {
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(25, 135, 84, 0.06);
+    font-size: 75px;
+}

@@ -1,0 +1,86 @@
+/* ==========================================
+   RESPONSIVE DASHBOARD
+========================================== */
+
+@media (max-width: 991px) {
+    .dashboard-welcome {
+        padding: 30px;
+    }
+
+    .dashboard-welcome h2 {
+        font-size: 26px;
+    }
+
+    .dashboard-welcome-decoration {
+        width: 30%;
+    }
+
+    .dashboard-building-icon {
+        font-size: 95px;
+    }
+}
+
+@media (max-width: 767px) {
+    .dashboard-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-date {
+        width: 100%;
+    }
+
+    .dashboard-welcome {
+        min-height: auto;
+        padding: 27px 23px;
+    }
+
+    .dashboard-welcome h2 {
+        font-size: 23px;
+    }
+
+    .dashboard-welcome-content {
+        max-width: 100%;
+    }
+
+    .dashboard-welcome-decoration {
+        display: none;
+    }
+
+    .dashboard-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-stat-card {
+        min-height: 180px;
+    }
+
+    .dashboard-bottom-panel {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .dashboard-bottom-decoration {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-page-heading h1 {
+        font-size: 21px;
+    }
+
+    .dashboard-welcome h2 {
+        font-size: 21px;
+    }
+
+    .dashboard-welcome-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .dashboard-stat-content h2 {
+        font-size: 30px;
+    }
+}
