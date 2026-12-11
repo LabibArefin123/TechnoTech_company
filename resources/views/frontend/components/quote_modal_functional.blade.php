@@ -1,7 +1,6 @@
 <div class="modal fade" id="quoteModal" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered modal-xl">
         <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
-
             {{-- HEADER --}}
             <div class="p-4 text-white" style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e);">
                 <div class="d-flex justify-content-between align-items-center">
@@ -17,7 +16,6 @@
 
             {{-- BODY --}}
             <div class="p-4">
-
                 @if (session('success'))
                     <div class="alert alert-success text-center rounded-3">
                         {{ session('success') }}
@@ -28,12 +26,8 @@
                     @csrf
 
                     <div class="row g-4 align-items-stretch">
-
-                        {{-- LEFT SIDE --}}
                         <div class="col-lg-6">
-
                             <div class="card border-0 shadow-sm rounded-4 p-3 h-100">
-
                                 <h6 class="fw-bold mb-3 text-muted">
                                     👤 Your Information
                                 </h6>
@@ -66,18 +60,11 @@
 
                         </div>
 
-                        {{-- RIGHT SIDE --}}
                         <div class="col-lg-6">
-
                             <div class="card border-0 shadow-sm rounded-4 p-3 h-100 d-flex flex-column">
-
-                                {{-- HEADER ROW --}}
                                 <div class="d-flex justify-content-between align-items-center mb-2">
-                                    <h6 class="fw-bold mb-0 text-muted">
-                                        📝 Project Details
-                                    </h6>
+                                    <h6 class="fw-bold mb-0 text-muted">📝 Project Details  </h6>
 
-                                    {{-- TOOLBAR (RIGHT SIDE NOW) --}}
                                     <div class="d-flex gap-1 flex-wrap">
                                         <button type="button" class="btn btn-sm btn-outline-secondary"
                                             onclick="insertText('- ')">•</button>
@@ -95,10 +82,10 @@
                                     style="resize:none; min-height:260px;"
                                     placeholder="Write your project details here...
 
-- What you need
-- Budget range
-- Timeline
-- Special requirements"
+                                    - What you need
+                                    - Budget range
+                                    - Timeline
+                                    - Special requirements"
                                     oninput="updateCounter()"></textarea>
 
                                 {{-- COUNTER --}}
@@ -106,22 +93,16 @@
                                     <span id="wordCount">Words: 0</span>
                                     <span id="charCount">Characters: 0</span>
                                 </div>
-
                             </div>
-
                         </div>
-
                     </div>
 
-                    {{-- SUBMIT --}}
                     <div class="mt-4">
                         <button class="btn w-100 py-2 fw-semibold rounded-pill" style="background:#ff6b6b;color:white;">
                             <i class="fas fa-paper-plane me-1"></i> Submit Request
                         </button>
                     </div>
-
                 </form>
-
             </div>
         </div>
     </div>

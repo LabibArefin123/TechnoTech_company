@@ -6,12 +6,8 @@
     </div>
 
     <div class="offcanvas-body text-center px-4">
-
         <img src="{{ asset('uploads/images/welcome_page/quote/image_1.JPG') }}" class="img-fluid rounded mb-4">
-
-        <h3 class="fw-bold mb-3">
-            We Build Buildings and Great Constructive Homes
-        </h3>
+        <h3 class="fw-bold mb-3">We Build Buildings and Great Constructive Homes</h3>
 
         <p class="text-muted mb-4">
             We successfully cope with tasks of varying complexity,
@@ -32,8 +28,6 @@
                 Let’s Talk
             </span>
         </p>
-
     </div>
-
 </div>
 @include('frontend.components.quote_modal_functional')
