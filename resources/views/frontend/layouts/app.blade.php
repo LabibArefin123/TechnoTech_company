@@ -44,7 +44,15 @@
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/back_to_top/button.css') }}">
-
+    {{-- TOP BAR CSS START --}}
+    {{-- DESIGN 1 --}}
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/topbar/topbar-links.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/topbar/topbar-buttons.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/topbar/topbar-social.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/topbar/topbar-modal.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/topbar/topbar-effects.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/topbar/topbar-google-translate.css') }}">
+    {{-- TOP BAR CSS END --}}
     <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/setting_button/button.css') }}">
     {{--  About Section CSS Start --}}
     {{-- Design 1 --}}

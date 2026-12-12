@@ -2,16 +2,12 @@
 <div class="modal fade" id="contactModal" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content shadow-lg border-0 rounded-4">
-
-            <!-- HEADER -->
             <div class="modal-header border-0 pb-0">
                 <h5 class="modal-title fw-bold">Contact Information</h5>
                 <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
             </div>
 
-            <!-- BODY -->
             <div class="modal-body pt-2">
-
                 <div class="d-flex align-items-center gap-3 mb-3 p-3 rounded-3 bg-light">
                     <i class="fas fa-phone fa-lg text-success"></i>
                     <div>
@@ -31,7 +27,6 @@
                         </a>
                     </div>
                 </div>
-
             </div>
 
             <!-- FOOTER -->
@@ -40,7 +35,6 @@
                     Close
                 </button>
             </div>
-
         </div>
     </div>
 </div>
