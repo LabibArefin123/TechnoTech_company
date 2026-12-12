@@ -7,30 +7,3 @@
         <a href="https://labib.work/" class="text-decoration-none" target="_blank"><strong>Md. Labib Arefin</strong> </a>
     </div>
 </footer>
-
-<style>
-    .main-footer {
-        font-size: 14px;
-        color: #555;
-    }
-
-    .footer-left {
-        text-align: left;
-    }
-
-    .footer-right {
-        text-align: right;
-    }
-
-    @media (max-width: 768px) {
-        .main-footer {
-            flex-direction: column;
-            text-align: center;
-            gap: 5px;
-        }
-        .footer-left,
-        .footer-right {
-            text-align: center;
-        }
-    }
-</style>

@@ -135,6 +135,13 @@
         window.appSettings = @json($settings ?? null);
     </script>
     <!-- Google Translate -->
+    {{-- TOPBAR JS START --}}
+    {{-- TOPBAR JS DESIGN 2 --}}
+    <script src="{{ asset('js/frontend/custom_top_bar/top_bar_2.js') }}"></script>
+    {{-- TOPBAR JS DESIGN 3 --}}
+    <script src="{{ asset('js/frontend/custom_top_bar/top_bar_3.js') }}"></script>
+    {{-- TOPBAR JS END --}}
+
 </body>
 
 </html>
