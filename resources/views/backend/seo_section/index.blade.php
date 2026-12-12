@@ -2,172 +2,233 @@
 
 @section('title', 'SEO Settings')
 
+@section('adminlte_css')
+    <link rel="stylesheet" href="{{ asset('css/backend/seo_page/index_page/index_base.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/seo_page/index_page/index_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/seo_page/index_page/index_cards.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/seo_page/index_page/index_preview.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/seo_page/index_page/index_resp.css') }}">
+  
+@stop
+
 @section('content')
-    <div class="container-fluid">
-        <div class="row justify-content-center">
-            <div class="col-lg-12">
-                <div class="seo-card-wrapper">
 
-                    {{-- VIEW CARD --}}
-                    <div class="card shadow-sm seo-card" id="seoViewCard">
+<div class="container-fluid seo-page">
 
-                        <div class="card-header">
+    {{-- CONTENT HEADER --}}
+    <div class="seo-content-header">
 
-                            <h5 class="mb-0">
-                                <i class="fas fa-search me-2"></i>
-                                Current SEO Information
-                            </h5>
+        <div class="seo-header-left">
 
-                        </div>
-                        <div class="card-body">
-                            <div class="mb-3">
-                                <label class="fw-semibold">Meta Title</label>
-                                <p class="text-muted mb-0">
-                                    {{ $seo->meta_title ?? 'Not Set' }}
-                                </p>
-                            </div>
-                            <hr>
-                            <div class="mb-3">
-                                <label class="fw-semibold">Meta Description</label>
-                                <p class="text-muted mb-0">
-                                    {{ $seo->meta_description ?? 'Not Set' }}
-                                </p>
-                            </div>
-                            <hr>
-                            <div class="mb-3">
-                                <label class="fw-semibold">Meta Keywords</label>
-                                <p class="text-muted mb-0">
-                                    {{ $seo->meta_keywords ?? 'Not Set' }}
-                                </p>
-                            </div>
+            <div class="seo-header-icon">
+                <i class="fas fa-search"></i>
+            </div>
 
-                            <div class="mt-4">
-                                <button class="btn btn-warning" id="editSeoBtn">
-                                    <i class="fas fa-edit me-1"></i>
-                                    Edit SEO
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+            <div>
+                <h3 class="seo-header-title">SEO Settings</h3>
 
+                <p class="seo-header-description">
+                    Manage your website's search engine optimization information.
+                </p>
 
-                    {{-- EDIT CARD --}}
-                    <div class="card shadow-sm seo-card d-none" id="seoEditCard">
-                        <div class="card-header">
-                            <h5 class="mb-0">
-                                <i class="fas fa-pen me-2"></i>
-                                Update SEO Settings
-                            </h5>
-                        </div>
-
-                        <div class="card-body">
-                            <form action="{{ route('seo.update') }}" method="POST">
-                                @csrf
-                                <div class="mb-3">
-                                    <label class="form-label">Meta Title</label>
-                                    <input type="text" name="meta_title" class="form-control"
-                                        value="{{ $seo->meta_title ?? '' }}">
-                                </div>
-
-                                <div class="mb-3">
-                                    <label class="form-label">Meta Description</label>
-                                    <textarea name="meta_description" class="form-control" rows="3">{{ $seo->meta_description ?? '' }}</textarea>
-                                </div>
-
-                                <div class="mb-3">
-                                    <label class="form-label">Meta Keywords</label>
-                                    <input type="text" name="meta_keywords" class="form-control"
-                                        value="{{ $seo->meta_keywords ?? '' }}">
-                                </div>
-
-                                <div class="mt-4">
-
-                                    <button type="submit" class="btn btn-success">
-                                        <i class="fas fa-save me-1"></i>
-                                        Update SEO
-                                    </button>
-
-                                    <button type="button" class="btn btn-secondary ms-2" id="cancelEditBtn">
-                                        Cancel
-                                    </button>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
+                <div class="seo-breadcrumb">
+                    <a href="{{ url('/admin') }}">Dashboard</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>SEO Settings</span>
                 </div>
             </div>
+
         </div>
+
+        <div class="seo-header-status">
+            <i class="fas fa-circle"></i>
+            SEO Management
+        </div>
+
     </div>
-@endsection
 
 
-@section('css')
-    <style>
-        .seo-card-wrapper {
-            position: relative;
-        }
+    {{-- SEO INFORMATION --}}
+    <div class="card seo-card">
 
-        .seo-card {
-            transition: all .35s ease;
-        }
+        <div class="card-header">
 
-        .seo-card.fade-out {
-            opacity: 0;
-            transform: scale(.95);
-        }
+            <div class="d-flex align-items-center">
 
-        .seo-card.fade-in {
-            opacity: 1;
-            transform: scale(1);
-        }
-    </style>
+                <span class="seo-icon-box mr-3">
+                    <i class="fas fa-file-alt"></i>
+                </span>
+
+                <div>
+                    <h5 class="mb-1 font-weight-bold">
+                        Current SEO Information
+                    </h5>
+
+                    <small class="seo-muted">
+                        Overview of your saved website metadata.
+                    </small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="card-body">
+
+            <div class="seo-information-grid">
+
+                {{-- META TITLE --}}
+                <div class="seo-info-item">
+
+                    <div class="seo-info-label">
+                        <i class="fas fa-heading"></i>
+                        Meta Title
+                    </div>
+
+                    <p class="seo-info-value {{ empty($seo?->meta_title) ? 'seo-empty-value' : '' }}">
+                        {{ $seo?->meta_title ?: 'Not Set' }}
+                    </p>
+
+                    @if($seo?->meta_title)
+                        <button type="button"
+                            class="seo-copy-btn"
+                            data-copy="{{ $seo->meta_title }}">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    @endif
+
+                </div>
+
+
+                {{-- META KEYWORDS --}}
+                <div class="seo-info-item">
+
+                    <div class="seo-info-label">
+                        <i class="fas fa-tags"></i>
+                        Meta Keywords
+                    </div>
+
+                    <p class="seo-info-value {{ empty($seo?->meta_keywords) ? 'seo-empty-value' : '' }}">
+                        {{ $seo?->meta_keywords ?: 'Not Set' }}
+                    </p>
+
+                    @if($seo?->meta_keywords)
+                        <button type="button"
+                            class="seo-copy-btn"
+                            data-copy="{{ $seo->meta_keywords }}">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    @endif
+
+                </div>
+
+
+                {{-- META DESCRIPTION --}}
+                <div class="seo-info-item seo-info-full">
+
+                    <div class="seo-info-label">
+                        <i class="fas fa-align-left"></i>
+                        Meta Description
+                    </div>
+
+                    <p class="seo-info-value {{ empty($seo?->meta_description) ? 'seo-empty-value' : '' }}">
+                        {{ $seo?->meta_description ?: 'Not Set' }}
+                    </p>
+
+                    @if($seo?->meta_description)
+                        <button type="button"
+                            class="seo-copy-btn"
+                            data-copy="{{ $seo->meta_description }}">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    @endif
+
+                </div>
+
+
+                {{-- OG TITLE --}}
+                <div class="seo-info-item">
+
+                    <div class="seo-info-label">
+                        <i class="fas fa-share-alt"></i>
+                        Open Graph Title
+                    </div>
+
+                    <p class="seo-info-value {{ empty($seo?->og_title) ? 'seo-empty-value' : '' }}">
+                        {{ $seo?->og_title ?: 'Not Set' }}
+                    </p>
+
+                </div>
+
+
+                {{-- OG DESCRIPTION --}}
+                <div class="seo-info-item">
+
+                    <div class="seo-info-label">
+                        <i class="fas fa-share-square"></i>
+                        Open Graph Description
+                    </div>
+
+                    <p class="seo-info-value {{ empty($seo?->og_description) ? 'seo-empty-value' : '' }}">
+                        {{ $seo?->og_description ?: 'Not Set' }}
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            {{-- GOOGLE PREVIEW --}}
+            <div class="seo-preview-section">
+
+                <div class="seo-preview-heading">
+                    <i class="fab fa-google"></i>
+                    Search Engine Preview
+                </div>
+
+                <div class="seo-google-preview">
+
+                    <div class="seo-google-url">
+                        {{ config('app.url') }}
+                    </div>
+
+                    <div class="seo-google-title">
+                        {{ $seo?->meta_title ?: 'Your Website Title' }}
+                    </div>
+
+                    <p class="seo-google-description">
+                        {{ $seo?->meta_description ?: 'Your website description will appear here.' }}
+                    </p>
+
+                </div>
+
+                <p class="seo-preview-note">
+                    <i class="fas fa-info-circle mr-1"></i>
+                    Illustrative preview. Actual search results may vary.
+                </p>
+
+            </div>
+
+
+            {{-- ACTION --}}
+            <div class="seo-card-actions">
+
+                <a href="{{ route('seo.edit') }}" class="btn seo-btn-primary">
+                    <i class="fas fa-edit"></i>
+                    Edit SEO Settings
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
 @endsection
 
 @section('js')
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-
-            const viewCard = document.getElementById('seoViewCard');
-            const editCard = document.getElementById('seoEditCard');
-
-            const editBtn = document.getElementById('editSeoBtn');
-            const cancelBtn = document.getElementById('cancelEditBtn');
-
-            editBtn.addEventListener('click', function() {
-
-                viewCard.classList.add('fade-out');
-
-                setTimeout(function() {
-
-                    viewCard.classList.add('d-none');
-                    viewCard.classList.remove('fade-out');
-
-                    editCard.classList.remove('d-none');
-                    editCard.classList.add('fade-in');
-
-                }, 250);
-
-            });
-
-
-            cancelBtn.addEventListener('click', function() {
-
-                editCard.classList.add('fade-out');
-
-                setTimeout(function() {
-
-                    editCard.classList.add('d-none');
-                    editCard.classList.remove('fade-out');
-
-                    viewCard.classList.remove('d-none');
-                    viewCard.classList.add('fade-in');
-
-                }, 250);
-
-            });
-
-        });
-    </script>
-
+    <script src="{{ asset('js/backend/seo_page/index_page/index.js') }}"></script>
 @endsection

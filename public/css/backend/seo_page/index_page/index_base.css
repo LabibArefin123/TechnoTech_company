@@ -1,0 +1,81 @@
+
+/* =========================================================
+   SEO INDEX - MAIN STYLING
+========================================================= */
+
+.seo-page {
+    --seo-primary: #4f46e5;
+    --seo-primary-dark: #4338ca;
+    --seo-text: #172033;
+    --seo-muted: #64748b;
+    --seo-border: #e8edf5;
+    --seo-surface: #ffffff;
+    --seo-background: #f8fafc;
+    --seo-radius: 16px;
+    color: var(--seo-text);
+}
+
+.seo-page .seo-card-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.seo-page .seo-card {
+    background: var(--seo-surface);
+    border: 1px solid var(--seo-border);
+    border-radius: var(--seo-radius);
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, .045);
+    transition: opacity .3s ease, transform .3s ease;
+}
+
+.seo-page .seo-card.fade-out {
+    opacity: 0;
+    transform: translateY(12px) scale(.985);
+}
+
+.seo-page .seo-card.fade-in {
+    animation: seoCardEnter .35s ease both;
+}
+
+@keyframes seoCardEnter {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.seo-page .seo-card .card-body {
+    padding: 28px;
+}
+
+.seo-page .seo-card .card-header {
+    padding: 20px 26px;
+    background: #fff;
+    border-bottom: 1px solid var(--seo-border);
+}
+
+.seo-page .seo-card .card-footer {
+    background: #fff;
+    border-top: 1px solid var(--seo-border);
+}
+
+.seo-page .seo-muted {
+    color: var(--seo-muted);
+}
+
+.seo-page .seo-icon-box {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #eef2ff;
+    color: var(--seo-primary);
+    font-size: 18px;
+}

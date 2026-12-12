@@ -1,0 +1,118 @@
+
+/* =========================================================
+   SEO INDEX - INFORMATION CARDS
+========================================================= */
+
+.seo-page .seo-information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.seo-page .seo-info-item {
+    min-width: 0;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #edf1f7;
+    border-radius: 13px;
+    transition: all .25s ease;
+}
+
+.seo-page .seo-info-item:hover {
+    background: #fff;
+    border-color: #c7d2fe;
+    box-shadow: 0 6px 18px rgba(79, 70, 229, .06);
+    transform: translateY(-2px);
+}
+
+.seo-page .seo-info-item.seo-info-full {
+    grid-column: 1 / -1;
+}
+
+.seo-page .seo-info-label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 12px;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.seo-page .seo-info-label i {
+    color: #6366f1;
+    font-size: 15px;
+}
+
+.seo-page .seo-info-value {
+    margin: 0;
+    color: #172033;
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+    white-space: pre-line;
+}
+
+.seo-page .seo-empty-value {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+.seo-page .seo-card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.seo-page .seo-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 20px;
+    color: #fff;
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    border: 0;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 5px 12px rgba(79, 70, 229, .18);
+    transition: all .25s ease;
+}
+
+.seo-page .seo-btn-primary:hover {
+    color: #fff;
+    background: linear-gradient(135deg, #4338ca, #4f46e5);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, .25);
+}
+
+
+/* =========================================================
+   SEO COPY BUTTON
+========================================================= */
+
+.seo-page .seo-copy-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    padding: 5px 10px;
+    color: #6366f1;
+    background: #eef2ff;
+    border: 1px solid #e0e7ff;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.seo-page .seo-copy-btn:hover {
+    color: #fff;
+    background: #4f46e5;
+    border-color: #4f46e5;
+}

@@ -1,0 +1,17 @@
+
+/* =========================================================
+   DATATABLE RESPONSIVE STYLING
+========================================================= */
+
+div.dataTables_wrapper {
+    width: 100% !important;
+    overflow-x: auto;
+}
+
+table.dataTable {
+    width: 100% !important;
+}
+
+.card-body {
+    overflow-x: auto;
+}

@@ -1,0 +1,30 @@
+
+/* =========================================================
+   BACKEND NAVBAR
+========================================================= */
+
+.main-header.navbar {
+    padding: 8px 16px;
+}
+
+.main-header .nav-link {
+    color: #000 !important;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.main-header .nav-link:hover {
+    background-color: #ff6b6b !important;
+    color: #000 !important;
+}
+
+.main-header .nav-link i {
+    color: #000 !important;
+}
+
+.navbar-right-time {
+    font-weight: 500;
+    color: #000;
+}

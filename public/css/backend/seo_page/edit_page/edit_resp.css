@@ -1,0 +1,22 @@
+
+/* =========================================================
+   SEO EDIT - RESPONSIVE
+========================================================= */
+
+@media (max-width: 767px) {
+    .seo-page .seo-edit-actions {
+        flex-direction: column;
+    }
+
+    .seo-page .seo-edit-actions button {
+        width: 100%;
+    }
+
+    .seo-page .seo-edit-intro {
+        padding: 14px;
+    }
+
+    .seo-page .seo-form-control {
+        font-size: 14px;
+    }
+}

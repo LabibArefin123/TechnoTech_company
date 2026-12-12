@@ -1,0 +1,281 @@
+/* =========================================================
+   SEO EDIT - BASE STYLING
+========================================================= */
+
+.seo-page {
+    --seo-primary: #4f46e5;
+    --seo-primary-dark: #4338ca;
+    --seo-text: #172033;
+    --seo-muted: #8491a5;
+    --seo-border: #e8edf5;
+}
+
+/* =========================================================
+   CONTENT HEADER
+========================================================= */
+
+.seo-page .seo-content-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 25px 28px;
+    margin-bottom: 24px;
+    background: #fff;
+    border: 1px solid var(--seo-border);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.035);
+}
+
+.seo-page .seo-header-left {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    min-width: 0;
+}
+
+.seo-page .seo-header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 54px;
+    width: 54px;
+    height: 54px;
+    color: #fff;
+    background: linear-gradient(135deg, #7c3aed, #4f46e5);
+    border-radius: 14px;
+    font-size: 21px;
+    box-shadow: 0 6px 14px rgba(79, 70, 229, 0.18);
+}
+
+.seo-page .seo-header-title {
+    margin: 0 0 6px;
+    color: var(--seo-text);
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+}
+
+.seo-page .seo-header-description {
+    margin: 0 0 10px;
+    color: var(--seo-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.seo-page .seo-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.seo-page .seo-breadcrumb a {
+    color: #64748b;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.seo-page .seo-breadcrumb a:hover {
+    color: var(--seo-primary);
+}
+
+.seo-page .seo-breadcrumb i {
+    color: #cbd5e1;
+    font-size: 9px;
+}
+
+.seo-page .seo-breadcrumb span {
+    color: var(--seo-primary);
+    font-weight: 700;
+}
+
+.seo-page .seo-header-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    flex-shrink: 0;
+    padding: 9px 13px;
+    color: #c2410c;
+    background: #fff7ed;
+    border: 1px solid #ffedd5;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.seo-page .seo-header-status i {
+    color: #f97316;
+    font-size: 8px;
+}
+
+/* =========================================================
+   EDIT CARD
+========================================================= */
+
+.seo-page .seo-edit-card {
+    overflow: hidden;
+    border: 1px solid var(--seo-border);
+    border-top: 3px solid var(--seo-primary);
+    border-radius: 14px;
+    box-shadow: 0 5px 22px rgba(15, 23, 42, 0.045);
+}
+
+.seo-page .seo-edit-card > .card-header {
+    padding: 18px 22px;
+    background: #fff;
+    border-bottom: 1px solid var(--seo-border);
+}
+
+.seo-page .seo-edit-card > .card-body {
+    padding: 25px;
+}
+
+.seo-page .seo-icon-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    color: var(--seo-primary);
+    background: #eef2ff;
+    border-radius: 11px;
+    font-size: 16px;
+}
+
+.seo-page .seo-muted {
+    color: var(--seo-muted);
+    font-size: 11px;
+}
+
+/* =========================================================
+   EDIT INTRODUCTION
+========================================================= */
+
+.seo-page .seo-edit-intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px;
+    margin-bottom: 24px;
+    background: #eef2ff;
+    border: 1px solid #e0e7ff;
+    border-radius: 12px;
+}
+
+.seo-page .seo-edit-intro > i {
+    margin-top: 3px;
+    color: var(--seo-primary);
+    font-size: 19px;
+}
+
+.seo-page .seo-edit-intro h6 {
+    margin: 0 0 5px;
+    color: #3730a3;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.seo-page .seo-edit-intro p {
+    margin: 0;
+    color: #6366a5;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   FORM SECTIONS
+========================================================= */
+
+.seo-page .seo-form-section {
+    width: 100%;
+}
+
+.seo-page .seo-form-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    color: var(--seo-text);
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.seo-page .seo-form-section-heading i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    color: var(--seo-primary);
+    background: #eef2ff;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.seo-page .seo-edit-divider {
+    height: 1px;
+    margin: 28px 0;
+    background: #edf1f7;
+}
+
+.seo-page .seo-edit-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+/* =========================================================
+   RESPONSIVE HEADER AND CARD
+========================================================= */
+
+@media (max-width: 767px) {
+    .seo-page .seo-content-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .seo-page .seo-header-left {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .seo-page .seo-header-icon {
+        flex-basis: 45px;
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+
+    .seo-page .seo-header-title {
+        font-size: 18px;
+    }
+
+    .seo-page .seo-header-status {
+        align-self: flex-start;
+    }
+
+    .seo-page .seo-edit-card > .card-body {
+        padding: 18px;
+    }
+
+    .seo-page .seo-edit-actions {
+        flex-direction: column;
+    }
+
+    .seo-page .seo-edit-actions button,
+    .seo-page .seo-edit-actions a {
+        width: 100%;
+    }
+
+    .seo-page .seo-edit-intro {
+        padding: 14px;
+    }
+}

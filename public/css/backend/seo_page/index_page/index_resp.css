@@ -1,0 +1,65 @@
+
+/* =========================================================
+   SEO INDEX - RESPONSIVE
+========================================================= */
+
+@media (max-width: 991px) {
+    .seo-page .seo-content-header {
+        padding: 20px;
+    }
+
+    .seo-page .seo-card .card-body {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 767px) {
+    .seo-page .seo-content-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .seo-page .seo-header-title {
+        font-size: 20px;
+    }
+
+    .seo-page .seo-header-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 20px;
+    }
+
+    .seo-page .seo-information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seo-page .seo-info-item.seo-info-full {
+        grid-column: auto;
+    }
+
+    .seo-page .seo-card .card-header {
+        padding: 17px;
+    }
+
+    .seo-page .seo-card .card-body {
+        padding: 17px;
+    }
+
+    .seo-page .seo-preview-section {
+        padding: 15px;
+    }
+
+    .seo-page .seo-google-preview {
+        padding: 15px;
+    }
+
+    .seo-page .seo-card-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .seo-page .seo-card-actions .btn {
+        width: 100%;
+    }
+}

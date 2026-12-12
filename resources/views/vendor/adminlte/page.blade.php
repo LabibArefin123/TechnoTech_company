@@ -4,8 +4,13 @@
 @inject('preloaderHelper', 'JeroenNoten\LaravelAdminLte\Helpers\PreloaderHelper')
 <link rel="icon" type="image/png" href="{{ asset('uploads/images/icon.png') }}">
 
-<link rel="stylesheet" href="{{ asset('css/custom_backend.css') }}">
-<link rel="stylesheet" href="{{ asset('css/global_layout/footer.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/custom_navbar.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_components.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_datatable.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_search.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_animations.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/skeleton_loader.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/footer.css') }}">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 

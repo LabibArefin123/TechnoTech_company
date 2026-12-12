@@ -1,0 +1,64 @@
+
+/* =========================================================
+   SEO INDEX - SEARCH ENGINE PREVIEW
+========================================================= */
+
+.seo-page .seo-preview-section {
+    margin-top: 26px;
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e8edf5;
+    border-radius: 14px;
+}
+
+.seo-page .seo-preview-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    color: #172033;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.seo-page .seo-preview-heading i {
+    color: #4f46e5;
+}
+
+.seo-page .seo-google-preview {
+    max-width: 680px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.seo-page .seo-google-url {
+    margin-bottom: 8px;
+    color: #475569;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.seo-page .seo-google-title {
+    margin-bottom: 7px;
+    color: #1a0dab;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.seo-page .seo-google-description {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.seo-page .seo-preview-note {
+    margin-top: 13px;
+    color: #94a3b8;
+    font-size: 11px;
+}

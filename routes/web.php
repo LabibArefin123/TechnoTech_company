@@ -128,6 +128,9 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack']],
     Route::get('/admin/seo', [SeoSettingController::class, 'index'])
         ->name('seo.index');
 
+    Route::get('/admin/seo/edit', [SeoSettingController::class, 'edit'])
+        ->name('seo.edit');
+
     Route::post('/admin/seo/update', [SeoSettingController::class, 'update'])
         ->name('seo.update');
 
@@ -182,7 +185,7 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack']],
     | System Users
     */
     Route::resource('system_users', SystemUserController::class);
-    Route::post('/system-users/{user}/change-password',[SystemUserController::class, 'updatePassword'])->name('system_users.password.update');
+    Route::post('/system-users/{user}/change-password', [SystemUserController::class, 'updatePassword'])->name('system_users.password.update');
 
     //Setting Menu
     Route::resource('ban_users', BanUserController::class);
@@ -227,4 +230,3 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack']],
     Route::get('/settings/debugbar', [SettingController::class, 'debugbar'])->name('settings.debugbar');
     Route::post('/settings/debugbar/update', [SettingController::class, 'updateDebugbar'])->name('settings.debugbar.update');
 });
-

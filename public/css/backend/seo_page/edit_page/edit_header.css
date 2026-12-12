@@ -1,0 +1,41 @@
+
+/* =========================================================
+   SEO EDIT - CONTENT HEADER
+========================================================= */
+
+.seo-page .seo-edit-header {
+    background: linear-gradient(120deg, #fff, #f5f3ff);
+}
+
+.seo-page .seo-edit-header .seo-header-icon {
+    background: linear-gradient(135deg, #7c3aed, #4f46e5);
+}
+
+.seo-page .seo-edit-header .seo-header-status {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.seo-page .seo-edit-header .seo-header-status i {
+    color: #f97316;
+}
+
+.seo-page .seo-edit-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    color: #475569;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: all .2s ease;
+}
+
+.seo-page .seo-edit-back:hover {
+    color: #4f46e5;
+    border-color: #c7d2fe;
+    background: #eef2ff;
+}
