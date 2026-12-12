@@ -46,6 +46,19 @@
     <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/back_to_top/button.css') }}">
 
     <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/setting_button/button.css') }}">
+    {{--  About Section CSS Start --}}
+    {{-- Design 1 --}}
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/about-layout.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/about-title.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/about-content.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/about-images.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/about-animation.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/about-responsive.css') }}">
+    {{-- Design 2 --}}
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/custom_about_2.css') }}">
+    {{-- Design 3 --}}
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/custom_about_3.css') }}">
+    {{--  About Section CSS End --}}
 </head>
 
 <body>
