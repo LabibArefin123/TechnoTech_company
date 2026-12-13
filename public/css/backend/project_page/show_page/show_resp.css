@@ -1,0 +1,103 @@
+/* =========================================
+   PROJECT SHOW RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+    .project-show-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-show-image-body {
+        min-height: 250px;
+    }
+}
+
+@media (max-width: 767px) {
+    .project-show-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-bottom: 19px;
+    }
+
+    .project-show-header h1 {
+        font-size: 22px;
+    }
+
+    .project-show-header-actions {
+        width: 100%;
+    }
+
+    .project-show-header-actions a {
+        flex: 1;
+    }
+
+    .project-show-overview {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .project-show-overview-status {
+        padding-left: 64px;
+    }
+
+    .project-show-card-header {
+        padding: 17px;
+    }
+
+    .project-show-image-body {
+        padding: 15px;
+        min-height: 210px;
+    }
+
+    .project-show-information-body {
+        padding: 5px 17px;
+    }
+
+    .project-show-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .project-show-footer .project-show-edit-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-show-header h1 {
+        font-size: 20px;
+    }
+
+    .project-show-breadcrumb {
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .project-show-overview h4 {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .project-show-avatar {
+        width: 42px;
+        height: 42px;
+    }
+
+    .project-show-image-body {
+        min-height: 180px;
+    }
+
+    .project-show-image {
+        max-height: 250px;
+    }
+
+    .project-show-header-actions {
+        flex-direction: column;
+    }
+
+    .project-show-header-actions a {
+        width: 100%;
+    }
+}

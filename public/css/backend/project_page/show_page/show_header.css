@@ -1,0 +1,86 @@
+/* =========================================
+   PROJECT SHOW HEADER
+========================================= */
+
+.project-show-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 2px 25px;
+}
+
+.project-show-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 9px;
+    color: #929daa;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.project-show-breadcrumb strong {
+    color: #198754;
+    font-weight: 700;
+}
+
+.project-show-header h1 {
+    margin: 0;
+    color: #263445;
+    font-size: 26px;
+    font-weight: 750;
+    letter-spacing: -0.6px;
+}
+
+.project-show-header p {
+    margin: 7px 0 0;
+    color: #8994a2;
+    font-size: 13px;
+}
+
+.project-show-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.project-show-back-btn,
+.project-show-edit-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 0 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: all 0.22s ease;
+}
+
+.project-show-back-btn {
+    border: 1px solid #e0e6eb;
+    background: #fff;
+    color: #657384 !important;
+}
+
+.project-show-back-btn:hover {
+    border-color: #198754;
+    background: #eaf7ef;
+    color: #198754 !important;
+}
+
+.project-show-edit-btn {
+    border: 1px solid #198754;
+    background: linear-gradient(135deg, #198754, #146c43);
+    color: #fff !important;
+    box-shadow: 0 4px 10px rgba(25, 135, 84, 0.14);
+}
+
+.project-show-edit-btn:hover {
+    background: #146c43;
+    box-shadow: 0 6px 14px rgba(25, 135, 84, 0.22);
+    transform: translateY(-1px);
+}

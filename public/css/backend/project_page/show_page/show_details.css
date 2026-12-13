@@ -1,0 +1,143 @@
+
+/* =========================================
+   PROJECT SHOW DETAILS
+========================================= */
+
+.project-show-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.project-show-image-card,
+.project-show-information-card {
+    overflow: hidden;
+    border: 1px solid #e8edf1;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(35, 50, 65, .035);
+}
+
+.project-show-card-header {
+    padding: 20px 22px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.project-show-card-header h5 {
+    margin: 0 0 5px;
+    color: #2d3b4b;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.project-show-card-header p {
+    margin: 0;
+    color: #929daa;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* IMAGE PREVIEW */
+
+.project-show-image-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 310px;
+    padding: 22px;
+    background: #f8fafb;
+}
+
+.project-show-image {
+    display: block;
+    width: 100%;
+    max-height: 370px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.project-show-image-placeholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 260px;
+    border: 1px dashed #d8e0e6;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.project-show-image-placeholder span {
+    color: #647385;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.project-show-image-placeholder small {
+    color: #a0aab4;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* PROJECT INFORMATION */
+
+.project-show-information-body {
+    padding: 5px 22px;
+}
+
+.project-show-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 19px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.project-show-detail-item:last-child {
+    border-bottom: none;
+}
+
+.project-show-detail-label {
+    color: #929daa;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .4px;
+    text-transform: uppercase;
+}
+
+.project-show-detail-item > strong {
+    color: #354456;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+.project-show-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 23px;
+    margin-top: 20px;
+    border: 1px solid #e8edf1;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(35, 50, 65, .035);
+}
+
+.project-show-footer h6 {
+    margin: 0 0 5px;
+    color: #344354;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.project-show-footer p {
+    margin: 0;
+    color: #929daa;
+    font-size: 11px;
+}
