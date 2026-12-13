@@ -1,0 +1,133 @@
+/* =========================================
+   NEWS TYPE, STATUS AND ACTIONS
+========================================= */
+
+/* NEWS TYPE */
+
+.news-type {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 68px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.news-type.featured {
+    border: 1px solid #f4e3b8;
+    background: #fff8e8;
+    color: #b98213;
+}
+
+.news-type.regular {
+    border: 1px solid #d5e9f8;
+    background: #eef8ff;
+    color: #2485bd;
+}
+
+/* NEWS STATUS */
+
+.news-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.news-status .status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+
+.news-status.active {
+    background: #eaf7ef;
+    color: #198754;
+}
+
+.news-status.active .status-dot {
+    background: #198754;
+}
+
+.news-status.inactive {
+    background: #fff0f0;
+    color: #dc3545;
+}
+
+.news-status.inactive .status-dot {
+    background: #dc3545;
+}
+
+/* ACTION BUTTONS */
+
+.news-action-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.news-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.news-action-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 48px;
+    min-height: 30px;
+    padding: 5px 9px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.news-action-btn:hover {
+    transform: translateY(-1px);
+}
+
+.news-action-btn.view-btn {
+    border-color: #cfe8f8;
+    background: #eef8ff;
+    color: #1682bd !important;
+}
+
+.news-action-btn.view-btn:hover {
+    background: #1682bd;
+    color: #fff !important;
+}
+
+.news-action-btn.edit-btn {
+    border-color: #d9dfff;
+    background: #f0f2ff;
+    color: #5969c5 !important;
+}
+
+.news-action-btn.edit-btn:hover {
+    background: #5969c5;
+    color: #fff !important;
+}
+
+.news-action-btn.delete-btn {
+    border-color: #f6d4d7;
+    background: #fff1f2;
+    color: #dc3545;
+}
+
+.news-action-btn.delete-btn:hover {
+    background: #dc3545;
+    color: #fff;
+}

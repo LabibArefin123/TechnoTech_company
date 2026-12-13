@@ -1,0 +1,84 @@
+/* =========================================
+   NEWS FORM FIELDS
+========================================= */
+
+.news-form-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #425163;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.news-form-label span {
+    color: #dc3545;
+}
+
+.news-form-control {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #dfe5eb;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #354456;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: none !important;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.news-form-control::placeholder {
+    color: #aab3bd;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.news-form-control:hover {
+    border-color: #bdc9d2;
+}
+
+.news-form-control:focus {
+    border-color: #198754;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.1) !important;
+    outline: none;
+}
+
+select.news-form-control {
+    cursor: pointer;
+}
+
+.news-description-control {
+    min-height: 150px;
+    padding: 13px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.news-field-help {
+    display: block;
+    margin-top: 8px;
+    color: #929daa;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.news-form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.news-form-control.is-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.09) !important;
+}
+
+.news-form-control.is-valid {
+    border-color: #198754;
+}
+
+.invalid-feedback {
+    font-size: 11px;
+    font-weight: 500;
+}

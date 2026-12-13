@@ -1,0 +1,81 @@
+/* =========================================
+   NEWS FORM RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+    .news-form-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-bottom: 19px;
+    }
+
+    .news-form-header h1 {
+        font-size: 22px;
+    }
+
+    .news-form-back-btn {
+        width: 100%;
+    }
+
+    .news-form-intro {
+        padding: 16px;
+    }
+
+    .news-form-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .news-form-body {
+        padding: 21px 17px;
+    }
+
+    .news-form-divider {
+        margin: 23px 0;
+    }
+
+    .news-form-footer {
+        padding: 15px 17px;
+    }
+
+    .news-form-cancel-btn,
+    .news-form-submit-btn {
+        flex: 1;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-form-header h1 {
+        font-size: 20px;
+    }
+
+    .news-form-breadcrumb {
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .news-form-intro-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .news-form-intro p {
+        line-height: 1.6;
+    }
+
+    .news-form-footer {
+        flex-direction: column-reverse;
+    }
+
+    .news-form-cancel-btn,
+    .news-form-submit-btn {
+        width: 100%;
+        flex: auto;
+    }
+
+    .news-description-control {
+        min-height: 130px;
+    }
+}

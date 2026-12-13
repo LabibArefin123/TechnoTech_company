@@ -1,0 +1,67 @@
+/* =========================================
+   NEWS INDEX RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+    .news-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-bottom: 18px;
+    }
+
+    .news-header h1 {
+        font-size: 22px;
+    }
+
+    .news-header-action,
+    .news-add-btn {
+        width: 100%;
+    }
+
+    .news-overview {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .news-overview-count {
+        align-items: flex-start;
+        padding-left: 63px;
+    }
+
+    .news-table-header {
+        padding: 17px;
+    }
+
+    .news-table-container {
+        padding: 5px 12px 12px;
+    }
+
+    .news-table {
+        min-width: 1050px;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-header h1 {
+        font-size: 20px;
+    }
+
+    .news-breadcrumb {
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .news-overview-info {
+        align-items: flex-start;
+    }
+
+    .news-overview-info p {
+        line-height: 1.6;
+    }
+
+    .news-overview-icon {
+        width: 42px;
+        height: 42px;
+    }
+}
