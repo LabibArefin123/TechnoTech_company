@@ -1,0 +1,71 @@
+
+/* =========================================
+   PROJECT HEADER
+========================================= */
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 2px 24px;
+}
+
+.project-header-content {
+    min-width: 0;
+}
+
+.project-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 9px;
+    color: #84909d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.project-breadcrumb span:last-child {
+    color: #198754;
+}
+
+.breadcrumb-divider {
+    color: #c5ccd3;
+}
+
+.project-header h1 {
+    margin: 0;
+    color: #263445;
+    font-size: 26px;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+}
+
+.project-header p {
+    margin: 7px 0 0;
+    color: #8994a2;
+    font-size: 13px;
+}
+
+.project-add-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 43px;
+    padding: 0 20px;
+    border: 1px solid #198754;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #198754, #146c43);
+    color: #fff !important;
+    font-size: 13px;
+    font-weight: 650;
+    text-decoration: none !important;
+    box-shadow: 0 5px 13px rgba(25, 135, 84, .17);
+    transition: all .25s ease;
+}
+
+.project-add-btn:hover {
+    transform: translateY(-2px);
+    background: #146c43;
+    box-shadow: 0 7px 17px rgba(25, 135, 84, .25);
+}

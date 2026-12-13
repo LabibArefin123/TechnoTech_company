@@ -2,101 +2,162 @@
 
 @section('title', 'Projects')
 
-@section('content_header')
-    <div class="d-flex justify-content-between align-items-center">
-        <h3 class="mb-0">Projects</h3>
-        <a href="{{ route('project_sections.create') }}" class="btn btn-success">
-            <i class="fas fa-plus"></i> Add Project
-        </a>
-    </div>
+@section('adminlte_css')
+    <link rel="stylesheet" href="{{ asset('css/backend/project_page/index_page/index_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/project_page/index_page/index_overview.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/project_page/index_page/index_table.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/project_page/index_page/index_responsive.css') }}">
 @stop
 
-@section('content')
-    <div class="card shadow-lg">
-        <div class="card-body table-responsive">
-            <table class="table table-bordered table-hover" id="dataTables">
-                <thead class="table-dark">
-                    <tr>
-                        <th width="5%">#</th>
-                        <th>Image</th>
-                        <th>Title</th>
-                        <th>Category</th>
-                        <th>Status</th>
-                        <th width="200">Action</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @foreach ($projects as $key => $project)
-                        <tr>
-                            <td>{{ $key + 1 }}</td>
-                            <td>
-                                @if ($project->image)
-                                    <img src="{{ asset($project->image) }}" width="80">
-                                @endif
-                            </td>
-                            <td>{{ $project->title }}</td>
-                            <td>{{ $project->category }}</td>
-                            <td>
-                                @if ($project->status)
-                                    <span class="badge bg-success">Active</span>
-                                @else
-                                    <span class="badge bg-danger">Inactive</span>
-                                @endif
-                            </td>
+@section('content_header')
+    <div class="project-header">
+        <div class="project-header-content">
+            <div class="project-breadcrumb">
+                <span>Content Management</span>
+                <span class="breadcrumb-divider">/</span>
+                <span>Projects</span>
+            </div>
 
-                            <td>
-                                <a href="{{ route('project_sections.show', $project->id) }}" class="btn btn-info btn-sm">
-                                    <i class="fas fa-eye"></i>
-                                </a>
-                                <a href="{{ route('project_sections.edit', $project->id) }}" class="btn btn-primary btn-sm">
-                                    <i class="fas fa-edit"></i>
-                                </a>
-                                <form action="{{ route('project_sections.destroy', $project->id) }}" method="POST"
-                                    style="display:inline-block">
+            <h1>Projects Management</h1>
+            <p>Manage, organize and maintain your portfolio projects.</p>
+        </div>
 
-                                    @csrf
-                                    @method('DELETE')
-
-                                    <button class="btn btn-danger btn-sm delete-confirm">
-                                        <i class="fas fa-trash"></i>
-                                    </button>
-
-                                </form>
-                            </td>
-                        </tr>
-                    @endforeach
-                </tbody>
-            </table>
+        <div class="project-header-action">
+            <a href="{{ route('project_sections.create') }}" class="project-add-btn">
+                <span>+ Add New Project</span>
+            </a>
         </div>
     </div>
 @stop
 
+@section('content')
+    <div class="project-index-wrapper">
+        {{-- Overview Header --}}
+        <div class="project-overview">
+            <div class="project-overview-info">
+                <div class="project-overview-icon">P</div>
+                <div>
+                    <h5>All Projects</h5>
+                    <p>View and manage all your portfolio projects from here.</p>
+                </div>
+            </div>
+
+            <div class="project-overview-count">
+                <span>Total Projects</span>
+                <strong>{{ $projects->count() }}</strong>
+            </div>
+        </div>
+
+        {{-- Projects Table --}}
+        <div class="project-table-card">
+
+            <div class="project-table-header">
+                <div>
+                    <h5>Project Directory</h5>
+                    <p>A complete list of your published and unpublished projects.</p>
+                </div>
+            </div>
+
+            <div class="project-table-container">
+                <table class="table project-table" id="dataTables">
+                    <thead>
+                        <tr>
+                            <th width="65">#</th>
+                            <th width="120">Preview</th>
+                            <th>Project Information</th>
+                            <th>Category</th>
+                            <th width="120">Status</th>
+                            <th width="190">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach ($projects as $key => $project)
+                            <tr>
+                                <td class="project-number">
+                                    {{ $key + 1 }}
+                                </td>
+
+                                <td>
+                                    <div class="project-image-wrapper">
+                                        @if ($project->image)
+                                            <img src="{{ asset($project->image) }}" alt="{{ $project->title }}"
+                                                class="project-thumbnail">
+                                        @else
+                                            <div class="project-image-placeholder">
+                                                No Image
+                                            </div>
+                                        @endif
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="project-title-info">
+                                        <strong>{{ $project->title }}</strong>
+                                        <span>Project #{{ $project->id }}</span>
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <span class="project-category">
+                                        {{ $project->category ?: 'Uncategorized' }}
+                                    </span>
+                                </td>
+
+                                <td>
+                                    @if ($project->status)
+                                        <span class="project-status active">
+                                            <span class="status-dot"></span>
+                                            Active
+                                        </span>
+                                    @else
+                                        <span class="project-status inactive">
+                                            <span class="status-dot"></span>
+                                            Inactive
+                                        </span>
+                                    @endif
+                                </td>
+
+                                <td>
+                                    <div class="project-action-group">
+
+                                        <a href="{{ route('project_sections.show', $project->id) }}"
+                                            class="project-action-btn view-btn">
+                                            View
+                                        </a>
+
+                                        <a href="{{ route('project_sections.edit', $project->id) }}"
+                                            class="project-action-btn edit-btn">
+                                            Edit
+                                        </a>
+
+                                        <form action="{{ route('project_sections.destroy', $project->id) }}" method="POST"
+                                            class="project-delete-form">
+
+                                            @csrf
+                                            @method('DELETE')
+
+                                            <button type="button" class="project-action-btn delete-btn delete-confirm">
+                                                Delete
+                                            </button>
+                                        </form>
+
+                                    </div>
+                                </td>
+                            </tr>
+                        @endforeach
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+@stop
+
 
 @section('js')
-
-    <script>
-        $('.delete-confirm').click(function(event) {
-
-            var form = $(this).closest("form");
-
-            event.preventDefault();
-
-            Swal.fire({
-                title: 'Are you sure?',
-                text: "This project will be deleted!",
-                icon: 'warning',
-                showCancelButton: true,
-                confirmButtonColor: '#d33',
-                confirmButtonText: 'Yes delete it!'
-            }).then((result) => {
-
-                if (result.isConfirmed) {
-                    form.submit();
-                }
-
-            });
-
-        });
-    </script>
-
+    <script src="{{ asset('js/backend/project_page/index_page/project_delete.js') }}"></script>
 @stop

@@ -1,0 +1,235 @@
+
+/* =========================================
+   PROJECT TABLE
+========================================= */
+
+.project-table-card {
+    overflow: hidden;
+    border: 1px solid #e9eef2;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(35, 50, 65, .035);
+}
+
+.project-table-header {
+    padding: 20px 23px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.project-table-header h5 {
+    margin: 0 0 5px;
+    color: #283747;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.project-table-header p {
+    margin: 0;
+    color: #8994a2;
+    font-size: 12px;
+}
+
+.project-table-container {
+    width: 100%;
+    padding: 5px 20px 15px;
+    overflow-x: auto;
+}
+
+.project-table {
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0;
+}
+
+.project-table thead th {
+    padding: 15px 12px !important;
+    border: none !important;
+    border-bottom: 1px solid #e9eef2 !important;
+    background: #f8fafb;
+    color: #788594;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: .45px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.project-table tbody td {
+    padding: 13px 12px !important;
+    border: none !important;
+    border-bottom: 1px solid #f0f2f4 !important;
+    color: #526171;
+    font-size: 12px;
+    vertical-align: middle !important;
+}
+
+.project-table tbody tr {
+    transition: background .2s ease;
+}
+
+.project-table tbody tr:hover {
+    background: #f8fcf9 !important;
+}
+
+.project-table tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+.project-number {
+    color: #8994a2 !important;
+    font-weight: 650;
+}
+
+.project-image-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.project-thumbnail {
+    width: 75px;
+    height: 53px;
+    object-fit: cover;
+    border: 1px solid #e9eef2;
+    border-radius: 7px;
+    background: #f5f7f8;
+}
+
+.project-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 53px;
+    border: 1px dashed #d7dfe5;
+    border-radius: 7px;
+    background: #f8fafb;
+    color: #a1aab4;
+    font-size: 10px;
+}
+
+.project-title-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.project-title-info strong {
+    color: #344354;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.project-title-info span {
+    color: #a0a9b3;
+    font-size: 10px;
+}
+
+.project-category {
+    display: inline-flex;
+    padding: 6px 10px;
+    border: 1px solid #e4eaf0;
+    border-radius: 6px;
+    background: #f7f9fb;
+    color: #657384;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+
+.project-status.active {
+    background: #eaf7ef;
+    color: #198754;
+}
+
+.project-status.active .status-dot {
+    background: #198754;
+}
+
+.project-status.inactive {
+    background: #fff0f0;
+    color: #dc3545;
+}
+
+.project-status.inactive .status-dot {
+    background: #dc3545;
+}
+
+/* ACTION BUTTONS */
+
+.project-action-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.project-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.project-action-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 48px;
+    min-height: 30px;
+    padding: 5px 9px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.view-btn {
+    border-color: #cfe8f8;
+    background: #eef8ff;
+    color: #1682bd !important;
+}
+
+.view-btn:hover {
+    background: #1682bd;
+    color: #fff !important;
+}
+
+.edit-btn {
+    border-color: #d9dfff;
+    background: #f0f2ff;
+    color: #5969c5 !important;
+}
+
+.edit-btn:hover {
+    background: #5969c5;
+    color: #fff !important;
+}
+
+.delete-btn {
+    border-color: #f6d4d7;
+    background: #fff1f2;
+    color: #dc3545;
+}
+
+.delete-btn:hover {
+    background: #dc3545;
+    color: #fff;
+}

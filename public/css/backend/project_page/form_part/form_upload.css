@@ -1,0 +1,86 @@
+
+/* =========================================
+   PROJECT IMAGE UPLOAD
+========================================= */
+
+.project-upload-box {
+    position: relative;
+    padding: 13px;
+    border: 1px dashed #cbd8d0;
+    border-radius: 9px;
+    background: #f9fcfa;
+    transition: all .2s ease;
+}
+
+.project-upload-box:hover {
+    border-color: #198754;
+    background: #f3faf5;
+}
+
+.project-file-input {
+    width: 100%;
+    min-height: 39px;
+    padding: 6px;
+    border: 1px solid #e0e7e3;
+    border-radius: 7px;
+    background: #fff;
+    color: #6c7885;
+    font-size: 11px;
+}
+
+.project-file-input:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, .08);
+}
+
+.project-file-input::file-selector-button {
+    padding: 7px 12px;
+    margin-right: 10px;
+    border: 0;
+    border-radius: 5px;
+    background: #eaf7ef;
+    color: #198754;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.project-file-input::file-selector-button:hover {
+    background: #d9f0e1;
+}
+
+.project-current-image {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 16px;
+}
+
+.project-current-image span {
+    color: #667586;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.project-current-image img {
+    display: block;
+    width: 145px;
+    height: 100px;
+    object-fit: cover;
+    border: 1px solid #e2e8ed;
+    border-radius: 9px;
+    background: #f7f9fa;
+    box-shadow: 0 3px 9px rgba(35, 50, 65, .06);
+}
+
+.project-no-image {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border: 1px dashed #dfe5eb;
+    border-radius: 7px;
+    background: #f8fafb;
+    color: #929daa;
+    font-size: 11px;
+}

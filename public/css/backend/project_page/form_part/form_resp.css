@@ -1,0 +1,78 @@
+/* =========================================
+   PROJECT FORM RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+    .project-form-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-bottom: 19px;
+    }
+
+    .project-form-header h1 {
+        font-size: 22px;
+    }
+
+    .project-back-btn {
+        width: 100%;
+    }
+
+    .project-form-intro {
+        padding: 16px;
+    }
+
+    .project-form-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .project-form-body {
+        padding: 21px 17px;
+    }
+
+    .project-form-footer {
+        padding: 15px 17px;
+    }
+
+    .project-cancel-btn,
+    .project-submit-btn {
+        flex: 1;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-form-header h1 {
+        font-size: 20px;
+    }
+
+    .project-form-breadcrumb {
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    .project-form-intro-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .project-form-intro p {
+        line-height: 1.6;
+    }
+
+    .project-form-footer {
+        flex-direction: column-reverse;
+    }
+
+    .project-cancel-btn,
+    .project-submit-btn {
+        width: 100%;
+        flex: auto;
+    }
+
+    .project-current-image img {
+        width: 125px;
+        height: 90px;
+    }
+}

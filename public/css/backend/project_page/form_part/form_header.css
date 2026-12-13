@@ -1,0 +1,65 @@
+
+/* =========================================
+   PROJECT FORM HEADER
+========================================= */
+
+.project-form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 2px 25px;
+}
+
+.project-form-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 9px;
+    color: #929daa;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.project-form-breadcrumb strong {
+    color: #198754;
+    font-weight: 700;
+}
+
+.project-form-header h1 {
+    margin: 0;
+    color: #263445;
+    font-size: 26px;
+    font-weight: 750;
+    letter-spacing: -.6px;
+}
+
+.project-form-header p {
+    margin: 7px 0 0;
+    color: #8994a2;
+    font-size: 13px;
+}
+
+.project-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 39px;
+    padding: 0 16px;
+    border: 1px solid #e0e6eb;
+    border-radius: 8px;
+    background: #fff;
+    color: #596777 !important;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration: none !important;
+    transition: all .2s ease;
+}
+
+.project-back-btn:hover {
+    border-color: #198754;
+    background: #eaf7ef;
+    color: #198754 !important;
+    transform: translateY(-1px);
+}

@@ -1,0 +1,66 @@
+
+/* =========================================
+   RESPONSIVE PROJECT INDEX
+========================================= */
+
+@media (max-width: 767px) {
+
+    .project-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-bottom: 18px;
+    }
+
+    .project-header h1 {
+        font-size: 22px;
+    }
+
+    .project-header-action,
+    .project-add-btn {
+        width: 100%;
+    }
+
+    .project-overview {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .project-overview-count {
+        align-items: flex-start;
+        padding-left: 63px;
+    }
+
+    .project-table-header {
+        padding: 17px;
+    }
+
+    .project-table-container {
+        padding: 5px 12px 12px;
+    }
+
+    .project-table {
+        min-width: 850px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .project-header h1 {
+        font-size: 20px;
+    }
+
+    .project-overview-info {
+        align-items: flex-start;
+    }
+
+    .project-overview-info p {
+        line-height: 1.6;
+    }
+
+    .project-overview-icon {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+    }
+}

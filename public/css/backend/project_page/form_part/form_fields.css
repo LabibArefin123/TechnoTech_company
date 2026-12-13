@@ -1,0 +1,72 @@
+
+/* =========================================
+   PROJECT FORM FIELDS
+========================================= */
+
+.project-form-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #425163;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-form-label span {
+    color: #dc3545;
+}
+
+.project-form-control {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #dfe5eb;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #354456;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: none !important;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.project-form-control::placeholder {
+    color: #aab3bd;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.project-form-control:hover {
+    border-color: #bdc9d2;
+}
+
+.project-form-control:focus {
+    border-color: #198754;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, .10) !important;
+    outline: none;
+}
+
+select.project-form-control {
+    cursor: pointer;
+}
+
+.project-field-help {
+    display: block;
+    margin-top: 8px;
+    color: #929daa;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.project-form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.project-form-control.is-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, .09) !important;
+}
+
+.invalid-feedback {
+    font-size: 11px;
+    font-weight: 500;
+}

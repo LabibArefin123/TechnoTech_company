@@ -1,0 +1,73 @@
+
+/* =========================================
+   PROJECT OVERVIEW
+========================================= */
+
+.project-index-wrapper {
+    padding-bottom: 25px;
+}
+
+.project-overview {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 23px;
+    margin-bottom: 20px;
+    border: 1px solid #e9eef2;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(35, 50, 65, .035);
+}
+
+.project-overview-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.project-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #eaf7ef;
+    color: #198754;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.project-overview-info h5 {
+    margin: 0 0 5px;
+    color: #283747;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.project-overview-info p {
+    margin: 0;
+    color: #8994a2;
+    font-size: 12px;
+}
+
+.project-overview-count {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+}
+
+.project-overview-count span {
+    color: #8994a2;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.project-overview-count strong {
+    color: #198754;
+    font-size: 26px;
+    font-weight: 750;
+    line-height: 1.2;
+}
