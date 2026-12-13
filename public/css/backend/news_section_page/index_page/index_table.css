@@ -1,0 +1,126 @@
+.section-table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.section-index-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.section-index-table thead th {
+    padding: 14px 18px;
+    color: #728078;
+    background: #f8faf9;
+    border-top: 0;
+    border-bottom: 1px solid #e9efeb;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.section-index-table tbody td {
+    padding: 16px 18px;
+    color: #53645a;
+    border-top: 0;
+    border-bottom: 1px solid #edf2ee;
+    vertical-align: middle;
+    font-size: 12px;
+}
+
+.section-index-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.section-index-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.section-index-table tbody tr:hover {
+    background: #f9fcfa;
+}
+
+.section-row-number {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 29px;
+    height: 29px;
+    color: #198754;
+    background: #eaf6ee;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.section-title-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.section-title-text {
+    color: #34483d;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.section-title-cell small {
+    color: #9aa69e;
+    font-size: 10px;
+}
+
+.section-subtitle-text {
+    color: #718078;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.section-empty-state {
+    padding: 45px 15px;
+    text-align: center;
+}
+
+.section-empty-state h5 {
+    margin: 0 0 8px;
+    color: #34483d;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.section-empty-state p {
+    margin: 0 0 17px;
+    color: #929e96;
+    font-size: 12px;
+}
+
+.section-empty-add-btn {
+    display: inline-flex;
+    padding: 9px 15px;
+    color: #198754;
+    background: #eaf6ee;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none !important;
+}
+
+.section-empty-add-btn:hover {
+    color: #146c43;
+    background: #dff0e4;
+}
+
+.section-index-pagination {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 22px;
+    border-top: 1px solid #edf2ee;
+}
+
+.section-index-pagination .pagination {
+    margin: 0;
+}

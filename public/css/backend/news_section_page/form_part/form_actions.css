@@ -1,0 +1,51 @@
+.section-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 27px;
+    background: #fafcfb;
+    border-top: 1px solid #edf2ee;
+}
+
+.section-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 39px;
+    padding: 9px 18px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.section-btn-primary {
+    color: #fff;
+    background: #198754;
+    border-color: #198754;
+}
+
+.section-btn-primary:hover {
+    color: #fff;
+    background: #146c43;
+    border-color: #146c43;
+    transform: translateY(-1px);
+}
+
+.section-btn-secondary,
+.section-btn-cancel {
+    color: #53645a;
+    background: #fff;
+    border-color: #dce6df;
+}
+
+.section-btn-secondary:hover,
+.section-btn-cancel:hover {
+    color: #198754;
+    background: #f3faf5;
+    border-color: #198754;
+}

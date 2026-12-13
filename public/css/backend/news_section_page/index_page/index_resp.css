@@ -1,0 +1,48 @@
+@media (max-width: 767.98px) {
+    .section-index-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-index-header h3 {
+        font-size: 22px;
+    }
+
+    .section-index-overview {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .section-overview-side {
+        align-items: flex-start;
+    }
+
+    .section-index-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .section-index-table {
+        min-width: 700px;
+    }
+
+    .section-index-pagination {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-index-add-btn {
+        width: 100%;
+    }
+
+    .section-index-header {
+        width: 100%;
+    }
+
+    .section-index-overview {
+        gap: 15px;
+    }
+}

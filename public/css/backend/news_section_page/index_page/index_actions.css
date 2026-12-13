@@ -1,0 +1,64 @@
+.section-table-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.section-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.section-action-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 52px;
+    min-height: 30px;
+    padding: 6px 10px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 750;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.section-action-view {
+    color: #2372a0;
+    background: #e7f3fb;
+    border-color: #d7eaf6;
+}
+
+.section-action-view:hover {
+    color: #fff;
+    background: #2372a0;
+    border-color: #2372a0;
+}
+
+.section-action-edit {
+    color: #198754;
+    background: #eaf6ee;
+    border-color: #d9ecdf;
+}
+
+.section-action-edit:hover {
+    color: #fff;
+    background: #198754;
+    border-color: #198754;
+}
+
+.section-action-delete {
+    color: #b33d48;
+    background: #fdebed;
+    border-color: #f7dadd;
+}
+
+.section-action-delete:hover {
+    color: #fff;
+    background: #dc3545;
+    border-color: #dc3545;
+}

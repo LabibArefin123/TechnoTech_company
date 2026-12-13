@@ -1,0 +1,47 @@
+.section-form-wrapper {
+    padding-bottom: 25px;
+}
+
+.section-form-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5ede7;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(34, 65, 46, 0.05);
+}
+
+.section-form-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px 27px;
+    border-bottom: 1px solid #edf2ee;
+}
+
+.section-form-card-header h5 {
+    margin: 0;
+    color: #2d4036;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.section-form-card-header p {
+    margin: 7px 0 0;
+    color: #829087;
+    font-size: 12px;
+}
+
+.section-form-step {
+    padding: 7px 11px;
+    color: #198754;
+    background: #eaf6ee;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.section-form-body {
+    padding: 28px 27px;
+}

@@ -3,7 +3,7 @@
 
 @section('title', 'Edit News')
 
-@section('css')
+@section('adminlte_css')
     <link rel="stylesheet" href="{{ asset('css/backend/news_page/form_part/news_form_header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/news_page/form_part/news_form_layout.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/news_page/form_part/news_form_fields.css') }}">

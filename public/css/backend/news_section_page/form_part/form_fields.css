@@ -1,0 +1,48 @@
+.section-input-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #34483d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.section-input-label span {
+    color: #dc3545;
+}
+
+.section-form-control {
+    min-height: 44px;
+    padding: 10px 13px;
+    color: #34483d;
+    background: #fff;
+    border: 1px solid #dce6df;
+    border-radius: 8px;
+    font-size: 13px;
+    box-shadow: none !important;
+    transition: all 0.2s ease;
+}
+
+.section-form-control::placeholder {
+    color: #a3afa7;
+}
+
+.section-form-control:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.10) !important;
+}
+
+.section-form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.section-input-hint {
+    display: block;
+    margin-top: 8px;
+    color: #929e96;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.section-form-body .invalid-feedback {
+    font-size: 11px;
+}

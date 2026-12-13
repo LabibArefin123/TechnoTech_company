@@ -1,0 +1,107 @@
+.section-index-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 25px;
+}
+
+.section-index-overview {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 23px 26px;
+    background: linear-gradient(115deg, #ffffff 0%, #f3faf5 100%);
+    border: 1px solid #e2eee5;
+    border-left: 4px solid #198754;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(34, 65, 46, 0.04);
+}
+
+.section-overview-label {
+    display: block;
+    margin-bottom: 7px;
+    color: #829087;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1px;
+}
+
+.section-overview-info h3 {
+    margin: 0;
+    color: #198754;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.section-overview-info p {
+    margin: 5px 0 0;
+    color: #829087;
+    font-size: 12px;
+}
+
+.section-overview-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 7px;
+}
+
+.section-overview-indicator {
+    padding: 7px 11px;
+    color: #167348;
+    background: #e5f4ea;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 0.4px;
+}
+
+.section-overview-description {
+    color: #829087;
+    font-size: 11px;
+}
+
+.section-index-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5ede7;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(34, 65, 46, 0.05);
+}
+
+.section-index-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 23px 25px;
+    border-bottom: 1px solid #edf2ee;
+}
+
+.section-index-card-header h5 {
+    margin: 0;
+    color: #2d4036;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.section-index-card-header p {
+    margin: 6px 0 0;
+    color: #829087;
+    font-size: 11px;
+}
+
+.section-index-card-label {
+    margin-bottom: 5px;
+}
+
+.section-index-count {
+    padding: 7px 12px;
+    color: #198754;
+    background: #eaf6ee;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}

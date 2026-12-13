@@ -1,0 +1,41 @@
+
+.section-show-preview {
+    padding: 30px 25px;
+    background: linear-gradient(120deg, #f4faf6 0%, #ffffff 100%);
+    border: 1px solid #e5efe8;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.section-show-preview-caption {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #198754;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.section-show-preview h3 {
+    margin: 0;
+    color: #263b32;
+    font-size: 25px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.section-show-preview p {
+    margin: 10px 0 0;
+    color: #829087;
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.section-show-preview-line {
+    width: 48px;
+    height: 3px;
+    margin: 20px auto 0;
+    background: #198754;
+    border-radius: 5px;
+}

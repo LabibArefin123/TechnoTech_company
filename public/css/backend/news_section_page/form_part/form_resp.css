@@ -1,0 +1,42 @@
+@media (max-width: 767.98px) {
+    .section-form-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-form-header h3 {
+        font-size: 22px;
+    }
+
+    .section-form-card-header {
+        padding: 21px;
+    }
+
+    .section-form-body {
+        padding: 22px 21px;
+    }
+
+    .section-form-footer {
+        padding: 16px 21px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-form-header {
+        gap: 15px;
+    }
+
+    .section-form-card-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .section-form-footer {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .section-form-footer .section-btn {
+        width: 100%;
+    }
+}
