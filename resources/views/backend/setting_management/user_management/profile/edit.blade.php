@@ -30,7 +30,7 @@
         $profileImage = $user->profile_picture ? asset($user->profile_picture) : asset('uploads/images/default.jpg');
     @endphp
 
-    <div class="container-fluid profile-edit-page">
+    <div class="container-fluid">
 
         {{-- Validation Errors --}}
         @if ($errors->any())

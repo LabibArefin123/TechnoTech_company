@@ -1,299 +1,69 @@
-@extends('adminlte::page')
+ @extends('adminlte::page')
 
-@section('title', 'System Settings')
+ @section('title', 'System Settings')
 
-@section('content_header')
-    <h3 class="mb-0">System Settings</h3>
-@stop
+ @section('adminlte_css')
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_base.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_accordion.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_items.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_components.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_resp.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_header.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_security_part.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_notification_part.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_system_part.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_logs_part.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_ui_part.css') }}">
+     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/setting_backup_part.css') }}">
+ @stop
 
-@section('content')
+ @section('content')
+     <div class="setting-page-heading">
+         <div class="setting-heading-icon">
+             <i class="fas fa-sliders-h"></i>
+         </div>
 
-    <div class="container-fluid">
+         <div class="setting-heading-content">
+             <span class="setting-heading-eyebrow">CONTROL CENTER</span>
+             <h3>System Settings</h3>
+             <p>Manage security, notifications, system preferences and maintenance.</p>
+         </div>
+     </div>
 
-        {{-- Main Settings Accordion --}}
-        <div class="accordion" id="settingsAccordion">
+     <div class="container-fluid setting-page-container">
+         <div class="setting-intro">
+             <div>
+                 <span class="setting-intro-label">CONFIGURATION</span>
+                 <h5>Manage Your Workspace</h5>
+                 <p>Choose a category below to view and configure its available options.</p>
+             </div>
 
-            {{-- Security Settings --}}
-            <div class="card" id="security">
-                <div class="card-header bg-primary text-white" data-toggle="collapse" data-target="#securitySettings"
-                    style="cursor:pointer;">
-                    <h5 class="mb-0">🔐 Security Settings</h5>
-                </div>
-                <div id="securitySettings" class="collapse show" data-parent="#settingsAccordion">
-                    <div class="card-body">
+             <div class="setting-intro-icon">
+                 <i class="fas fa-cog"></i>
+             </div>
+         </div>
 
-                        <ul class="list-group">
+         <div class="accordion setting-accordion" id="settingsAccordion">
+             {{-- Security Settings --}}
+             @include('backend.setting_management.setting_menu.partial_pages.part_1')
 
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.2fa') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Two-Factor Authentication (2FA)</strong><br>
-                                        <small class="text-muted">Enable/Disable 2FA, choose provider Email/SMS/App</small>
-                                    </div>
+             {{-- Notification Settings --}}
+             @include('backend.setting_management.setting_menu.partial_pages.part_2')
 
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
+             {{-- System Settings --}}
+             @include('backend.setting_management.setting_menu.partial_pages.part_3')
 
+             {{-- Logs --}}
+             @include('backend.setting_management.setting_menu.partial_pages.part_4')
 
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.password_policy') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Password Policy</strong><br>
-                                        Minimum length, symbols, numbers, expiry days
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
+             {{-- Integration --}}
+             @include('backend.setting_management.setting_menu.partial_pages.part_5')
 
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.timeout') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Session Timeout / Auto Logout</strong><br>
-                                        Auto logout after X minutes of inactivity
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
+             {{-- UI Settings --}}
+             @include('backend.setting_management.setting_menu.partial_pages.part_6')
 
-                            <li class="list-group-item">
-                                <strong>IP Whitelist</strong> (optional)<br>
-                                Allow specific IPs to access admin panel
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            {{-- Notification Settings --}}
-            <div class="card" id="notifications">
-                <div class="card-header bg-info text-white" data-toggle="collapse" data-target="#notificationSettings"
-                    style="cursor:pointer;">
-                    <h5 class="mb-0">🔔 Notification Settings</h5>
-                </div>
-                <div id="notificationSettings" class="collapse" data-parent="#settingsAccordion">
-                    <div class="card-body">
-
-                        <ul class="list-group">
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.notification.index') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Enable/Disable Notifications</strong><br>
-                                        Email, SMS, Web Push, In-App Alerts
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-
-                        </ul>
-
-                    </div>
-                </div>
-            </div>
-
-
-            {{-- System Settings --}}
-            <div class="card" id="system">
-                <div class="card-header bg-secondary text-white" data-toggle="collapse" data-target="#systemSettings"
-                    style="cursor:pointer;">
-                    <h5 class="mb-0">🛠️ System Settings</h5>
-                </div>
-                <div id="systemSettings" class="collapse" data-parent="#settingsAccordion">
-                    <div class="card-body">
-
-                        <ul class="list-group">
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.language') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Language Setting</strong><br>
-                                        Changes the system language like bangla -> english
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-                        </ul>
-                        <ul class="list-group">
-
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.datetime') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Date & Time Settings</strong><br>
-                                        Timezone, date format, time format
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-                        </ul>
-
-                    </div>
-                </div>
-            </div>
-
-            {{-- Logs --}}
-            <div class="card shadow-sm" id="logs">
-                <div class="card-header bg-gradient-dark text-white" data-toggle="collapse" data-target="#logSettings"
-                    style="cursor:pointer;">
-                    <h5 class="mb-0">
-                        📂 Logs & Debug Tools
-                    
-                    </h5>
-                </div>
-
-                <div id="logSettings" class="collapse" data-parent="#settingsAccordion">
-                    <div class="card-body p-0">
-
-                        <ul class="list-group list-group-flush">
-
-                            <!-- Error Logs -->
-                            <li class="list-group-item hover-shadow">
-                                <a href="{{ route('settings.logs') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center p-2">
-                                    <div>
-                                        <strong>📜 Error Logs</strong><br>
-                                        <small class="text-muted">
-                                            View, download, or clear system logs easily
-                                        </small>
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-
-                            <!-- Debugbar -->
-                            <li class="list-group-item hover-shadow">
-                                <a href="{{ route('settings.debugbar') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center p-2">
-                                    <div>
-                                        <strong>🛠 Debug Mode</strong><br>
-                                        <small class="text-muted">
-                                            Enable or disable debugging tools
-                                        </small>
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-
-                        </ul>
-
-                    </div>
-                </div>
-            </div>
-
-            {{-- Integration --}}
-            {{-- <div class="card" id="integration">
-                <div class="card-header bg-purple text-white" data-toggle="collapse" data-target="#integrationSettings"
-                    style="cursor:pointer;">
-                    <h5 class="mb-0">🌐 Integration Settings</h5>
-                </div>
-                <div id="integrationSettings" class="collapse" data-parent="#settingsAccordion">
-                    <div class="card-body">
-
-                        <ul class="list-group">
-
-                            <li class="list-group-item">
-                                <strong>SMS Gateway</strong><br>
-                                API key & Sender ID
-                            </li>
-
-                            <li class="list-group-item">
-                                <strong>Email SMTP</strong><br>
-                                Host, port, username, encryption
-                            </li>
-
-                            <li class="list-group-item">
-                                <strong>API Access Tokens</strong><br>
-                                External app integration, regenerate tokens
-                            </li>
-
-                        </ul>
-
-                    </div>
-                </div>
-            </div> --}}
-
-
-            {{-- UI Settings --}}
-            <div class="card" id="ui">
-                <div class="card-header bg-pink text-white" data-toggle="collapse" data-target="#uiSettings"
-                    style="cursor:pointer;">
-                    <h5 class="mb-0">🎨 UI Settings</h5>
-                </div>
-                <div id="uiSettings" class="collapse" data-parent="#settingsAccordion">
-                    <div class="card-body">
-
-                        <ul class="list-group">
-
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.theme') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Theme Mode</strong><br>
-                                        Light / Dark / Custom colors
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-
-                            <li class="list-group-item">
-                                <strong>Sidebar Settings</strong><br>
-                                Collapse by default, show/hide icons
-                            </li>
-
-                        </ul>
-
-                    </div>
-                </div>
-            </div>
-
-
-            {{-- Backup & Maintenance --}}
-            <div class="card" id="backup">
-                <div class="card-header bg-orange text-white" data-toggle="collapse" data-target="#backupSettings"
-                    style="cursor:pointer;">
-                    <h5 class="mb-0">💾 Backup & Maintenance</h5>
-                </div>
-                <div id="backupSettings" class="collapse" data-parent="#settingsAccordion">
-                    <div class="card-body">
-
-                        <ul class="list-group">
-
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.database.backup') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>System Backup</strong><br>
-                                        Create, download, schedule auto-backup
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-
-                            <li class="list-group-item">
-                                <a href="{{ route('settings.maintenance') }}"
-                                    class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <strong>Maintenance Mode</strong><br>
-                                        Enable/Disable, custom message
-                                    </div>
-                                    <i class="fas fa-chevron-right text-muted"></i>
-                                </a>
-                            </li>
-
-                        </ul>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="card mt-4">
-        <div class="card-body" style="height:50px;">
-            <!-- Intentionally left blank -->
-        </div>
-    </div>
-@stop
+             {{-- Backup & Maintenance --}}
+             @include('backend.setting_management.setting_menu.partial_pages.part_7')
+         </div>
+     </div>
+ @stop

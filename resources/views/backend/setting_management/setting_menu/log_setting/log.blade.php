@@ -47,8 +47,7 @@
             <div class="card-body border-bottom">
                 <form method="GET" action="{{ route('settings.logs') }}" class="row gy-2 gx-3">
                     <div class="col-md-3">
-                        <label class="form-label fw-bold">Select Time Range</label>
-                        <select name="range" id="range" class="form-select">
+                        <select name="range" class="form-select">
                             @php
                                 $ranges = [
                                     'today' => 'Today',
@@ -59,7 +58,6 @@
                                     '3months' => 'Past 3 Months',
                                     '6months' => 'Past 6 Months',
                                     '1year' => 'Past 1 Year',
-                                    'custom' => 'Custom Range',
                                     'all' => 'All Logs',
                                 ];
                             @endphp
@@ -72,19 +70,15 @@
                     </div>
 
                     <div class="col-md-3">
-                        <label class="form-label fw-bold">Start Date</label>
                         <input type="date" name="start_date" class="form-control" placeholder="Start date">
                     </div>
 
                     <div class="col-md-3">
-                        <label class="form-label fw-bold">End Date</label>
                         <input type="date" name="end_date" class="form-control" placeholder="End date">
                     </div>
 
-                    <div class="col-md-3">
-                        <button class="btn btn-primary mt-4 w-100">
-                            <i class="fas fa-search"></i> Filter
-                        </button>
+                    <div class="col-md-3 d-grid">
+                        <button class="btn btn-primary"><i class="fas fa-search"></i> Filter</button>
                     </div>
                 </form>
             </div>
@@ -116,5 +110,53 @@
 
 
 @section('js')
-    <script src="{{ asset('js/backend/setting_management/setting_menu/log_setting/index.js') }}"></script>
+    <script>
+        $(function() {
+
+            $('#logTables').DataTable({
+                processing: true,
+                serverSide: true,
+                ajax: {
+                    url: "{{ route('settings.logs') }}",
+                    data: function(d) {
+                        d.range = $('select[name=range]').val();
+                    }
+                },
+                columns: [{
+                        data: 'serial',
+                        name: 'serial'
+                    },
+                    {
+                        data: 'timestamp',
+                        name: 'timestamp'
+                    },
+                    {
+                        data: 'level',
+                        name: 'level',
+                        orderable: false
+                    },
+                    {
+                        data: 'message_display',
+                        name: 'message',
+                        orderable: false
+                    },
+                    {
+                        data: 'details',
+                        name: 'details',
+                        orderable: false,
+                        searchable: false
+                    }
+                ],
+                order: [
+                    [1, 'desc']
+                ],
+                pageLength: 25
+            });
+
+            $('select[name=range]').on('change', function() {
+                $('#logTables').DataTable().ajax.reload();
+            });
+
+        });
+    </script>
 @stop
