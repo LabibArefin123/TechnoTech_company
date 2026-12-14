@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
 use Illuminate\Http\Request;
 use App\Models\QuoteRequest;
 use Yajra\DataTables\DataTables;
@@ -48,7 +50,7 @@ class QuoteRequestController extends Controller
                 ->editColumn('message', function ($row) {
                     return $row->message
                         ? '<span title="' . e($row->message) . '">' .
-                        \Str::limit(e($row->message), 50) .
+                        Str::limit(e($row->message), 50) .
                         '</span>'
                         : '<span class="text-muted">No message</span>';
                 })
@@ -65,7 +67,11 @@ class QuoteRequestController extends Controller
                     return '
                         <a href="' . route('quote_requests.show', $row->id) . '" 
                            class="btn btn-sm btn-primary">
-                            <i class="fas fa-eye"></i>
+                           View
+                        </a>
+                        <a href="' . route('quote_requests.edit', $row->id) . '" 
+                           class="btn btn-sm btn-warning">
+                           Edit
                         </a>
                     ';
                 })
@@ -94,6 +100,44 @@ class QuoteRequestController extends Controller
 
         return view('backend.setting_management.quote_request.show', compact('quote'));
     }
+
+    public function edit($id)
+    {
+        $quote = QuoteRequest::findOrFail($id);
+
+        return view(
+            'backend.setting_management.quote_request.edit',
+            compact('quote')
+        );
+    }
+
+    public function update(Request $request, $id)
+    {
+        $quote = QuoteRequest::findOrFail($id);
+
+        $validated = $request->validate([
+            'name' => ['required', 'string', 'max:255'],
+            'phone' => ['required', 'string', 'max:20'],
+            'email' => ['nullable', 'email', 'max:255'],
+            'project_type' => ['nullable', 'string', 'max:255'],
+            'message' => ['nullable', 'string', 'max:10000'],
+        ]);
+
+        DB::transaction(function () use ($quote, $validated) {
+            $quote->update([
+                'name' => $validated['name'],
+                'phone' => $validated['phone'],
+                'email' => $validated['email'] ?? null,
+                'project_type' => $validated['project_type'] ?? null,
+                'message' => $validated['message'] ?? null,
+            ]);
+        });
+
+        return redirect()
+            ->route('quote_requests.show', $quote->id)
+            ->with('success', 'Quote request updated successfully.');
+    }
+
 
     /**
      * Store (frontend form submission)

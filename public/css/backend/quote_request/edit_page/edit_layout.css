@@ -1,0 +1,69 @@
+.quote-edit-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.8fr);
+    align-items: start;
+    gap: 18px;
+}
+
+.quote-edit-main,
+.quote-edit-sidebar {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.quote-edit-card {
+    overflow: hidden;
+    border: 1px solid #e8edf3;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(30, 50, 75, 0.04);
+}
+
+.quote-edit-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 20px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.quote-edit-section-icon {
+    display: flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #eaf2ff;
+    color: #3475cf;
+}
+
+.quote-edit-section-icon.message {
+    background: #f1edff;
+    color: #7656c8;
+}
+
+.quote-edit-section-icon.date {
+    background: #fff3e3;
+    color: #dc8b20;
+}
+
+.quote-edit-card-header h3 {
+    margin: 0 0 4px;
+    color: #29374a;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.quote-edit-card-header p {
+    margin: 0;
+    color: #8995a5;
+    font-size: 10px;
+}
+
+.quote-edit-card-body {
+    padding: 20px;
+}

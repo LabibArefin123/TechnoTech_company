@@ -1,0 +1,69 @@
+.quote-actions {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.quote-actions .btn {
+    display: inline-flex;
+    min-width: 63px;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.quote-actions .btn-view {
+    border-color: #2868c7;
+    background: #2868c7;
+    color: #fff;
+}
+
+.quote-actions .btn-edit {
+    border-color: #e6a23c;
+    background: #e6a23c;
+    color: #fff;
+}
+
+.quote-actions .btn:hover {
+    filter: brightness(0.94);
+    transform: translateY(-1px);
+}
+
+.quote-loading {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: 1px solid #e5ebf2;
+    border-radius: 8px;
+    background: #fff;
+    color: #526174;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.quote-alert {
+    margin-bottom: 16px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.quote-alert-success {
+    border: 1px solid #cdebd9;
+    background: #f0fbf4;
+    color: #218653;
+}
+
+.quote-alert-error {
+    border: 1px solid #f1caca;
+    background: #fff5f5;
+    color: #a52c35;
+}

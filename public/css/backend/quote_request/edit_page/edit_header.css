@@ -1,0 +1,73 @@
+.quote-edit-page {
+    padding-bottom: 30px;
+    color: #29374a;
+}
+
+.quote-edit-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 20px;
+    padding: 24px 28px;
+    border-radius: 13px;
+    background: linear-gradient(120deg, #173653, #28678a);
+    box-shadow: 0 8px 22px rgba(23, 54, 83, 0.13);
+}
+
+.quote-edit-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quote-edit-header-icon {
+    display: flex;
+    width: 53px;
+    height: 53px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    font-size: 22px;
+}
+
+.quote-edit-heading span {
+    color: #b9d9ed;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.quote-edit-heading h1 {
+    margin: 4px 0;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.quote-edit-heading p {
+    margin: 0;
+    color: #d1e3ef;
+    font-size: 11px;
+}
+
+.quote-edit-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 13px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none !important;
+}
+
+.quote-edit-back:hover {
+    background: rgba(255, 255, 255, 0.22);
+    color: #fff;
+}

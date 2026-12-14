@@ -1,0 +1,24 @@
+@media (max-width: 767px) {
+    .quote-page-header {
+        padding: 20px;
+    }
+
+    .quote-table-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .quote-table-body {
+        padding: 12px;
+    }
+
+    .quote-header-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .quote-page-header h1 {
+        font-size: 19px;
+    }
+}

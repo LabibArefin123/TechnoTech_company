@@ -1,0 +1,51 @@
+@media (max-width: 900px) {
+    .quote-show-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .quote-show-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .quote-show-actions {
+        width: 100%;
+    }
+
+    .quote-show-actions .quote-show-btn {
+        flex: 1;
+    }
+
+    .quote-show-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .quote-show-heading {
+        align-items: flex-start;
+        gap: 11px;
+    }
+
+    .quote-show-header-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .quote-show-heading h1 {
+        font-size: 18px;
+    }
+
+    .quote-info-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .quote-show-actions {
+        flex-direction: column;
+    }
+}

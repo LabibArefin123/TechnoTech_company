@@ -1,0 +1,120 @@
+.quote-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.quote-info-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #8995a5;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.quote-info-field div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #465468;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.quote-info-field div i {
+    width: 15px;
+    color: #8b9bad;
+    text-align: center;
+}
+
+.quote-message-content {
+    min-height: 100px;
+    padding: 16px;
+    border: 1px solid #edf0f4;
+    border-radius: 8px;
+    background: #fafbfd;
+    color: #596779;
+    font-size: 12px;
+    line-height: 1.9;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.quote-timeline {
+    position: relative;
+    display: flex;
+    gap: 12px;
+    padding-bottom: 20px;
+}
+
+.quote-timeline:last-child {
+    padding-bottom: 0;
+}
+
+.quote-timeline-dot {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+    margin-top: 4px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: #26975d;
+    box-shadow: 0 0 0 3px #dff3e8;
+}
+
+.quote-timeline-dot.updated {
+    background: #3475cf;
+    box-shadow: 0 0 0 3px #e2edfc;
+}
+
+.quote-timeline strong {
+    color: #465468;
+    font-size: 11px;
+}
+
+.quote-timeline p {
+    margin: 5px 0 0;
+    color: #8995a5;
+    font-size: 10px;
+}
+
+.quote-show-help {
+    display: flex;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid #dce9f7;
+    border-radius: 9px;
+    background: #f4f8fd;
+    color: #3972ad;
+}
+
+.quote-show-help > i {
+    margin-top: 2px;
+}
+
+.quote-show-help strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #315f8e;
+    font-size: 11px;
+}
+
+.quote-show-help p {
+    margin: 0;
+    color: #71869c;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.quote-show-alert {
+    margin-bottom: 16px;
+    padding: 12px 15px;
+    border: 1px solid #cdebd9;
+    border-radius: 8px;
+    background: #f0fbf4;
+    color: #218653;
+    font-size: 12px;
+}

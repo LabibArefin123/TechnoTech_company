@@ -1,0 +1,66 @@
+.quote-show-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.quote-summary-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #e8edf3;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(30, 50, 75, 0.035);
+}
+
+.quote-summary-icon {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 11px;
+}
+
+.quote-summary-icon.blue {
+    background: #eaf2ff;
+    color: #3475cf;
+}
+
+.quote-summary-icon.green {
+    background: #e8f8ef;
+    color: #23965c;
+}
+
+.quote-summary-icon.orange {
+    background: #fff3e3;
+    color: #dc8b20;
+}
+
+.quote-summary-item span {
+    display: block;
+    margin-bottom: 4px;
+    color: #8995a5;
+    font-size: 9px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.quote-summary-item strong {
+    display: block;
+    color: #29374a;
+    font-size: 12px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.quote-summary-item small {
+    display: block;
+    margin-top: 3px;
+    color: #8995a5;
+    font-size: 10px;
+}

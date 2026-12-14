@@ -1,0 +1,48 @@
+@media (max-width: 900px) {
+    .quote-edit-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .quote-edit-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .quote-edit-back {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 520px) {
+    .quote-edit-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-edit-heading {
+        align-items: flex-start;
+        gap: 11px;
+    }
+
+    .quote-edit-header-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .quote-edit-heading h1 {
+        font-size: 18px;
+    }
+
+    .quote-edit-footer {
+        flex-direction: column-reverse;
+    }
+
+    .quote-cancel-btn,
+    .quote-save-btn {
+        width: 100%;
+    }
+}

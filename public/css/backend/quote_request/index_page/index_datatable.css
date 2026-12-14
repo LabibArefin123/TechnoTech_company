@@ -1,0 +1,42 @@
+#quoteTable_wrapper .dataTables_filter input,
+#quoteTable_wrapper .dataTables_length select {
+    min-height: 34px;
+    border: 1px solid #dce3eb;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+#quoteTable_wrapper .dataTables_filter input:focus,
+#quoteTable_wrapper .dataTables_length select:focus {
+    border-color: #6a9bd4;
+    box-shadow: 0 0 0 3px rgba(52, 117, 207, 0.1);
+}
+
+#quoteTable_wrapper .dataTables_info {
+    padding-top: 15px;
+    color: #8995a5;
+    font-size: 11px;
+}
+
+#quoteTable_wrapper .pagination {
+    gap: 4px;
+}
+
+#quoteTable_wrapper .page-link {
+    border-radius: 5px !important;
+    color: #526174;
+    font-size: 11px;
+}
+
+#quoteTable_wrapper .page-item.active .page-link {
+    border-color: #2868c7;
+    background: #2868c7;
+    color: #fff;
+}
+
+.dataTables_processing {
+    z-index: 5;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
