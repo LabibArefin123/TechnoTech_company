@@ -1,0 +1,115 @@
+/* ==========================================
+   Activity Logs - Details Modal
+========================================== */
+
+#propertyModal .modal-content {
+    border: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 20px 65px rgba(15, 23, 42, 0.2);
+}
+
+#propertyModal .modal-header {
+    background: #202d43 !important;
+    padding: 19px 23px;
+    border: 0;
+}
+
+#propertyModal .modal-title {
+    font-size: 16px;
+    font-weight: 750;
+}
+
+#propertyModal .modal-title i {
+    color: #8ba5ff;
+    margin-right: 8px;
+}
+
+#propertyModal .modal-body {
+    padding: 24px;
+    background: #f8fafd;
+}
+
+#propertyModal .modal-footer {
+    padding: 15px 22px;
+    border-top: 1px solid #edf0f5;
+    background: #fff;
+}
+
+#propertyModal .modal-footer .btn {
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 650;
+    padding: 8px 14px;
+}
+
+#propertyModal .change-panel {
+    background: #fff;
+    border: 1px solid #e8edf4;
+    border-radius: 11px;
+    padding: 16px;
+    height: 100%;
+    overflow: hidden;
+}
+
+#propertyModal .change-panel h6 {
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+#propertyModal .change-panel.old-panel h6 {
+    color: #dc5555;
+}
+
+#propertyModal .change-panel.new-panel h6 {
+    color: #15976b;
+}
+
+#propertyModal .change-panel pre {
+    max-height: 260px;
+    overflow: auto;
+    background: #f7f9fc;
+    color: #40516a;
+    border: 1px solid #edf0f5;
+    border-radius: 8px;
+    padding: 13px;
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#propertyModal .json-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0 10px;
+    font-size: 12px;
+    font-weight: 750;
+    color: #46546b;
+}
+
+#propertyModal #modalProperties {
+    max-height: 330px;
+    overflow: auto;
+    background: #172235 !important;
+    color: #b8d8ff !important;
+    padding: 17px;
+    border-radius: 10px;
+    font-size: 11px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#propertyModal .modal-empty-state {
+    background: #fff;
+    padding: 22px;
+    border: 1px dashed #dce3ee;
+    border-radius: 9px;
+    text-align: center;
+    color: #8794a8;
+    font-size: 12px;
+}

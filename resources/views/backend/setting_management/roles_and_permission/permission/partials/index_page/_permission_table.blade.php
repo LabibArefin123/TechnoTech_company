@@ -37,7 +37,6 @@
                             @method('DELETE')
                             <button type="submit" class="btn btn-danger btn-sm"
                                 onclick="return confirm('Are you sure you want to delete this permission?')">
-                                <i class="fas fa-trash-alt me-1"></i>
                                 Delete
                             </button>
                         </form>

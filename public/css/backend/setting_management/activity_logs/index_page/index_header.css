@@ -1,0 +1,97 @@
+/* ==========================================
+   Activity Logs - Header
+========================================== */
+
+.activity-page {
+    --activity-primary: #4263eb;
+    --activity-primary-dark: #3451c7;
+    --activity-text: #263247;
+    --activity-muted: #8290a5;
+    --activity-border: #e9edf4;
+    --activity-surface: #ffffff;
+    color: var(--activity-text);
+}
+
+.activity-page .activity-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.activity-page .activity-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.activity-page .activity-heading-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: #edf2ff;
+    color: var(--activity-primary);
+    font-size: 21px;
+}
+
+.activity-page .activity-heading h4 {
+    font-size: 21px;
+    font-weight: 750;
+    margin: 0;
+    letter-spacing: -0.45px;
+}
+
+.activity-page .activity-heading p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: var(--activity-muted);
+}
+
+.activity-page .activity-filter-toggle {
+    border: 1px solid #dce4f3;
+    background: #fff;
+    color: #4263eb;
+    padding: 9px 16px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 650;
+    transition: 0.2s ease;
+}
+
+.activity-page .activity-filter-toggle:hover,
+.activity-page .activity-filter-toggle[aria-expanded="true"] {
+    background: #4263eb;
+    color: #fff;
+    border-color: #4263eb;
+    box-shadow: 0 5px 14px rgba(66, 99, 235, 0.18);
+}
+
+.activity-page .activity-main-card {
+    background: var(--activity-surface);
+    border: 1px solid var(--activity-border);
+    border-radius: 13px;
+    box-shadow: 0 3px 15px rgba(35, 50, 75, 0.045);
+    overflow: hidden;
+}
+
+.activity-page .activity-main-card .card-body {
+    padding: 20px;
+}
+
+.activity-page .activity-section-title {
+    font-size: 14px;
+    font-weight: 750;
+    margin: 0;
+    color: #303e54;
+}
+
+.activity-page .activity-section-subtitle {
+    font-size: 11px;
+    color: var(--activity-muted);
+    margin: 5px 0 0;
+}

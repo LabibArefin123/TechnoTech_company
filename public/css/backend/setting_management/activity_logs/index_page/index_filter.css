@@ -1,0 +1,97 @@
+/* ==========================================
+   Activity Logs - Filters
+========================================== */
+
+.activity-filter-card {
+    border: 1px solid #e8edf5;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(35, 50, 75, 0.045);
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.activity-filter-card .card-body {
+    padding: 22px;
+}
+
+.activity-filter-card .filter-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 14px;
+    font-weight: 750;
+    color: #34425a;
+    margin-bottom: 19px;
+}
+
+.activity-filter-card .filter-title i {
+    color: #4263eb;
+}
+
+.activity-filter-card .form-group {
+    margin-bottom: 15px;
+}
+
+.activity-filter-card label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #65738a;
+    margin-bottom: 7px;
+}
+
+.activity-filter-card .form-control {
+    height: 39px;
+    border: 1px solid #e0e6ef;
+    border-radius: 8px;
+    background: #fbfcfe;
+    color: #34425a;
+    font-size: 12px;
+    box-shadow: none;
+    transition: 0.2s ease;
+}
+
+.activity-filter-card .form-control:focus {
+    background: #fff;
+    border-color: #8ca5ff;
+    box-shadow: 0 0 0 3px rgba(66, 99, 235, 0.09);
+}
+
+.activity-filter-card .filter-actions {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    height: 100%;
+}
+
+.activity-filter-card .btn-filter {
+    height: 39px;
+    border: 0;
+    border-radius: 8px;
+    background: #4263eb;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 0 17px;
+    transition: 0.2s ease;
+}
+
+.activity-filter-card .btn-filter:hover {
+    background: #3451c7;
+    box-shadow: 0 4px 12px rgba(66, 99, 235, 0.2);
+}
+
+.activity-filter-card .btn-reset {
+    height: 39px;
+    border-radius: 8px;
+    border: 1px solid #e0e6ef;
+    background: #fff;
+    color: #64748b;
+    font-size: 12px;
+    padding: 0 13px;
+}
+
+.activity-filter-card .btn-reset:hover {
+    background: #f3f6fb;
+}

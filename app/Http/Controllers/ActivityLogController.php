@@ -9,12 +9,13 @@ use Yajra\DataTables\Facades\DataTables;
 
 class ActivityLogController extends Controller
 {
+
     public function index(Request $request)
     {
         if ($request->ajax()) {
 
             $query = Activity::query()
-                ->with('causer:id,name') // optimize
+                ->with('causer:id,name')
                 ->select([
                     'id',
                     'log_name',
@@ -24,105 +25,253 @@ class ActivityLogController extends Controller
                     'causer_id',
                     'causer_type',
                     'properties',
-                    'created_at'
-                ])
-                ->latest();
+                    'created_at',
+                ]);
 
-            /* =========================
-        🔥 FILTERS
-        ========================== */
+            /*
+        |--------------------------------------------------------------------------
+        | Source Filter
+        |--------------------------------------------------------------------------
+        */
 
-            // 🔹 Filter by source: real vs faker/system 
+            $source = $request->input('source', 'real');
 
-            $source = $request->source ?? 'real'; // 🔥 default 
+            // Empty source also defaults to real users.
+            if (empty($source)) {
+                $source = 'real';
+            }
+
             if ($source === 'real') {
-                $query->where('causer_type', 'App\Models\User');
+
+                $query->where('causer_type', \App\Models\User::class);
             } elseif ($source === 'faker') {
+
                 $query->where(function ($q) {
-                    $q->whereNull('causer_type')->orWhere('causer_type', '!=', 'App\Models\User');
+
+                    $q->whereNull('causer_type')
+                        ->orWhere('causer_type', '!=', \App\Models\User::class);
                 });
             }
 
-            // User filter (only real users)
+            /*
+        |--------------------------------------------------------------------------
+        | User Filter
+        |--------------------------------------------------------------------------
+        */
+
             if ($request->filled('user')) {
+
                 $query->where('causer_id', $request->user);
             }
 
-            // Log Name
+            /*
+        |--------------------------------------------------------------------------
+        | Log Name Filter
+        |--------------------------------------------------------------------------
+        */
+
             if ($request->filled('log_name')) {
-                $query->where('log_name', $request->log_name);
+
+                $query->where(
+                    'log_name',
+                    $request->log_name
+                );
             }
 
-            // Model filter
+            /*
+        |--------------------------------------------------------------------------
+        | Model Filter
+        |--------------------------------------------------------------------------
+        */
+
             if ($request->filled('model')) {
-                $query->where('subject_type', 'like', '%' . $request->model . '%');
+
+                $model = trim($request->model);
+
+                $query->where(
+                    'subject_type',
+                    'like',
+                    '%' . $model . '%'
+                );
             }
 
-            // Description filter
+            /*
+        |--------------------------------------------------------------------------
+        | Description Filter
+        |--------------------------------------------------------------------------
+        */
+
             if ($request->filled('description')) {
-                $query->where('description', 'like', '%' . $request->description . '%');
+
+                $query->where(
+                    'description',
+                    'like',
+                    '%' . trim($request->description) . '%'
+                );
             }
 
-            // Date range
-            if ($request->filled('from_date') && $request->filled('to_date')) {
-                $query->whereBetween('created_at', [
-                    $request->from_date . ' 00:00:00',
-                    $request->to_date . ' 23:59:59'
-                ]);
+            /*
+        |--------------------------------------------------------------------------
+        | Date Range Filter
+        |--------------------------------------------------------------------------
+        */
+
+            if ($request->filled('from_date')) {
+
+                $query->whereDate(
+                    'created_at',
+                    '>=',
+                    $request->from_date
+                );
             }
+
+            if ($request->filled('to_date')) {
+
+                $query->whereDate(
+                    'created_at',
+                    '<=',
+                    $request->to_date
+                );
+            }
+
+            // Latest activities first.
+            $query->latest('created_at');
+
+            /*
+        |--------------------------------------------------------------------------
+        | DataTables Response
+        |--------------------------------------------------------------------------
+        */
 
             return DataTables::of($query)
+
                 ->addIndexColumn()
 
-                // USER COLUMN → show name OR ID OR SYSTEM
+                // User
                 ->addColumn('user', function ($activity) {
+
                     if ($activity->causer) {
-                        return $activity->causer->name;
+
+                        return '<span class="activity-user">' .
+                            e($activity->causer->name) .
+                            '</span>';
                     }
 
                     if ($activity->causer_id) {
-                        return '<span class="text-warning">ID: ' . $activity->causer_id . '</span>';
+
+                        return '<span class="text-warning">' .
+                            'ID: ' . e($activity->causer_id) .
+                            '</span>';
                     }
 
                     return '<span class="text-muted">System</span>';
                 })
 
-                // LOG TYPE (colored)
+                // Log Type
                 ->addColumn('log', function ($activity) {
+
                     $color = match ($activity->log_name) {
+
                         'created' => 'success',
+
                         'updated' => 'warning',
+
                         'deleted' => 'danger',
-                        default => 'info'
+
+                        default => 'info',
                     };
-                    return '<span class="badge badge-' . $color . '">' . ucfirst($activity->log_name) . '</span>';
+
+                    return '<span class="badge badge-' . $color . '">' .
+                        e(ucfirst($activity->log_name)) .
+                        '</span>';
                 })
 
-                ->editColumn('description', fn($a) => ucfirst($a->description))
+                // Description
+                ->editColumn('description', function ($activity) {
 
-                ->addColumn('model', fn($a) => '<span class="badge badge-secondary">' . class_basename($a->subject_type) . '</span>')
+                    return e(ucfirst($activity->description));
+                })
 
+                // Model
+                ->addColumn('model', function ($activity) {
+
+                    $model = $activity->subject_type
+                        ? class_basename($activity->subject_type)
+                        : 'System';
+
+                    return '<span class="activity-model">' .
+                        e($model) .
+                        '</span>';
+                })
+
+                // Details Button
                 ->addColumn('details', function ($activity) {
-                    $properties = htmlspecialchars(json_encode($activity->properties), ENT_QUOTES, 'UTF-8');
-                    return '<button class="btn btn-info btn-sm" data-toggle="modal" data-target="#propertyModal" data-properties="' . $properties . '" data-id="' . $activity->id . '"><i class="fas fa-eye"></i></button>';
+
+                    $properties = htmlspecialchars(
+                        json_encode($activity->properties ?? [], JSON_UNESCAPED_UNICODE),
+                        ENT_QUOTES,
+                        'UTF-8'
+                    );
+
+                    return '
+                    <button
+                        type="button"
+                        class="btn btn-outline-primary btn-sm"
+                        data-toggle="modal"
+                        data-target="#propertyModal"
+                        data-properties="' . $properties . '"
+                        data-id="' . e($activity->id) . '">
+
+                        <i class="fas fa-eye"></i>
+
+                    </button>
+                ';
                 })
 
-                ->addColumn('date', fn($a) => '<span title="' . $a->created_at->format('d M Y H:i:s') . '">' . $a->created_at->diffForHumans() . '</span>')
+                // Date
+                ->addColumn('date', function ($activity) {
 
-                ->rawColumns(['user', 'log', 'model', 'details', 'date'])
+                    return '<span class="activity-date"
+                    title="' . e($activity->created_at->format('d M Y H:i:s')) . '">
+
+                    <i class="far fa-clock mr-1"></i>
+
+                    ' . e($activity->created_at->diffForHumans()) . '
+
+                </span>';
+                })
+
+                ->rawColumns([
+                    'user',
+                    'log',
+                    'model',
+                    'details',
+                    'date',
+                ])
+
                 ->make(true);
         }
 
-        // 🔥 FILTER OPTIONS
-        $users = \App\Models\User::pluck('name', 'id');
+        /*
+    |--------------------------------------------------------------------------
+    | Filter Options
+    |--------------------------------------------------------------------------
+    */
+
+        $users = \App\Models\User::orderBy('name')
+            ->pluck('name', 'id');
 
         $sources = [
             'real'  => 'Original User Actions',
-            'faker' => 'Seeder / System Logs'
+            'faker' => 'Seeder / System Logs',
         ];
 
-        return view('backend.activity_logs.index', compact('users', 'sources'));
+        return view(
+            'backend.activity_logs.index',
+            compact('users', 'sources')
+        );
     }
+
 
     public function destroy($id)
     {

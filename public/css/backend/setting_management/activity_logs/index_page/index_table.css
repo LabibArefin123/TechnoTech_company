@@ -1,0 +1,118 @@
+/* ==========================================
+   Activity Logs - DataTable
+========================================== */
+
+.activity-table-wrapper {
+    padding: 0 !important;
+    overflow-x: auto;
+}
+
+.activity-table {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    margin: 0 !important;
+    color: #45536a;
+    font-size: 12px;
+}
+
+.activity-table thead th {
+    background: #f6f8fc;
+    color: #68768b;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.55px;
+    padding: 15px 12px !important;
+    border-top: 1px solid #edf0f5 !important;
+    border-bottom: 1px solid #e9edf4 !important;
+    white-space: nowrap;
+}
+
+.activity-table tbody td {
+    padding: 14px 12px !important;
+    vertical-align: middle !important;
+    border-top: 1px solid #f0f2f6 !important;
+    color: #46546b;
+}
+
+.activity-table tbody tr {
+    transition: background 0.18s ease;
+}
+
+.activity-table tbody tr:hover {
+    background: #f8faff !important;
+}
+
+.activity-table .activity-user {
+    font-weight: 700;
+    color: #34425a;
+}
+
+.activity-table .activity-description {
+    max-width: 260px;
+    white-space: normal;
+    line-height: 1.6;
+}
+
+.activity-table .activity-model {
+    display: inline-flex;
+    padding: 5px 9px;
+    background: #f0f4ff;
+    color: #4263eb;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.activity-table .activity-date {
+    color: #8290a5;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.activity-table .btn {
+    border-radius: 7px;
+    font-size: 11px;
+    padding: 5px 10px;
+}
+
+.activity-page .dataTables_wrapper {
+    font-size: 12px;
+}
+
+.activity-page .dataTables_wrapper .dataTables_length select,
+.activity-page .dataTables_wrapper .dataTables_filter input {
+    border: 1px solid #e0e6ef;
+    border-radius: 7px;
+    padding: 5px 9px;
+    outline: none;
+    background: #fff;
+}
+
+.activity-page .dataTables_wrapper .dataTables_filter input:focus {
+    border-color: #8ca5ff;
+}
+
+.activity-page .dataTables_wrapper .dataTables_info {
+    color: #8290a5;
+    font-size: 11px;
+    padding-top: 16px;
+}
+
+.activity-page .dataTables_wrapper .pagination {
+    gap: 4px;
+    margin-top: 12px;
+}
+
+.activity-page .dataTables_wrapper .page-link {
+    border: 1px solid #e7ebf2;
+    border-radius: 6px !important;
+    color: #52627b;
+    font-size: 11px;
+}
+
+.activity-page .dataTables_wrapper .page-item.active .page-link {
+    background: #4263eb;
+    border-color: #4263eb;
+}

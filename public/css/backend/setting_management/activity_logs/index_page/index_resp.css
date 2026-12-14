@@ -1,0 +1,78 @@
+/* ==========================================
+   Activity Logs - Responsive
+========================================== */
+
+@media (max-width: 991.98px) {
+    .activity-filter-card .filter-actions {
+        align-items: center;
+    }
+
+    .activity-page .activity-main-card .card-body {
+        padding: 15px;
+    }
+
+    #propertyModal .modal-dialog {
+        margin: 15px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .activity-page .activity-header {
+        align-items: flex-start;
+    }
+
+    .activity-page .activity-heading h4 {
+        font-size: 18px;
+    }
+
+    .activity-page .activity-heading-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .activity-filter-card .card-body {
+        padding: 16px;
+    }
+
+    .activity-filter-card .filter-actions {
+        margin-top: 5px;
+    }
+
+    .activity-filter-card .btn-filter,
+    .activity-filter-card .btn-reset {
+        flex: 1;
+    }
+
+    #propertyModal .modal-body {
+        padding: 15px;
+    }
+
+    #propertyModal .modal-footer {
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+}
+
+@media (max-width: 480px) {
+    .activity-page .activity-header {
+        flex-direction: column;
+    }
+
+    .activity-page .activity-filter-toggle {
+        width: 100%;
+    }
+
+    .activity-page .activity-main-card .card-body {
+        padding: 10px;
+    }
+
+    .activity-page .activity-heading p {
+        max-width: 230px;
+        line-height: 1.5;
+    }
+
+    #propertyModal .modal-dialog {
+        margin: 8px;
+    }
+}
