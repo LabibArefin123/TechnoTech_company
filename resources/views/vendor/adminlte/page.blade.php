@@ -13,6 +13,14 @@
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_animations.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/skeleton_loader.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/footer.css') }}">
+{{-- Start of Image Modal CSS --}}
+<link rel="stylesheet" href="{{ asset('css/backend/global_variables/image_modal/image_modal_base.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_variables/image_modal/image_modal_content.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_variables/image_modal/image_modal_resp.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_variables/image_modal/image_modal_info.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_variables/image_modal/image_modal_animation.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_variables/image_modal/image_modal_toolbar.css') }}">
+{{-- End of Image Modal CSS --}}
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
@@ -25,8 +33,7 @@
         <div id="adminSkeleton">
             @include('backend.skeleton.adminlte_skeleton')
         </div>
-        @include('backend.modal.confirm')
-        @include('backend.modal.image-zoom')
+        @include('backend.global_modal.confirm')
         {{-- Preloader --}}
         @if ($preloaderHelper->isPreloaderEnabled())
             @include('adminlte::partials.common.preloader')
@@ -53,6 +60,7 @@
 
         {{-- Footer --}}
         @include('frontend.layouts.footer')
+        @include('backend.global_modal.image_modal')
         @hasSection('footer')
             @yield('footer')
         @endif
@@ -85,8 +93,11 @@
     <script src="{{ asset('js/backend/page/notification.js') }}"></script>
     <script src="{{ asset('js/backend/page/confirm_leave.js') }}"></script>
     <script src="{{ asset('js/backend/page/skeleton_load.js') }}"></script>
-    <script src="{{ asset('js/backend/page/image-zoom.js') }}"></script>
     <script src="{{ asset('js/backend/page/draft.js') }}"></script>
+
+    <script src="{{ asset('js/backend/global_functions/image_modal/image_modal.js') }}"></script>
+    <script src="{{ asset('js/backend/global_functions/image_modal/image_modal_info.js') }}"></script>
+    <script src="{{ asset('js/backend/global_functions/image_modal/image_modal_load.js') }}"></script>
     <!-- start of data table format table -->
     <!-- end of data table format table -->
 

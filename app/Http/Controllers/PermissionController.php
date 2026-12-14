@@ -3,16 +3,24 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
+use Illuminate\Support\Facades\DB;
 use Spatie\Permission\Models\Permission;
 use Spatie\Permission\Models\Role;
-use Illuminate\Support\Facades\DB;
+use Spatie\Permission\PermissionRegistrar;
 
 class PermissionController extends Controller
 {
     public function index()
     {
-        $permissions = Permission::all();
-        return view('backend.setting_management.roles_and_permission.permission.index', compact('permissions'));
+        $permissions = Permission::withCount('roles')
+            ->orderBy('name')
+            ->get();
+
+        return view(
+            'backend.setting_management.roles_and_permission.permission.index',
+            compact('permissions')
+        );
     }
 
     public function store(Request $request)
@@ -32,7 +40,6 @@ class PermissionController extends Controller
                 &$existingPermissions
             ) {
                 foreach ($validated['permissions'] as $permissionName) {
-
                     $permissionName = trim($permissionName);
 
                     if ($permissionName === '') {
@@ -52,8 +59,7 @@ class PermissionController extends Controller
                 }
             });
 
-            app(\Spatie\Permission\PermissionRegistrar::class)
-                ->forgetCachedPermissions();
+            app(PermissionRegistrar::class)->forgetCachedPermissions();
 
             return response()->json([
                 'success' => true,
@@ -64,7 +70,6 @@ class PermissionController extends Controller
                 'existing' => $existingPermissions,
             ]);
         } catch (\Throwable $e) {
-
             return response()->json([
                 'success' => false,
                 'message' => 'Failed to create permissions.',
@@ -72,7 +77,6 @@ class PermissionController extends Controller
             ], 500);
         }
     }
-
 
     public function assignPermissionToRole(Request $request)
     {
@@ -86,44 +90,90 @@ class PermissionController extends Controller
 
         $role->syncPermissions($validated['permissions'] ?? []);
 
+        app(PermissionRegistrar::class)->forgetCachedPermissions();
+
         return redirect()->back()->with(
             'success',
             'Permissions updated for the role.'
         );
     }
+
+    public function show($id)
+    {
+        $permission = Permission::with([
+            'roles' => function ($query) {
+                $query->orderBy('name');
+            },
+        ])->findOrFail($id);
+
+        return view(
+            'backend.setting_management.roles_and_permission.permission.show',
+            compact('permission')
+        );
+    }
+
     public function edit($id)
     {
         $permission = Permission::findOrFail($id);
-        return view('backend.setting_management.roles_and_permission.permission.edit', compact('permission'));
+
+        return view(
+            'backend.setting_management.roles_and_permission.permission.edit',
+            compact('permission')
+        );
     }
 
     public function update(Request $request, $id)
     {
         $permission = Permission::findOrFail($id);
-        $request->validate([
-            'name' => 'required|unique:permissions,name,' . $permission->id,
-            'guard_name' => 'nullable|in:web,api',
+
+        $validated = $request->validate([
+            'name' => [
+                'required',
+                'string',
+                'max:255',
+                Rule::unique('permissions')
+                    ->where('guard_name', $request->input(
+                        'guard_name',
+                        $permission->guard_name
+                    ))
+                    ->ignore($permission->id),
+            ],
+            'guard_name' => ['required', 'string', 'in:web,api'],
         ]);
 
-        $permission->update($request->only('name', 'guard_name'));
-        return redirect()->route('permissions.index')->with('success', 'Permission updated successfully.');
+        $permission->update($validated);
+
+        app(PermissionRegistrar::class)->forgetCachedPermissions();
+
+        return redirect()
+            ->route('permissions.index')
+            ->with('success', 'Permission updated successfully.');
     }
 
     public function destroy($id)
     {
-        Permission::destroy($id);
+        $permission = Permission::findOrFail($id);
+
+        $permission->delete();
+
+        app(PermissionRegistrar::class)->forgetCachedPermissions();
+
         return back()->with('success', 'Permission deleted successfully.');
     }
 
     public function deleteSelected(Request $request)
     {
-        $request->validate([
-            'ids' => 'required|array',
-            'ids.*' => 'exists:permissions,id'
+        $validated = $request->validate([
+            'ids' => ['required', 'array'],
+            'ids.*' => ['required', 'exists:permissions,id'],
         ]);
 
-        Permission::whereIn('id', $request->ids)->delete();
+        Permission::whereIn('id', $validated['ids'])->delete();
 
-        return response()->json(['message' => 'Selected permission deleted successfully.']);
+        app(PermissionRegistrar::class)->forgetCachedPermissions();
+
+        return response()->json([
+            'message' => 'Selected permissions deleted successfully.',
+        ]);
     }
 }

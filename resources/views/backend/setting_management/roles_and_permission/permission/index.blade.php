@@ -2,22 +2,38 @@
 
 @section('title', 'Permissions List')
 
-@section('content_header')
-    <div class="d-flex justify-content-between">
-        <h1>Permissions List</h1>
-
-        @if (auth()->user()->hasRole('admin'))
-            <button type="button" id="delete-selected" class="btn btn-danger btn-sm ms-2 d-none" title="Delete Selected">
-                <i class="fas fa-trash-alt me-1"></i> Delete Selected
-            </button>
-        @endif
-    </div>
+@section('adminlte_css')
+    {{-- Permission Generator --}}
+    <link rel="stylesheet"
+        href="{{ asset('css/backend/setting_management/permission/index_page/permission_generator.css') }}">
+    {{-- Permission Modal --}}
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/permission/index_page/permission_modal.css') }}">
+    {{-- Permission Table --}}
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/permission/index_page/permission_table.css') }}">
+    {{-- Permission Buttons --}}
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/permission/index_page/permission_buttons.css') }}">
+    {{-- Permission Pagination --}}
+    <link rel="stylesheet"
+        href="{{ asset('css/backend/setting_management/permission/index_page/permission_pagination.css') }}">
+    {{-- Permission Responsive --}}
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/permission/index_page/permission_resp.css') }}">
 @stop
 
 @section('content')
+    <div class="d-flex justify-content-between align-items-center">
+        <h1>Permissions List</h1>
+        @if (auth()->user()->hasRole('admin'))
+            <button type="button" id="delete-selected" class="btn btn-danger btn-sm">
+                <i class="fas fa-trash-alt me-1"></i>
+                Delete Selected
+            </button>
+        @endif
+    </div>
+    {{-- Validation Errors --}}
     @if ($errors->any())
         <div class="alert alert-danger">
             <strong>There were some problems with your input.</strong>
+
             <ul class="mb-0">
                 @foreach ($errors->all() as $error)
                     <li>{{ $error }}</li>
@@ -27,93 +43,23 @@
     @endif
 
     <div class="card">
-        <div id="selection-info" class="d-none mb-3">
-            <div class="d-flex align-items-center justify-content-between bg-light border rounded px-3 py-2 shadow-sm">
-
-                <div class="d-flex align-items-center">
-                    <i class="fas fa-check-circle text-success me-2"></i>
-
-                    <span id="selection-text" class="fw-semibold text-dark">
-                        0 permissions selected
-                    </span>
-                </div>
-
-                <button type="button" id="clear-selection" class="btn btn-sm btn-outline-secondary">
-                    Clear
-                </button>
-
-            </div>
-        </div>
         <div class="card-body">
-            <!-- Add Permission Form -->
-            <form method="POST" action="{{ route('permissions.store') }}">
-                @csrf
-                <div class="card mb-4">
-                    <div class="card-header">
-                        <h5 class="card-title mb-0">Add New Permission</h5>
-                    </div>
-                    <div class="card-body">
-                        <div class="form-group mb-3">
-                            <label for="name">Permission Name <span class="text-danger">*</span></label>
-                            <input type="text" class="form-control" name="name" value="{{ old('name') }}"
-                                placeholder="Enter permission name" required>
-                        </div>
-                    </div>
-                    <div class="card-footer">
-                        <button type="submit" class="btn btn-primary">Save Permission</button>
-                    </div>
-                </div>
-            </form>
+            {{-- Permission Generator --}}
+            @include('backend.setting_management.roles_and_permission.permission.partials.index_page._permission_generator')
 
-            <!-- Permissions Table -->
-            <table id="dataTables" class="table table-bordered table-striped">
-                <thead>
-                    <tr>
-                        <th></th>
-                        <th>SL</th>
-                        <th>Permission Name</th>
-                        <th class="text-center">Guard</th>
-                        <th class="text-center">Action</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @foreach ($permissions as $permission)
-                        <tr>
-                            <td>
-                                <input type="checkbox" class="row-checkbox" value="{{ $permission->id }}">
-                            </td>
-                            <td>{{ $loop->iteration }}</td>
-                            <td>{{ $permission->name }}</td>
-                            <td class="text-center">{{ $permission->guard_name }}</td>
-                            <td class="text-center">
-                                <a href="{{ route('permissions.edit', $permission->id) }}"
-                                    class="btn btn-warning btn-sm">Edit</a>
-                                <form action="{{ route('permissions.destroy', $permission->id) }}" method="POST"
-                                    style="display:inline-block;">
-                                    @csrf
-                                    @method('DELETE')
-                                    <button onclick="return confirm('Are you sure?')" type="submit"
-                                        class="btn btn-danger btn-sm">
-                                        Delete
-                                    </button>
-                                </form>
-                            </td>
-                        </tr>
-                    @endforeach
-                </tbody>
-            </table>
-        </div>
-    </div>
-    <div class="card mt-4">
-        <div class="card-body" style="height:50px;">
-            <!-- spacing card -->
+            {{-- Hidden Permission Save Form --}}
+            <form method="POST" action="{{ route('permissions.store') }}" id="permissionSaveForm">
+                @csrf
+            </form>
+            {{-- Permission Generator Modal --}}
+            @include('backend.setting_management.roles_and_permission.permission.partials.index_page._permission_generator_modal')
+
+            {{-- Permissions Table --}}
+            @include('backend.setting_management.roles_and_permission.permission.partials.index_page._permission_table')
         </div>
     </div>
 @stop
+
 @section('js')
-    <script>
-        window.deletePermissionUrl = "{{ route('permissions.deleteSelected') }}";
-        window.csrfToken = "{{ csrf_token() }}";
-    </script>
-    <script src="{{ asset('js/backend/setting_management/roles_and_permission/permission/index.js') }}"></script>
-@endsection
+    @include('backend.setting_management.roles_and_permission.permission.partials.index_page._permission_scripts')
+@stop

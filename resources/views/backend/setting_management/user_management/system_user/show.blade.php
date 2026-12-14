@@ -26,6 +26,7 @@
             <span>Back to Users</span>
         </a>
     </div>
+    
     @php
         $roleName = $user->getRoleNames()->first();
         $profileImage = $user->profile_picture ?: 'uploads/images/default.jpg';
