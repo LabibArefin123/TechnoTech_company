@@ -6,6 +6,7 @@ use App\Models\Organization;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Pagination\Paginator;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -33,6 +34,7 @@ class AppServiceProvider extends ServiceProvider
         View::share('orgLogo', $org?->organization_logo_name ?? 'ORG');
         View::share('orgPicture', $org?->organization_picture);
 
+        Paginator::useBootstrap();
         // ✅ Fix: Use View Composer (runs AFTER auth is ready)
         View::composer('*', function () {
             if (Auth::check() && Auth::user()->is_debugbar) {

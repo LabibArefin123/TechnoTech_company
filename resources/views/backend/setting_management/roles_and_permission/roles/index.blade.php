@@ -115,12 +115,12 @@
                                     <div class="role-index-actions">
                                         <a href="{{ route('roles.show', $role->id) }}"
                                             class="role-index-action-btn role-index-view-btn" title="View Role">
-                                            <i class="fas fa-eye"></i>
+                                            View
                                         </a>
 
                                         <a href="{{ route('roles.edit', $role->id) }}"
                                             class="role-index-action-btn role-index-edit-btn" title="Edit Role">
-                                            <i class="fas fa-edit"></i>
+                                            Edit
                                         </a>
 
                                         <form action="{{ route('roles.destroy', $role->id) }}" method="POST"
@@ -131,7 +131,7 @@
 
                                             <button type="submit" class="role-index-action-btn role-index-delete-btn"
                                                 title="Delete Role">
-                                                <i class="fas fa-trash-alt"></i>
+                                                Delete
                                             </button>
                                         </form>
                                     </div>

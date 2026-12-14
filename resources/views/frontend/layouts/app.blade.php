@@ -103,7 +103,7 @@
         @include('frontend.components.email_modal_footer')
         @include('frontend.components.phone_modal_footer')
         @include('frontend.components.location_modal_footer')
-        @include('backend.modal.image-zoom')
+        @include('backend.global_modal.image-zoom')
 
         @if (!request()->routeIs(['login', 'register', 'password.*']))
             @include('frontend.components.setting_float_modal')
