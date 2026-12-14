@@ -1,0 +1,44 @@
+.profile-reveal {
+    animation: profileReveal 0.65s ease both;
+}
+
+.profile-overview-card {
+    animation: profileReveal 0.55s ease both;
+}
+
+.profile-overview-row > div:nth-child(2) .profile-overview-card {
+    animation-delay: 0.08s;
+}
+
+.profile-overview-row > div:nth-child(3) .profile-overview-card {
+    animation-delay: 0.16s;
+}
+
+.profile-information-card,
+.profile-completion-card,
+.profile-security-card {
+    animation: profileReveal 0.65s ease both;
+}
+
+@keyframes profileReveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .profile-reveal,
+    .profile-overview-card,
+    .profile-information-card,
+    .profile-completion-card,
+    .profile-security-card {
+        animation: none !important;
+        transition: none !important;
+    }
+}

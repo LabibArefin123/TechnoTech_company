@@ -5,6 +5,8 @@
 <link rel="icon" type="image/png" href="{{ asset('uploads/images/icon.png') }}">
 
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/custom_navbar.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/backend-layout.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/backend-color.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_components.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_datatable.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_search.css') }}">

@@ -1,0 +1,148 @@
+.edit-profile-card {
+    overflow: hidden;
+    border: 1px solid #edf0f4;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(31, 45, 61, 0.045);
+}
+
+.edit-card-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 22px 24px;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.edit-card-heading-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #e8f6ef;
+    color: #198754;
+    font-size: 17px;
+}
+
+.edit-card-header h4 {
+    margin: 0 0 5px;
+    color: #28364a;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.edit-card-header p {
+    margin: 0;
+    color: #929eae;
+    font-size: 11px;
+}
+
+.profile-image-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+}
+
+.profile-preview-wrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.profile-image-preview {
+    width: 125px;
+    height: 125px;
+    border: 4px solid #eaf2ed;
+    border-radius: 50%;
+    background: #f4f7f5;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(31, 45, 61, 0.08);
+}
+
+.profile-image-upload-icon {
+    position: absolute;
+    right: 0;
+    bottom: 5px;
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    background: #198754;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.profile-image-upload-icon:hover {
+    background: #146c43;
+    transform: scale(1.08);
+}
+
+.profile-image-details {
+    min-width: 0;
+}
+
+.profile-image-details h5 {
+    margin: 0 0 5px;
+    color: #29374a;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.profile-image-details > span {
+    color: #198754;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.profile-image-details p {
+    margin: 10px 0 14px;
+    color: #929eae;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.choose-image-btn,
+.remove-image-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 7px 8px 0;
+    padding: 9px 13px;
+    border: 0;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.choose-image-btn {
+    background: #198754;
+    color: #fff;
+}
+
+.choose-image-btn:hover {
+    background: #146c43;
+}
+
+.remove-image-btn {
+    background: #f1f4f6;
+    color: #657386;
+}
+
+.remove-image-btn:hover {
+    background: #e6eaee;
+    color: #344256;
+}
+
+.selected-image-name {
+    display: block;
+    color: #8b97a6;
+    font-size: 10px;
+    overflow-wrap: anywhere;
+}

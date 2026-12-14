@@ -1,0 +1,85 @@
+@media (max-width: 991.98px) {
+    .profile-hero {
+        padding: 27px;
+    }
+
+    .profile-hero-action {
+        display: none;
+    }
+
+    .profile-information-card {
+        height: auto;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .profile-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .profile-edit-btn {
+        align-self: flex-start;
+    }
+
+    .profile-hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .profile-avatar {
+        width: 105px;
+        height: 105px;
+    }
+
+    .profile-hero-info h2 {
+        font-size: 23px;
+    }
+
+    .profile-hero-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .information-card-body {
+        grid-template-columns: 1fr;
+    }
+
+    .information-card-header {
+        padding: 18px;
+    }
+
+    .information-card-body {
+        padding: 8px 17px;
+    }
+
+    .information-card-footer {
+        padding: 16px 18px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 420px) {
+    .profile-hero {
+        padding: 22px;
+        border-radius: 13px;
+    }
+
+    .profile-page-header h1 {
+        font-size: 23px;
+    }
+
+    .profile-overview-card {
+        padding: 16px;
+    }
+
+    .information-status {
+        display: none;
+    }
+
+    .profile-completion-card {
+        padding: 19px;
+    }
+}

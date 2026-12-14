@@ -1,0 +1,85 @@
+@media (max-width: 991.98px) {
+    .edit-sidebar-card {
+        height: auto;
+    }
+
+    .edit-page-header {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .edit-page-header {
+        flex-direction: column;
+    }
+
+    .edit-back-btn {
+        align-self: flex-start;
+    }
+
+    .edit-card-header {
+        padding: 18px;
+    }
+
+    .edit-card-body {
+        padding: 19px;
+    }
+
+    .profile-image-content {
+        align-items: flex-start;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .profile-image-preview {
+        width: 95px;
+        height: 95px;
+    }
+
+    .edit-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .cancel-edit-btn,
+    .save-profile-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .edit-page-header h1 {
+        font-size: 23px;
+    }
+
+    .profile-image-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-image-details {
+        width: 100%;
+    }
+
+    .edit-card-header h4 {
+        font-size: 14px;
+    }
+
+    .edit-form-section-label {
+        font-size: 9px;
+    }
+
+    .edit-validation-alert {
+        padding: 15px 35px 15px 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
