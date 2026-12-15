@@ -1,0 +1,143 @@
+@media (max-width: 991.98px) {
+    .debugbar-intro {
+        flex-wrap: wrap;
+    }
+
+    .debugbar-intro-label {
+        margin-left: 82px;
+    }
+
+    .debugbar-feature-item {
+        margin-bottom: 12px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .debugbar-page-header {
+        align-items: flex-start;
+        padding: 17px;
+    }
+
+    .debugbar-header-left {
+        gap: 11px;
+    }
+
+    .debugbar-header-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 18px;
+    }
+
+    .debugbar-header-left h3 {
+        font-size: 17px;
+    }
+
+    .debugbar-header-left p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .debugbar-back-btn {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .debugbar-intro {
+        gap: 13px;
+        padding: 20px;
+    }
+
+    .debugbar-intro-icon {
+        width: 49px;
+        height: 49px;
+        font-size: 21px;
+    }
+
+    .debugbar-intro-content {
+        flex: 1;
+        min-width: 180px;
+    }
+
+    .debugbar-intro-content h4 {
+        font-size: 16px;
+    }
+
+    .debugbar-intro-label {
+        margin-left: 62px;
+    }
+
+    .debugbar-settings-header {
+        padding: 18px;
+    }
+
+    .debugbar-settings-body {
+        padding: 17px;
+    }
+
+    .debugbar-toggle-panel {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .debugbar-toggle-left {
+        gap: 11px;
+    }
+
+    .debugbar-toggle-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .debugbar-feature-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .debugbar-form-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .debugbar-save-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .debugbar-page-header {
+        flex-wrap: wrap;
+    }
+
+    .debugbar-back-btn {
+        margin-left: auto;
+    }
+
+    .debugbar-intro-label {
+        margin-left: 0;
+    }
+
+    .debugbar-overview-card {
+        min-height: 95px;
+        padding: 15px;
+    }
+
+    .debugbar-toggle-panel {
+        align-items: flex-start;
+    }
+
+    .debugbar-toggle-content p {
+        font-size: 10px;
+    }
+
+    .debugbar-switch {
+        width: 47px;
+    }
+
+    .debugbar-switch input:checked + .debugbar-switch-slider::before {
+        transform: translateX(19px);
+    }
+
+    .debugbar-notice {
+        padding: 14px;
+    }
+}

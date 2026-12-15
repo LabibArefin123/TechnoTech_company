@@ -1,0 +1,73 @@
+.debugbar-overview-row {
+    margin-bottom: 8px;
+}
+
+.debugbar-overview-row > div {
+    margin-bottom: 14px;
+}
+
+.debugbar-overview-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 100%;
+    min-height: 112px;
+    padding: 19px;
+    background: #fff;
+    border: 1px solid #e9edf3;
+    border-radius: 12px;
+    box-shadow: 0 3px 13px rgba(31, 45, 61, 0.035);
+    transition: all 0.25s ease;
+}
+
+.debugbar-overview-card:hover {
+    transform: translateY(-3px);
+    border-color: #cbdbea;
+    box-shadow: 0 8px 20px rgba(31, 45, 61, 0.07);
+}
+
+.debugbar-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    font-size: 20px;
+}
+
+.debugbar-blue {
+    color: #397bc0;
+    background: #eaf3fc;
+}
+
+.debugbar-purple {
+    color: #8664c5;
+    background: #f1edfb;
+}
+
+.debugbar-orange {
+    color: #dc9840;
+    background: #fff4e6;
+}
+
+.debugbar-overview-card span {
+    display: block;
+    margin-bottom: 5px;
+    color: #8793a3;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.debugbar-overview-card h3 {
+    margin: 0 0 4px;
+    color: #28394d;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.debugbar-overview-card small {
+    color: #a0aab7;
+    font-size: 10px;
+}

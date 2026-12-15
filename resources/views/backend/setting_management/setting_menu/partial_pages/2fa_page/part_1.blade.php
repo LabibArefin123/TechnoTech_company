@@ -25,7 +25,7 @@
 
      <div class="twofa-overview-card">
          <div class="twofa-overview-icon {{ $twoFactorVerified ? 'twofa-icon-green' : 'twofa-icon-orange' }}">
-             <i class="fas {{ $twoFactorVerified ? 'fa-shield-check' : 'fa-clock' }}"></i>
+             <i class="fas {{ $twoFactorVerified ? 'fa-check-circle' : 'fa-exclamation-circle' }}"></i>
          </div>
 
          <div>
