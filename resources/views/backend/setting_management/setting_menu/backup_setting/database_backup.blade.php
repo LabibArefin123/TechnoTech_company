@@ -12,119 +12,13 @@
 @section('content')
     <div class="backup-page">
         {{-- Page Header --}}
-        <div class="backup-page-header">
-
-            <div class="backup-header-content">
-
-                <div class="backup-breadcrumb">
-                    <span>Workspace</span>
-                    <i class="fas fa-chevron-right"></i>
-                    <span>Settings</span>
-                    <i class="fas fa-chevron-right"></i>
-                    <strong>Database Backup</strong>
-                </div>
-
-                <div class="backup-title-area">
-                    <div class="backup-title-icon">
-                        <i class="fas fa-database"></i>
-                        <span class="backup-icon-indicator"></span>
-                    </div>
-
-                    <div>
-                        <h3>Database Backup Center</h3>
-                        <p>Protect your application data with secure database exports.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="backup-header-actions">
-                <span class="backup-header-badge">
-                    <i class="fas fa-shield-alt"></i>
-                    Data Protection
-                </span>
-
-                <a href="{{ route('settings.index') }}" class="backup-back-btn">
-                    <i class="fas fa-arrow-left"></i>
-                    Back to Settings
-                </a>
-            </div>
-        </div>
-
+        @include('backend.setting_management.setting_menu.partial_pages.backup_page.header_part')
         {{-- Backup Hero --}}
-        <div class="backup-hero">
-            <div class="backup-hero-content">
-
-                <div class="backup-hero-label">
-                    <span class="backup-live-dot"></span>
-                    DATABASE MANAGEMENT
-                </div>
-
-                <h2>Your Data. Your Control.</h2>
-
-                <p>
-                    Create a downloadable copy of your database whenever you need it.
-                    Keep your important application data protected and accessible.
-                </p>
-
-                <div class="backup-hero-features">
-                    <span>
-                        <i class="fas fa-check-circle"></i>
-                        SQL Export
-                    </span>
-
-                    <span>
-                        <i class="fas fa-check-circle"></i>
-                        Downloadable File
-                    </span>
-
-                    <span>
-                        <i class="fas fa-check-circle"></i>
-                        Timestamped Backup
-                    </span>
-                </div>
-            </div>
-
-            <div class="backup-hero-visual">
-
-                <div class="backup-orbit backup-orbit-one"></div>
-                <div class="backup-orbit backup-orbit-two"></div>
-
-                <div class="backup-database-visual">
-                    <div class="backup-db-top">
-                        <i class="fas fa-database"></i>
-                    </div>
-
-                    <div class="backup-db-layer backup-db-layer-one"></div>
-                    <div class="backup-db-layer backup-db-layer-two"></div>
-                    <div class="backup-db-layer backup-db-layer-three"></div>
-
-                    <span class="backup-db-shield">
-                        <i class="fas fa-shield-alt"></i>
-                    </span>
-                </div>
-
-                <div class="backup-floating-tag backup-tag-top">
-                    <i class="fas fa-file-code"></i>
-                    SQL EXPORT
-                </div>
-
-                <div class="backup-floating-tag backup-tag-bottom">
-                    <i class="fas fa-lock"></i>
-                    DATA SAFETY
-                </div>
-
-            </div>
-
-            <div class="backup-hero-decoration"></div>
-
-        </div>
-
+        @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_1')
         {{-- Main Content --}}
         <div class="backup-content-grid">
-
             {{-- Backup Generation --}}
             <div class="backup-main-column">
-
                 <div class="backup-section-heading">
                     <div>
                         <span class="backup-section-eyebrow">BACKUP OPERATIONS</span>
@@ -265,7 +159,6 @@
 
             {{-- Sidebar --}}
             <div class="backup-sidebar">
-
                 {{-- Backup Information --}}
                 <div class="backup-info-card">
 
@@ -281,7 +174,6 @@
                     </div>
 
                     <div class="backup-info-list">
-
                         <div class="backup-info-item">
                             <span class="backup-info-item-icon">
                                 <i class="fas fa-file-code"></i>
@@ -325,9 +217,7 @@
                                 <strong>Direct Download</strong>
                             </div>
                         </div>
-
                     </div>
-
                 </div>
 
                 {{-- Preparation Checklist --}}
@@ -386,16 +276,12 @@
                             restrict access to authorized personnel.
                         </p>
                     </div>
-
                 </div>
-
             </div>
-
         </div>
 
         {{-- Footer Note --}}
         <div class="backup-page-footer">
-
             <div>
                 <i class="fas fa-database"></i>
                 Database Backup Center
@@ -405,9 +291,6 @@
                 <i class="fas fa-lock"></i>
                 Handle exported data responsibly.
             </span>
-
         </div>
-
     </div>
-
 @stop

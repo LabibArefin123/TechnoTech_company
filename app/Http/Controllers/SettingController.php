@@ -103,8 +103,8 @@ class SettingController extends Controller
     {
         // Get current timeout from config or database; default 15 sec
         $timeout = config('session.lifetime') ?? 0.25;
-
-        return view('backend.setting_management.setting_menu.security_setting.timeout', compact('timeout'));
+        $standardTimes = [0.25, 0.5, 1, 2, 5, 10, 15, 30, 60];
+        return view('backend.setting_management.setting_menu.security_setting.timeout', compact('timeout', 'standardTimes'));
     }
 
     // Update timeout
