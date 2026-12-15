@@ -390,11 +390,17 @@ class SettingController extends Controller
                 ->with('error', 'Failed to clear logs: ' . $e->getMessage());
         }
     }
-
     public function maintenance()
     {
-        $user = User::first(); // assuming one main record to store settings
-        return view('backend.setting_management.setting_menu.backup_setting.maintenance', compact('user'));
+        $user = User::first();
+
+        $maintenanceEnabled = (bool) ($user->is_maintenance ?? false);
+        $maintenanceMessage = $user->maintenance_message ?? '';
+
+        return view(
+            'backend.setting_management.setting_menu.backup_setting.maintenance',
+            compact('user', 'maintenanceEnabled', 'maintenanceMessage')
+        );
     }
 
     // Update maintenance mode
