@@ -19,17 +19,7 @@
         <div class="backup-content-grid">
             {{-- Backup Generation --}}
             <div class="backup-main-column">
-                <div class="backup-section-heading">
-                    <div>
-                        <span class="backup-section-eyebrow">BACKUP OPERATIONS</span>
-                        <h4>Generate Database Backup</h4>
-                        <p>Export your current database into a downloadable SQL file.</p>
-                    </div>
-
-                    <span class="backup-operation-icon">
-                        <i class="fas fa-cloud-download-alt"></i>
-                    </span>
-                </div>
+                @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_2_a')
 
                 {{-- Flash Messages --}}
                 @if (session('success'))
@@ -73,224 +63,23 @@
                         </div>
                     </div>
                 @endif
-
-                <div class="backup-generation-card">
-                    <div class="backup-generation-top">
-                        <div class="backup-generation-icon">
-                            <i class="fas fa-database"></i>
-                        </div>
-
-                        <span class="backup-ready-status">
-                            <span></span>
-                            Ready to Export
-                        </span>
-                    </div>
-
-                    <h5>Full Database Export</h5>
-
-                    <p class="backup-generation-description">
-                        Generate a complete SQL backup of your application's
-                        database. The generated file can be downloaded and
-                        stored securely for future recovery.
-                    </p>
-
-                    <div class="backup-file-preview">
-                        <div class="backup-file-icon">
-                            <i class="fas fa-file-code"></i>
-                        </div>
-
-                        <div class="backup-file-information">
-                            <strong>Database Backup File</strong>
-                            <span>SQL Database Export (.sql)</span>
-                        </div>
-
-                        <span class="backup-file-extension">.SQL</span>
-
-                    </div>
-
-                    <div class="backup-generation-divider"></div>
-
-                    <form action="{{ route('settings.database.backup.download') }}" method="POST"
-                        class="backup-download-form">
-
-                        @csrf
-
-                        <button type="submit" class="backup-download-btn">
-                            <i class="fas fa-download"></i>
-                            <span>Generate & Download Backup</span>
-                            <i class="fas fa-arrow-right backup-button-arrow"></i>
-                        </button>
-
-                    </form>
-
-                    <div class="backup-generation-note">
-                        <i class="fas fa-info-circle"></i>
-                        Your backup will be generated when you submit this request.
-                    </div>
-
-                </div>
-
+                @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_2_b')
                 {{-- File Naming --}}
-                <div class="backup-filename-card">
-
-                    <div class="backup-filename-icon">
-                        <i class="fas fa-file-signature"></i>
-                    </div>
-
-                    <div class="backup-filename-content">
-
-                        <h6>Automatic File Naming</h6>
-
-                        <p>
-                            Each generated backup includes a timestamp
-                            to make individual exports easier to identify.
-                        </p>
-
-                        <div class="backup-filename-code">
-                            <i class="fas fa-terminal"></i>
-                            <code>your_dbname_backup_YYYY-MM-DD_HH-MM-SS.sql</code>
-                        </div>
-
-                    </div>
-
-                </div>
-
+                @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_2_c')
             </div>
 
             {{-- Sidebar --}}
             <div class="backup-sidebar">
                 {{-- Backup Information --}}
-                <div class="backup-info-card">
-
-                    <div class="backup-sidebar-heading">
-                        <div class="backup-sidebar-heading-icon">
-                            <i class="fas fa-clipboard-check"></i>
-                        </div>
-
-                        <div>
-                            <h5>Export Information</h5>
-                            <p>Backup specifications</p>
-                        </div>
-                    </div>
-
-                    <div class="backup-info-list">
-                        <div class="backup-info-item">
-                            <span class="backup-info-item-icon">
-                                <i class="fas fa-file-code"></i>
-                            </span>
-
-                            <div>
-                                <span>Export Format</span>
-                                <strong>SQL (.sql)</strong>
-                            </div>
-                        </div>
-
-                        <div class="backup-info-item">
-                            <span class="backup-info-item-icon">
-                                <i class="fas fa-database"></i>
-                            </span>
-
-                            <div>
-                                <span>Backup Scope</span>
-                                <strong>Full Database</strong>
-                            </div>
-                        </div>
-
-                        <div class="backup-info-item">
-                            <span class="backup-info-item-icon">
-                                <i class="fas fa-clock"></i>
-                            </span>
-
-                            <div>
-                                <span>File Naming</span>
-                                <strong>Date & Time Based</strong>
-                            </div>
-                        </div>
-
-                        <div class="backup-info-item">
-                            <span class="backup-info-item-icon">
-                                <i class="fas fa-download"></i>
-                            </span>
-
-                            <div>
-                                <span>Delivery Method</span>
-                                <strong>Direct Download</strong>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
+                @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_3_a')
                 {{-- Preparation Checklist --}}
-                <div class="backup-checklist-card">
-
-                    <div class="backup-sidebar-heading">
-                        <div class="backup-sidebar-heading-icon checklist-icon">
-                            <i class="fas fa-list-check"></i>
-                        </div>
-
-                        <div>
-                            <h5>Before You Export</h5>
-                            <p>Recommended backup practices</p>
-                        </div>
-                    </div>
-
-                    <div class="backup-checklist">
-
-                        <div class="backup-check-item">
-                            <span><i class="fas fa-check"></i></span>
-                            <p>Ensure your database is accessible.</p>
-                        </div>
-
-                        <div class="backup-check-item">
-                            <span><i class="fas fa-check"></i></span>
-                            <p>Check that sufficient storage is available.</p>
-                        </div>
-
-                        <div class="backup-check-item">
-                            <span><i class="fas fa-check"></i></span>
-                            <p>Store downloaded backups in a secure location.</p>
-                        </div>
-
-                        <div class="backup-check-item">
-                            <span><i class="fas fa-check"></i></span>
-                            <p>Keep multiple backup copies when possible.</p>
-                        </div>
-
-                    </div>
-
-                </div>
-
+                @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_3_b')
                 {{-- Security Notice --}}
-                <div class="backup-security-card">
-
-                    <div class="backup-security-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-
-                    <div>
-                        <h6>Protect Your Backup Files</h6>
-
-                        <p>
-                            Database exports may contain sensitive application
-                            information. Keep downloaded files private and
-                            restrict access to authorized personnel.
-                        </p>
-                    </div>
-                </div>
+                @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_3_c')
             </div>
         </div>
 
         {{-- Footer Note --}}
-        <div class="backup-page-footer">
-            <div>
-                <i class="fas fa-database"></i>
-                Database Backup Center
-            </div>
-
-            <span>
-                <i class="fas fa-lock"></i>
-                Handle exported data responsibly.
-            </span>
-        </div>
+        @include('backend.setting_management.setting_menu.partial_pages.backup_page.part_4')
     </div>
 @stop
