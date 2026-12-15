@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/project_page/index_page/index_responsive.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="project-header">
         <div class="project-header-content">
             <div class="project-breadcrumb">
@@ -28,9 +28,6 @@
             </a>
         </div>
     </div>
-@stop
-
-@section('content')
     <div class="project-index-wrapper">
         {{-- Overview Header --}}
         <div class="project-overview">

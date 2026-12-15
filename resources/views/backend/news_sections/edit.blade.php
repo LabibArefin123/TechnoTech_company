@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/news_section_page/form_part/form_responsive.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="section-form-header">
         <div>
             <span class="section-form-eyebrow">CONTENT MANAGEMENT</span>
@@ -22,9 +22,6 @@
             Back to Sections
         </a>
     </div>
-@stop
-
-@section('content')
     <div class="section-form-wrapper">
         <div class="section-form-card">
 
@@ -50,15 +47,9 @@
                                 Section Title <span>*</span>
                             </label>
 
-                            <input
-                                type="text"
-                                name="title"
-                                id="title"
+                            <input type="text" name="title" id="title"
                                 class="form-control section-form-control @error('title') is-invalid @enderror"
-                                value="{{ old('title', $section->title) }}"
-                                placeholder="Example: Latest Updates"
-                                required
-                            >
+                                value="{{ old('title', $section->title) }}" placeholder="Example: Latest Updates" required>
 
                             @error('title')
                                 <div class="invalid-feedback">{{ $message }}</div>
@@ -74,14 +65,10 @@
                                 Subtitle
                             </label>
 
-                            <input
-                                type="text"
-                                name="subtitle"
-                                id="subtitle"
+                            <input type="text" name="subtitle" id="subtitle"
                                 class="form-control section-form-control @error('subtitle') is-invalid @enderror"
                                 value="{{ old('subtitle', $section->subtitle) }}"
-                                placeholder="Example: Articles & project updates"
-                            >
+                                placeholder="Example: Articles & project updates">
 
                             @error('subtitle')
                                 <div class="invalid-feedback">{{ $message }}</div>

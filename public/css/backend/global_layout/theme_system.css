@@ -1,0 +1,338 @@
+/* =========================================================
+   GLOBAL ADMINLTE THEME SYSTEM
+   Themes: Light, Dark, Ocean, Lavender, Mint
+========================================================= */
+
+body.app-theme-light {
+    --app-bg: #f4f7fb;
+    --app-surface: #ffffff;
+    --app-surface-soft: #f8fafc;
+    --app-sidebar: #ffffff;
+    --app-navbar: #ffffff;
+    --app-text: #29384d;
+    --app-muted: #7c8a9d;
+    --app-border: #e5ebf2;
+    --app-primary: #3478c7;
+    --app-primary-hover: #2865ae;
+    --app-primary-soft: #eaf3ff;
+    --app-success: #249568;
+    --app-shadow: 0 3px 14px rgba(35, 55, 80, 0.05);
+}
+
+body.app-theme-dark {
+    --app-bg: #171e2b;
+    --app-surface: #222c3c;
+    --app-surface-soft: #293548;
+    --app-sidebar: #1d2736;
+    --app-navbar: #222c3c;
+    --app-text: #e6edf6;
+    --app-muted: #a0aec0;
+    --app-border: #39465a;
+    --app-primary: #a899ff;
+    --app-primary-hover: #b9adff;
+    --app-primary-soft: #373352;
+    --app-success: #54c69a;
+    --app-shadow: 0 3px 14px rgba(0, 0, 0, 0.16);
+}
+
+body.app-theme-ocean {
+    --app-bg: #eef6fa;
+    --app-surface: #ffffff;
+    --app-surface-soft: #f3f9fc;
+    --app-sidebar: #ffffff;
+    --app-navbar: #ffffff;
+    --app-text: #244052;
+    --app-muted: #718b9b;
+    --app-border: #dceaf0;
+    --app-primary: #087e9b;
+    --app-primary-hover: #06677f;
+    --app-primary-soft: #e1f3f7;
+    --app-success: #299a79;
+    --app-shadow: 0 3px 14px rgba(23, 90, 110, 0.055);
+}
+
+body.app-theme-lavender {
+    --app-bg: #f5f2fc;
+    --app-surface: #ffffff;
+    --app-surface-soft: #faf8ff;
+    --app-sidebar: #ffffff;
+    --app-navbar: #ffffff;
+    --app-text: #3c3557;
+    --app-muted: #8a82a4;
+    --app-border: #e9e3f5;
+    --app-primary: #7960c9;
+    --app-primary-hover: #654bb5;
+    --app-primary-soft: #f0ebff;
+    --app-success: #419b83;
+    --app-shadow: 0 3px 14px rgba(90, 70, 145, 0.055);
+}
+
+body.app-theme-mint {
+    --app-bg: #eff7f2;
+    --app-surface: #ffffff;
+    --app-surface-soft: #f6fbf8;
+    --app-sidebar: #ffffff;
+    --app-navbar: #ffffff;
+    --app-text: #29483b;
+    --app-muted: #7c9689;
+    --app-border: #dcece2;
+    --app-primary: #27865b;
+    --app-primary-hover: #1e704b;
+    --app-primary-soft: #e5f4eb;
+    --app-success: #27865b;
+    --app-shadow: 0 3px 14px rgba(35, 100, 70, 0.05);
+}
+
+/* =========================================================
+   PAGE BACKGROUND AND TYPOGRAPHY
+========================================================= */
+
+body[class*="app-theme-"] {
+    background-color: var(--app-bg) !important;
+    color: var(--app-text);
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+body[class*="app-theme-"] .content-wrapper,
+body[class*="app-theme-"] .content,
+body[class*="app-theme-"] .content-header {
+    background-color: var(--app-bg) !important;
+    color: var(--app-text);
+}
+
+body[class*="app-theme-"] .content-header h1,
+body[class*="app-theme-"] .content-header h2,
+body[class*="app-theme-"] .content-header h3 {
+    color: var(--app-text);
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+body[class*="app-theme-"] .main-header.navbar {
+    background-color: var(--app-navbar) !important;
+    border-bottom: 1px solid var(--app-border) !important;
+    box-shadow: var(--app-shadow);
+}
+
+body[class*="app-theme-"] .main-header .nav-link,
+body[class*="app-theme-"] .main-header .navbar-nav .nav-link {
+    color: var(--app-text) !important;
+}
+
+body[class*="app-theme-"] .main-header .nav-link:hover {
+    color: var(--app-primary) !important;
+}
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+body[class*="app-theme-"] .main-sidebar {
+    background-color: var(--app-sidebar) !important;
+    border-right: 1px solid var(--app-border);
+}
+
+body[class*="app-theme-"] .brand-link {
+    background-color: var(--app-sidebar) !important;
+    border-bottom: 1px solid var(--app-border) !important;
+}
+
+body[class*="app-theme-"] .brand-link,
+body[class*="app-theme-"] .brand-link .brand-text {
+    color: var(--app-text) !important;
+}
+
+body[class*="app-theme-"] .main-sidebar .nav-sidebar .nav-link {
+    color: var(--app-muted);
+    border-radius: 7px;
+    margin: 2px 7px;
+}
+
+body[class*="app-theme-"] .main-sidebar .nav-sidebar .nav-link:hover {
+    color: var(--app-primary) !important;
+    background-color: var(--app-primary-soft) !important;
+}
+
+body[class*="app-theme-"] .main-sidebar .nav-sidebar .nav-link.active {
+    color: var(--app-primary) !important;
+    background-color: var(--app-primary-soft) !important;
+    font-weight: 700;
+}
+
+body[class*="app-theme-"] .main-sidebar .nav-header {
+    color: var(--app-muted) !important;
+}
+
+/* =========================================================
+   CARDS AND CONTENT PANELS
+========================================================= */
+
+body[class*="app-theme-"] .card,
+body[class*="app-theme-"] .info-box,
+body[class*="app-theme-"] .small-box,
+body[class*="app-theme-"] .callout {
+    color: var(--app-text);
+    background-color: var(--app-surface);
+    border-color: var(--app-border);
+    box-shadow: var(--app-shadow);
+}
+
+body[class*="app-theme-"] .card-header,
+body[class*="app-theme-"] .card-footer {
+    color: var(--app-text);
+    background-color: var(--app-surface);
+    border-color: var(--app-border);
+}
+
+body[class*="app-theme-"] .card-title,
+body[class*="app-theme-"] .card-body,
+body[class*="app-theme-"] .info-box-text {
+    color: var(--app-text);
+}
+
+body[class*="app-theme-"] .text-muted,
+body[class*="app-theme-"] small {
+    color: var(--app-muted) !important;
+}
+
+/* =========================================================
+   FORMS
+========================================================= */
+
+body[class*="app-theme-"] .form-control,
+body[class*="app-theme-"] .form-select,
+body[class*="app-theme-"] .custom-select {
+    color: var(--app-text);
+    background-color: var(--app-surface);
+    border-color: var(--app-border);
+}
+
+body[class*="app-theme-"] .form-control:focus,
+body[class*="app-theme-"] .form-select:focus,
+body[class*="app-theme-"] .custom-select:focus {
+    border-color: var(--app-primary);
+    box-shadow: 0 0 0 0.2rem
+        color-mix(in srgb, var(--app-primary) 16%, transparent);
+}
+
+body[class*="app-theme-"] .form-control::placeholder {
+    color: var(--app-muted);
+}
+
+body[class*="app-theme-"] label,
+body[class*="app-theme-"] .form-label {
+    color: var(--app-text);
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+body[class*="app-theme-"] .btn-primary {
+    color: #ffffff !important;
+    background-color: var(--app-primary) !important;
+    border-color: var(--app-primary) !important;
+}
+
+body.app-theme-dark .btn-primary {
+    color: #202033 !important;
+}
+
+body[class*="app-theme-"] .btn-primary:hover {
+    background-color: var(--app-primary-hover) !important;
+    border-color: var(--app-primary-hover) !important;
+}
+
+body[class*="app-theme-"] .btn-outline-primary {
+    color: var(--app-primary) !important;
+    border-color: var(--app-primary) !important;
+}
+
+body[class*="app-theme-"] .btn-outline-primary:hover {
+    color: #ffffff !important;
+    background-color: var(--app-primary) !important;
+}
+
+/* =========================================================
+   TABLES
+========================================================= */
+
+body[class*="app-theme-"] .table {
+    color: var(--app-text);
+    border-color: var(--app-border);
+}
+
+body[class*="app-theme-"] .table > :not(caption) > * > * {
+    color: var(--app-text);
+    background-color: var(--app-surface);
+    border-bottom-color: var(--app-border);
+}
+
+body[class*="app-theme-"] .table thead th {
+    color: var(--app-text);
+    background-color: var(--app-surface-soft);
+}
+
+body[class*="app-theme-"] .table-hover tbody tr:hover > * {
+    background-color: var(--app-primary-soft);
+}
+
+/* =========================================================
+   DROPDOWNS AND MODALS
+========================================================= */
+
+body[class*="app-theme-"] .dropdown-menu,
+body[class*="app-theme-"] .modal-content {
+    color: var(--app-text);
+    background-color: var(--app-surface);
+    border-color: var(--app-border);
+    box-shadow: var(--app-shadow);
+}
+
+body[class*="app-theme-"] .dropdown-item {
+    color: var(--app-text);
+}
+
+body[class*="app-theme-"] .dropdown-item:hover {
+    color: var(--app-primary);
+    background-color: var(--app-primary-soft);
+}
+
+body[class*="app-theme-"] .modal-header,
+body[class*="app-theme-"] .modal-footer {
+    border-color: var(--app-border);
+}
+
+body[class*="app-theme-"] .modal-title {
+    color: var(--app-text);
+}
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+body[class*="app-theme-"] .page-link {
+    color: var(--app-primary);
+    background-color: var(--app-surface);
+    border-color: var(--app-border);
+}
+
+body[class*="app-theme-"] .page-item.active .page-link {
+    color: #ffffff;
+    background-color: var(--app-primary);
+    border-color: var(--app-primary);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+body[class*="app-theme-"] .main-footer {
+    color: var(--app-muted);
+    background-color: var(--app-surface);
+    border-top: 1px solid var(--app-border);
+}

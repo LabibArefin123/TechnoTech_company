@@ -6,6 +6,7 @@ use App\Models\Setting;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Carbon\Carbon;
+use Illuminate\Validation\Rule;
 use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Facades\Mail;
 use Yajra\DataTables\Facades\DataTables;
@@ -474,22 +475,45 @@ class SettingController extends Controller
         return back()->with('success', 'Date & Time settings updated successfully.');
     }
 
+
     public function theme()
     {
-        return view('backend.setting_management.setting_menu.ui_setting.theme');
+        $currentTheme = Session::get('theme_mode', 'light');
+
+        $allowedThemes = [
+            'light',
+            'dark',
+            'ocean',
+            'lavender',
+            'mint',
+        ];
+
+        if (!in_array($currentTheme, $allowedThemes, true)) {
+            $currentTheme = 'light';
+        }
+
+        $selectedTheme = old('theme_mode', $currentTheme);
+
+        return view(
+            'backend.setting_management.setting_menu.ui_setting.theme',
+            compact('currentTheme', 'selectedTheme')
+        );
     }
+
     public function updateTheme(Request $request)
     {
-        $request->validate([
-            'theme_mode'    => 'required|in:dark', // Only dark mode allowed
-            'primary_color' => 'required|string|regex:/^#[0-9A-Fa-f]{6}$/', // Validate hex color
+        $validated = $request->validate([
+            'theme_mode' => [
+                'required',
+                Rule::in(['light', 'dark', 'ocean', 'lavender', 'mint']),
+            ],
         ]);
 
-        // Store preferences in session
-        Session::put('theme_mode', $request->theme_mode);
-        Session::put('primary_color', $request->primary_color);
+        Session::put('theme_mode', $validated['theme_mode']);
 
-        return back()->with('success', 'Theme updated successfully!');
+        return redirect()
+            ->route('settings.theme')
+            ->with('success', 'Your dashboard theme has been updated successfully.');
     }
 
     public function notificationSettings()

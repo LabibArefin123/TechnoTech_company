@@ -1,4 +1,3 @@
-
 @extends('adminlte::page')
 
 @section('title', 'View Project')
@@ -10,7 +9,8 @@
     <link rel="stylesheet" href="{{ asset('css/backend/project_page/show_page/show_resp.css') }}">
 @stop
 
-@section('content_header')
+
+@section('content')
     <div class="project-show-header">
         <div>
             <div class="project-show-breadcrumb">
@@ -30,16 +30,11 @@
                 Back to Projects
             </a>
 
-            <a href="{{ route('project_sections.edit', $project->id) }}"
-                class="project-show-edit-btn">
+            <a href="{{ route('project_sections.edit', $project->id) }}" class="project-show-edit-btn">
                 Edit Project
             </a>
         </div>
     </div>
-@stop
-
-@section('content')
-
     <div class="project-show-wrapper">
 
         {{-- Project Overview --}}
@@ -84,9 +79,7 @@
 
                 <div class="project-show-image-body">
                     @if ($project->image)
-                        <img src="{{ asset($project->image) }}"
-                            alt="{{ $project->title }}"
-                            class="project-show-image">
+                        <img src="{{ asset($project->image) }}" alt="{{ $project->title }}" class="project-show-image">
                     @else
                         <div class="project-show-image-placeholder">
                             <span>No Project Image</span>
@@ -166,8 +159,7 @@
                 <p>Update the project information whenever necessary.</p>
             </div>
 
-            <a href="{{ route('project_sections.edit', $project->id) }}"
-                class="project-show-edit-btn">
+            <a href="{{ route('project_sections.edit', $project->id) }}" class="project-show-edit-btn">
                 Edit Project Details
             </a>
         </div>
@@ -175,5 +167,3 @@
     </div>
 
 @stop
-
-

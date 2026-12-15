@@ -2,7 +2,7 @@
 
 @section('title', 'Edit Project')
 
-@section('content_header')
+@section('content')
     <div class="project-form-header">
         <div>
             <div class="project-form-breadcrumb">
@@ -21,9 +21,6 @@
             Back to Projects
         </a>
     </div>
-@stop
-
-@section('content')
     <div class="project-form-wrapper">
         <div class="project-form-intro">
             <div class="project-form-intro-icon">P</div>

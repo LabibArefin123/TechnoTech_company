@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_search.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/global_animations.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/skeleton_loader.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/theme_system.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/footer.css') }}">
 {{-- Start of Image Modal CSS --}}
 <link rel="stylesheet" href="{{ asset('css/backend/global_variables/image_modal/image_modal_base.css') }}">
@@ -24,7 +25,20 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
-@section('classes_body', $layoutHelper->makeBodyClasses())
+{{-- @section('classes_body', $layoutHelper->makeBodyClasses()) --}}
+@php
+    $activeTheme = session('theme_mode', 'light');
+
+    $allowedThemes = ['light', 'dark', 'ocean', 'lavender', 'mint'];
+
+    if (!in_array($activeTheme, $allowedThemes, true)) {
+        $activeTheme = 'light';
+    }
+
+    $bodyClasses = $layoutHelper->makeBodyClasses() . ' app-theme-' . $activeTheme;
+@endphp
+
+@section('classes_body', $bodyClasses)
 
 @section('body_data', $layoutHelper->makeBodyData())
 

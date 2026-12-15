@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/news_section_page/form_part/form_responsive.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="section-form-header">
         <div>
             <span class="section-form-eyebrow">CONTENT MANAGEMENT</span>
@@ -22,9 +22,6 @@
             Back to Sections
         </a>
     </div>
-@stop
-
-@section('content')
     <div class="section-form-wrapper">
         <div class="section-form-card">
 

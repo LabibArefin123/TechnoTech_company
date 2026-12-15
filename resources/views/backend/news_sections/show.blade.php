@@ -1,4 +1,3 @@
-
 @extends('adminlte::page')
 
 @section('title', 'View News Section')
@@ -11,7 +10,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/news_section_page/show_page/show_responsive.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="section-show-header">
         <div>
             <span class="section-show-eyebrow">CONTENT MANAGEMENT</span>
@@ -29,9 +28,7 @@
             </a>
         </div>
     </div>
-@stop
 
-@section('content')
     <div class="section-show-wrapper">
 
         {{-- Overview --}}

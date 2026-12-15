@@ -1,4 +1,3 @@
-
 @extends('adminlte::page')
 
 @section('title', 'News Sections')
@@ -11,7 +10,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/news_section_page/index_page/index_resp.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="section-index-header">
         <div>
             <span class="section-index-eyebrow">CONTENT MANAGEMENT</span>
@@ -23,9 +22,6 @@
             Add New Section
         </a>
     </div>
-@stop
-
-@section('content')
     <div class="section-index-wrapper">
 
         {{-- Overview --}}
@@ -104,15 +100,13 @@
                                             Edit
                                         </a>
 
-                                        <form action="{{ route('news_sections.destroy', $section->id) }}"
-                                            method="POST"
+                                        <form action="{{ route('news_sections.destroy', $section->id) }}" method="POST"
                                             class="section-delete-form"
                                             onsubmit="return confirm('Are you sure you want to delete this news section?')">
                                             @csrf
                                             @method('DELETE')
 
-                                            <button type="submit"
-                                                class="section-action-btn section-action-delete">
+                                            <button type="submit" class="section-action-btn section-action-delete">
                                                 Delete
                                             </button>
                                         </form>
@@ -125,8 +119,7 @@
                                     <div class="section-empty-state">
                                         <h5>No News Sections Found</h5>
                                         <p>There are currently no news sections available.</p>
-                                        <a href="{{ route('news_sections.create') }}"
-                                            class="section-empty-add-btn">
+                                        <a href="{{ route('news_sections.create') }}" class="section-empty-add-btn">
                                             Create Your First Section
                                         </a>
                                     </div>

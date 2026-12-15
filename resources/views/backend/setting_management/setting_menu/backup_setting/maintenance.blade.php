@@ -14,55 +14,12 @@
 @section('content')
     <div class="maintenance-page">
         @include('backend.setting_management.setting_menu.partial_pages.maintenance_page.header_part')
+        @include('backend.setting_management.setting_menu.partial_pages.maintenance_page.flash_part')
         @include('backend.setting_management.setting_menu.partial_pages.maintenance_page.part_1')
-        @if (session('success'))
-            <div class="maintenance-alert maintenance-alert-success">
-                <i class="fas fa-check-circle"></i>
-                <div>
-                    <strong>Settings Updated</strong>
-                    <p>{{ session('success') }}</p>
-                </div>
-            </div>
-        @endif
-
-        @if (session('error'))
-            <div class="maintenance-alert maintenance-alert-danger">
-                <i class="fas fa-exclamation-circle"></i>
-                <div>
-                    <strong>Operation Failed</strong>
-                    <p>{{ session('error') }}</p>
-                </div>
-            </div>
-        @endif
-
-        @if ($errors->any())
-            <div class="maintenance-alert maintenance-alert-danger">
-                <i class="fas fa-exclamation-triangle"></i>
-                <div>
-                    <strong>Please Check Your Input</strong>
-
-                    @foreach ($errors->all() as $error)
-                        <p>{{ $error }}</p>
-                    @endforeach
-                </div>
-            </div>
-        @endif
-
         <div class="maintenance-content-grid">
             {{-- LEFT: SETTINGS --}}
             <div class="maintenance-main-column">
-                <div class="maintenance-section-heading">
-                    <div>
-                        <span>CONTROL PANEL</span>
-                        <h4>Maintenance Configuration</h4>
-                        <p>Configure your website's maintenance behavior.</p>
-                    </div>
-
-                    <div class="maintenance-section-icon">
-                        <i class="fas fa-sliders-h"></i>
-                    </div>
-                </div>
-
+                @include('backend.setting_management.setting_menu.partial_pages.maintenance_page.part_2_header')
                 <form action="{{ route('settings.maintenance.update') }}" method="POST" id="maintenanceSettingsForm">
                     @csrf
                     {{-- Maintenance Toggle --}}

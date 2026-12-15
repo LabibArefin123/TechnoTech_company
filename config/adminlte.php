@@ -405,7 +405,7 @@ return [
                     'text' => 'News Section',
                     'route' => 'news_sections.index',
                     'can' => 'news_sections.index',
-                    'active' => ['news_sections*'],
+                    'active' => ['news_sections', 'news_sections/*'],
                     'icon' => 'fas fa-newspaper',
                 ],
 
@@ -413,7 +413,7 @@ return [
                     'text' => 'News List',
                     'route' => 'news.index',
                     'can' => 'news.index',
-                    'active' => ['news*'],
+                    'active' => ['news', 'news/*'],
                     'icon' => 'fas fa-list',
                 ],
 
