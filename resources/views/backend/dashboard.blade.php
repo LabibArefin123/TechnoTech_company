@@ -11,8 +11,8 @@
     <link rel="stylesheet" href="{{ asset('css/backend/dashboard/dashboard_resp.css') }}">
 @stop
 
-@section('content_header')
-    <div class="dashboard-page-heading">
+@section('content')
+ <div class="dashboard-page-heading">
         <div>
             <span class="dashboard-heading-label">
                 <i class="bi bi-grid-1x2-fill"></i>
@@ -32,10 +32,6 @@
             </div>
         </div>
     </div>
-@stop
-
-@section('content')
-
     <div class="dashboard-wrapper">
         {{-- Welcome Header --}}
         <section class="dashboard-welcome">

@@ -2,161 +2,309 @@
 
 @section('title', 'System Logs')
 
-@section('content_header')
-    <div class="d-flex justify-content-between align-items-center">
-        <h3 class="mb-0">System Logs</h3>
-        <a href="{{ route('settings.index') }}" class="btn btn-secondary btn-sm d-flex align-items-center gap-1">
-            <i class="fas fa-arrow-left"></i> Back
-        </a>
-    </div>
-@stop
-
-@section('css')
-    <style>
-        table td,
-        table th {
-            vertical-align: top;
-        }
-
-        pre {
-            white-space: pre-wrap;
-            word-break: break-word;
-        }
-    </style>
+@section('adminlte_css')
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_page/log_page/log_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_page/log_page/log_layout.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_page/log_page/log_filter.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_page/log_page/log_table.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_page/log_page/log_modal.css') }}">
 @stop
 
 @section('content')
-    <div class="container-fluid">
+    <div class="log-page-header">
+        <div class="log-header-left">
+            <div class="log-breadcrumb">
+                <span>Workspace</span>
+                <i class="fas fa-chevron-right"></i>
+                <span>Settings</span>
+                <i class="fas fa-chevron-right"></i>
+                <strong>System Logs</strong>
+            </div>
 
-        <div class="card shadow-sm">
+            <div class="log-title-area">
+                <div class="log-title-icon">
+                    <i class="fas fa-terminal"></i>
+                </div>
 
-            {{-- Header --}}
-            <div class="card-header d-flex justify-content-between align-items-center flex-wrap">
-                <h5 class="mb-0">Application Error Logs</h5>
+                <div>
+                    <h3>System Logs</h3>
+                    <p>Monitor application activity, errors and system events.</p>
+                </div>
+            </div>
+        </div>
 
-                <form action="{{ route('settings.clearLogs') }}" method="POST"
-                    onsubmit="return confirm('Are you sure you want to clear all logs?');" class="ml-auto mb-0 d-flex">
+        <div class="log-header-right">
+            <span class="log-secure-indicator">
+                <i class="fas fa-shield-alt"></i>
+                Secure Workspace
+            </span>
+
+            <a href="{{ route('settings.index') }}" class="log-back-btn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Settings</span>
+            </a>
+        </div>
+    </div>
+    <div class="log-page" id="logPage" data-url="{{ route('settings.logs') }}"
+        data-clear-url="{{ route('settings.clearLogs') }}">
+
+        {{-- Overview --}}
+        <div class="log-overview">
+
+            <div class="log-overview-card">
+                <div class="log-overview-icon log-icon-blue">
+                    <i class="fas fa-list-alt"></i>
+                </div>
+                <div>
+                    <span>Total Log Records</span>
+                    <h4 id="totalLogCount">--</h4>
+                    <small>Application log entries</small>
+                </div>
+            </div>
+
+            <div class="log-overview-card">
+                <div class="log-overview-icon log-icon-red">
+                    <i class="fas fa-exclamation-circle"></i>
+                </div>
+                <div>
+                    <span>Error Monitoring</span>
+                    <h4 id="errorLogCount">--</h4>
+                    <small>Error-level entries</small>
+                </div>
+            </div>
+
+            <div class="log-overview-card">
+                <div class="log-overview-icon log-icon-orange">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <div>
+                    <span>Warning Events</span>
+                    <h4 id="warningLogCount">--</h4>
+                    <small>Warning-level entries</small>
+                </div>
+            </div>
+
+            <div class="log-overview-card">
+                <div class="log-overview-icon log-icon-green">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div>
+                    <span>System Status</span>
+                    <h4 class="log-status-text">Monitoring</h4>
+                    <small>Log monitoring available</small>
+                </div>
+            </div>
+
+        </div>
+
+        {{-- Main Log Card --}}
+        <div class="log-main-card">
+
+            <div class="log-card-header">
+                <div class="log-card-heading">
+                    <div class="log-card-heading-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+
+                    <div>
+                        <h5>Application Error Logs</h5>
+                        <p>Review and investigate application log records.</p>
+                    </div>
+                </div>
+
+                <form action="{{ route('settings.clearLogs') }}" method="POST" id="clearLogsForm">
                     @csrf
-                    <button type="submit" class="btn btn-danger btn-sm d-flex align-items-center">
-                        <i class="fas fa-trash-alt mr-1"></i> Clear Logs
+
+                    <button type="submit" class="log-clear-btn">
+                        <i class="fas fa-trash-alt"></i>
+                        Clear All Logs
                     </button>
                 </form>
             </div>
 
             {{-- Filters --}}
-            <div class="card-body border-bottom">
-                <form method="GET" action="{{ route('settings.logs') }}" class="row gy-2 gx-3">
-                    <div class="col-md-3">
-                        <select name="range" class="form-select">
-                            @php
-                                $ranges = [
-                                    'today' => 'Today',
-                                    'yesterday' => 'Yesterday',
-                                    '7days' => 'Past 7 Days',
-                                    '1month' => 'Past 1 Month',
-                                    '2months' => 'Past 2 Months',
-                                    '3months' => 'Past 3 Months',
-                                    '6months' => 'Past 6 Months',
-                                    '1year' => 'Past 1 Year',
-                                    'all' => 'All Logs',
-                                ];
-                            @endphp
+            <div class="log-filter-section">
 
-                            @foreach ($ranges as $key => $label)
-                                <option value="{{ $key }}" {{ ($range ?? 'today') == $key ? 'selected' : '' }}>
-                                    {{ $label }}</option>
-                            @endforeach
+                <div class="log-filter-heading">
+                    <div>
+                        <h6><i class="fas fa-sliders-h"></i> Filter Logs</h6>
+                        <span>Choose a date range to find specific records.</span>
+                    </div>
+
+                    <button type="button" id="resetLogFilters" class="log-reset-btn">
+                        <i class="fas fa-undo"></i> Reset Filters
+                    </button>
+                </div>
+
+                <form id="logFilterForm" class="log-filter-form">
+
+                    <div class="log-filter-group">
+                        <label for="logRange">Date Range</label>
+
+                        <select name="range" id="logRange" class="form-control">
+                            <option value="today" selected>Today</option>
+                            <option value="yesterday">Yesterday</option>
+                            <option value="7days">Past 7 Days</option>
+                            <option value="1month">Past 1 Month</option>
+                            <option value="2months">Past 2 Months</option>
+                            <option value="3months">Past 3 Months</option>
+                            <option value="6months">Past 6 Months</option>
+                            <option value="1year">Past 1 Year</option>
+                            <option value="all">All Logs</option>
+                            <option value="custom">Custom Date Range</option>
                         </select>
                     </div>
 
-                    <div class="col-md-3">
-                        <input type="date" name="start_date" class="form-control" placeholder="Start date">
+                    <div class="log-filter-group log-custom-date">
+                        <label for="logStartDate">Start Date</label>
+                        <input type="date" name="start_date" id="logStartDate" class="form-control" disabled>
                     </div>
 
-                    <div class="col-md-3">
-                        <input type="date" name="end_date" class="form-control" placeholder="End date">
+                    <div class="log-filter-group log-custom-date">
+                        <label for="logEndDate">End Date</label>
+                        <input type="date" name="end_date" id="logEndDate" class="form-control" disabled>
                     </div>
 
-                    <div class="col-md-3 d-grid">
-                        <button class="btn btn-primary"><i class="fas fa-search"></i> Filter</button>
+                    <div class="log-filter-action">
+                        <button type="submit" class="log-filter-btn">
+                            <i class="fas fa-search"></i>
+                            Apply Filters
+                        </button>
                     </div>
+
                 </form>
             </div>
 
-            {{-- Logs --}}
-            <div class="card-body" style="max-height:70vh; overflow-y:auto; font-family:monospace; font-size:14px;">
-                <table id="logTables" class="table table-sm table-bordered table-striped w-100">
-                    <thead class="table-light">
-                        <tr>
-                            <th style="width:40px;">#</th>
-                            <th style="width:160px;">Timestamp</th>
-                            <th style="width:80px;">Level</th>
-                            <th>Message</th>
-                            <th style="width:60px;">Details</th>
-                        </tr>
-                    </thead>
-                </table>
+            {{-- Table --}}
+            <div class="log-table-section">
+
+                <div class="log-table-heading">
+                    <div>
+                        <h6>Log Activity</h6>
+                        <p>Detailed application event records.</p>
+                    </div>
+
+                    <span class="log-live-indicator">
+                        <span></span> Log Records
+                    </span>
+                </div>
+
+                <div class="table-responsive">
+                    <table id="logTables" class="table log-data-table w-100">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Timestamp</th>
+                                <th>Level</th>
+                                <th>Message</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                    </table>
+                </div>
+
             </div>
 
+            <div class="log-card-footer">
+                <div>
+                    <i class="fas fa-info-circle"></i>
+                    System logs are intended for administrative monitoring.
+                </div>
+                <span>Application Monitoring</span>
+            </div>
 
         </div>
+
     </div>
-    <div class="card mt-4">
-        <div class="card-body" style="height:50px;">
-            <!-- Intentionally left blank -->
+
+    {{-- Centered Log Details Modal --}}
+    <div class="modal fade log-details-modal" id="logDetailsModal" tabindex="-1" aria-labelledby="logDetailsModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+
+                <div class="log-modal-header">
+                    <div class="log-modal-title">
+                        <div class="log-modal-icon">
+                            <i class="fas fa-file-code"></i>
+                        </div>
+
+                        <div>
+                            <h5 id="logDetailsModalLabel">Log Details</h5>
+                            <p>Complete application log information</p>
+                        </div>
+                    </div>
+
+                    <button type="button" class="log-modal-close" data-dismiss="modal" aria-label="Close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <div class="modal-body log-modal-body">
+
+                    <div class="log-modal-meta">
+                        <div>
+                            <span>Log Level</span>
+                            <strong id="modalLogLevel">--</strong>
+                        </div>
+
+                        <div>
+                            <span>Timestamp</span>
+                            <strong id="modalLogTimestamp">--</strong>
+                        </div>
+                    </div>
+
+                    <div class="log-detail-block">
+                        <div class="log-detail-heading">
+                            <span>Log Message</span>
+                            <button type="button" class="log-copy-btn" data-copy-target="modalLogMessage">
+                                <i class="far fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <pre id="modalLogMessage">--</pre>
+                    </div>
+
+                    <div class="log-detail-block">
+                        <div class="log-detail-heading">
+                            <span>Exception / Context / Stack Trace</span>
+                            <button type="button" class="log-copy-btn" data-copy-target="modalLogException">
+                                <i class="far fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <pre id="modalLogException">No additional details available.</pre>
+                    </div>
+
+                </div>
+
+                <div class="log-modal-footer">
+                    <span>
+                        <i class="fas fa-shield-alt"></i>
+                        Administrative Log Viewer
+                    </span>
+
+                    <button type="button" class="log-modal-done" data-dismiss="modal">
+                        Close Details
+                    </button>
+                </div>
+
+            </div>
         </div>
     </div>
+
 @stop
-
 
 @section('js')
     <script>
-        $(function() {
-
-            $('#logTables').DataTable({
-                processing: true,
-                serverSide: true,
-                ajax: {
-                    url: "{{ route('settings.logs') }}",
-                    data: function(d) {
-                        d.range = $('select[name=range]').val();
-                    }
-                },
-                columns: [{
-                        data: 'serial',
-                        name: 'serial'
-                    },
-                    {
-                        data: 'timestamp',
-                        name: 'timestamp'
-                    },
-                    {
-                        data: 'level',
-                        name: 'level',
-                        orderable: false
-                    },
-                    {
-                        data: 'message_display',
-                        name: 'message',
-                        orderable: false
-                    },
-                    {
-                        data: 'details',
-                        name: 'details',
-                        orderable: false,
-                        searchable: false
-                    }
-                ],
-                order: [
-                    [1, 'desc']
-                ],
-                pageLength: 25
-            });
-
-            $('select[name=range]').on('change', function() {
-                $('#logTables').DataTable().ajax.reload();
-            });
-
-        });
+        window.logPageConfig = {
+            url: "{{ route('settings.logs') }}",
+            csrf: "{{ csrf_token() }}"
+        };
     </script>
+
+    <script src="{{ asset('js/backend/setting_management/setting_menu/log_page/log_modal.js') }}"></script>
+    <script src="{{ asset('js/backend/setting_management/setting_menu/log_page/log_filters.js') }}"></script>
+    <script src="{{ asset('js/backend/setting_management/setting_menu/log_page/log_table.js') }}"></script>
 @stop
