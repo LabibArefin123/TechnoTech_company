@@ -423,7 +423,9 @@ class SettingController extends Controller
 
     public function language()
     {
-        return view('backend.setting_management.setting_menu.language_setting.language');
+        $currentLanguage = session('app_locale', app()->getLocale());
+        $currentLanguage = in_array($currentLanguage, ['en', 'bn']) ? $currentLanguage : 'en';
+        return view('backend.setting_management.setting_menu.language_setting.language', compact('currentLanguage'));
     }
 
     public function updateLanguage(Request $request)
