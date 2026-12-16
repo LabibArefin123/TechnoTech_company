@@ -1,0 +1,191 @@
+.contact-table-card {
+    overflow: hidden;
+    border: 1px solid #e7edf3;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(30, 50, 75, 0.045);
+}
+
+.contact-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 21px 24px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.contact-table-header h4 {
+    margin: 0 0 5px;
+    color: #24364b;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.contact-table-header p {
+    margin: 0;
+    color: #8793a3;
+    font-size: 12px;
+}
+
+.contact-record-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 7px;
+    background: #f0f5f9;
+    color: #53677c;
+    font-size: 12px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.contact-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.contact-table thead th {
+    padding: 15px 14px;
+    border: 0;
+    border-bottom: 1px solid #e8edf2;
+    background: #f7f9fc;
+    color: #65758a;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.45px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.contact-table tbody td {
+    padding: 15px 14px;
+    border-top: 0;
+    border-bottom: 1px solid #edf1f5;
+    color: #46576b;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.contact-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.contact-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.contact-table tbody tr:hover {
+    background: #f9fbfd;
+}
+
+.contact-row-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+    background: #eef3f8;
+    color: #536b83;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.contact-image-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.contact-card-image,
+.contact-image-placeholder {
+    width: 65px;
+    height: 53px;
+    border: 1px solid #e5ebf1;
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+.contact-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2f5f8;
+    color: #9aa8b7;
+    font-size: 18px;
+}
+
+.contact-title-cell strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #293b50;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.contact-title-cell small {
+    color: #98a4b2;
+    font-size: 11px;
+}
+
+.contact-type-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #edf4fa;
+    color: #34749e;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.contact-value-cell {
+    max-width: 260px;
+    overflow-wrap: anywhere;
+    color: #586a7e;
+    line-height: 1.5;
+}
+
+.contact-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.contact-status span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+
+.contact-status.active {
+    background: #e9f8f0;
+    color: #16845c;
+}
+
+.contact-status.active span {
+    background: #1ba875;
+}
+
+.contact-status.inactive {
+    background: #fff0f1;
+    color: #d34c57;
+}
+
+.contact-status.inactive span {
+    background: #df5a65;
+}
+
+.contact-table-footer {
+    padding: 14px 22px;
+    border-top: 1px solid #edf1f5;
+    background: #fafbfd;
+    color: #8290a0;
+    font-size: 12px;
+}

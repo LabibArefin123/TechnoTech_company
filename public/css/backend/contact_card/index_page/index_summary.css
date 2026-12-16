@@ -1,0 +1,65 @@
+.contact-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 23px;
+}
+
+.contact-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 21px;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(30, 50, 75, 0.045);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.contact-summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(30, 50, 75, 0.08);
+}
+
+.contact-summary-icon {
+    width: 47px;
+    height: 47px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+.contact-summary-icon.total {
+    color: #2873a4;
+    background: #e9f4fb;
+}
+
+.contact-summary-icon.active {
+    color: #15966a;
+    background: #e7f7f0;
+}
+
+.contact-summary-icon.inactive {
+    color: #dc5660;
+    background: #fff0f1;
+}
+
+.contact-summary-card span {
+    display: block;
+    margin-bottom: 4px;
+    color: #78879a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.contact-summary-card h3 {
+    margin: 0;
+    color: #24364b;
+    font-size: 24px;
+    font-weight: 750;
+}

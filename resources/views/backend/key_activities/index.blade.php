@@ -105,7 +105,9 @@
                                         <img src="{{ $item->image
                                             ? asset('uploads/images/welcome_page/key_activities/' . $item->image)
                                             : asset('uploads/images/default.jpg') }}"
-                                            alt="{{ $item->title }}" class="key-activity-image">
+                                            data-global-image="{{ asset('uploads/images/welcome_page/key_activities/' . $item->image) }}"
+                                            data-caption="{{ $item->title }}" alt="{{ $item->title }}"
+                                            class="key-activity-image">
                                     </div>
                                 </td>
 

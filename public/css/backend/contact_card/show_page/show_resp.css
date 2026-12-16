@@ -1,0 +1,80 @@
+@media (max-width: 767.98px) {
+    .contact-show-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 21px;
+    }
+
+    .contact-show-heading h1 {
+        font-size: 20px;
+    }
+
+    .contact-show-header-actions {
+        width: 100%;
+    }
+
+    .contact-show-header-actions a {
+        flex: 1;
+    }
+
+    .contact-show-summary {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 19px;
+    }
+
+    .contact-show-footer {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+
+    .contact-show-footer a {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-show-heading {
+        gap: 11px;
+    }
+
+    .contact-show-heading-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .contact-show-heading h1 {
+        font-size: 18px;
+    }
+
+    .contact-show-heading p {
+        font-size: 11px;
+    }
+
+    .contact-show-summary-main {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .contact-show-avatar {
+        width: 55px;
+        height: 55px;
+    }
+
+    .contact-show-summary-text h2 {
+        font-size: 16px;
+    }
+
+    .contact-show-card-header {
+        padding: 17px;
+    }
+
+    .contact-show-card-body {
+        padding: 5px 17px;
+    }
+
+    .contact-detail-item {
+        gap: 11px;
+    }
+}

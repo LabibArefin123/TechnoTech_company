@@ -1,0 +1,65 @@
+
+@media (max-width: 991.98px) {
+    .contact-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-table {
+        min-width: 950px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .contact-index-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 21px;
+    }
+
+    .contact-index-header .contact-add-btn {
+        width: 100%;
+    }
+
+    .contact-header-content h1 {
+        font-size: 20px;
+    }
+
+    .contact-summary-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contact-summary-card {
+        padding: 16px;
+    }
+
+    .contact-table-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .contact-record-count {
+        align-self: flex-start;
+    }
+}
+
+@media (max-width: 420px) {
+    .contact-header-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .contact-header-content {
+        gap: 12px;
+    }
+
+    .contact-header-content h1 {
+        font-size: 18px;
+    }
+
+    .contact-header-content p {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,130 @@
+.contact-show-card {
+    overflow: hidden;
+    border: 1px solid #e7edf3;
+    border-radius: 13px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(30, 50, 75, 0.04);
+}
+
+.contact-show-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px 22px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.contact-show-card-header h4 {
+    margin: 0 0 5px;
+    color: #2c4055;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.contact-show-card-header p {
+    margin: 0;
+    color: #8a97a6;
+    font-size: 11px;
+}
+
+.contact-show-card-header > i {
+    color: #8aa5b9;
+    font-size: 19px;
+}
+
+.contact-show-card-body {
+    padding: 8px 22px;
+}
+
+.contact-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px 0;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.contact-detail-item:last-child {
+    border-bottom: 0;
+}
+
+.contact-detail-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 39px;
+    height: 39px;
+    border-radius: 10px;
+    background: #edf5fa;
+    color: #347ca4;
+    font-size: 15px;
+}
+
+.contact-detail-content {
+    min-width: 0;
+}
+
+.contact-detail-content span {
+    display: block;
+    margin-bottom: 5px;
+    color: #8996a5;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.contact-detail-content strong {
+    display: block;
+    color: #34495e;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.contact-detail-value {
+    line-height: 1.6;
+}
+
+.contact-show-image-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    padding: 22px;
+    background: #fafcfe;
+}
+
+.contact-show-image-area img {
+    display: block;
+    max-width: 100%;
+    max-height: 260px;
+    border: 1px solid #e5ebf1;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.contact-show-no-image {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+    color: #9aa7b4;
+    font-size: 12px;
+}
+
+.contact-show-no-image i {
+    font-size: 38px;
+    color: #c0cbd5;
+}
+
+.contact-show-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    border: 1px solid #e7edf3;
+    border-radius: 11px;
+    background: #ffffff;
+}
