@@ -11,33 +11,6 @@
 @stop
 
 @section('content')
-    @php
-        $images = $system_problem->multiple_images ?? [];
-        $pdfs = $system_problem->multiple_pdfs ?? [];
-
-        if (is_string($images)) {
-            $images = json_decode($images, true) ?: [];
-        }
-
-        if (is_string($pdfs)) {
-            $pdfs = json_decode($pdfs, true) ?: [];
-        }
-
-        $images = is_array($images) ? $images : [];
-        $pdfs = is_array($pdfs) ? $pdfs : [];
-
-        $primaryExtension = strtolower(pathinfo($system_problem->problem_file ?? '', PATHINFO_EXTENSION));
-
-        $primaryIsImage = in_array($primaryExtension, ['jpg', 'jpeg', 'png', 'webp', 'gif']);
-
-        $primaryPath = $system_problem->problem_file
-            ? asset(
-                ($primaryIsImage ? 'uploads/problem/images/' : 'uploads/problem/files/') .
-                    $system_problem->problem_file,
-            )
-            : null;
-    @endphp
-
     <div class="system-problem-edit-page">
         {{-- Header --}}
         <div class="system-problem-edit-header">

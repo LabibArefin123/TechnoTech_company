@@ -11,6 +11,7 @@ use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Facades\Mail;
 use Yajra\DataTables\Facades\DataTables;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\App;
 
 class SettingController extends Controller
 {
@@ -431,13 +432,22 @@ class SettingController extends Controller
 
     public function updateLanguage(Request $request)
     {
-        $request->validate([
+        $validated = $request->validate([
             'app_language' => 'required|in:en,bn',
         ]);
 
-        session(['app_locale' => $request->app_language]);
+        $locale = $validated['app_language'];
 
-        return back()->with('success', 'Language updated successfully!');
+        // Save selected language in session
+        session()->put('app_locale', $locale);
+
+        // Apply language immediately
+        App::setLocale($locale);
+
+        return back()->with(
+            'success',
+            __('Language updated successfully!')
+        );
     }
 
     public function dateTime()

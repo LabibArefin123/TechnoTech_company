@@ -188,7 +188,64 @@ class SystemProblemController extends Controller
      */
     public function show(SystemProblem $systemProblem)
     {
-        return view('backend.setting_management.system_problem.show', compact('systemProblem'));
+        // Priority styling
+        $priority = strtolower($systemProblem->status ?? 'low');
+
+        $priorityClasses = [
+            'low' => 'priority-low',
+            'medium' => 'priority-medium',
+            'high' => 'priority-high',
+            'critical' => 'priority-critical',
+        ];
+
+        $priorityClass = $priorityClasses[$priority] ?? 'priority-default';
+
+        // Decode multiple images
+        $images = $systemProblem->multiple_images ?? [];
+
+        if (is_string($images)) {
+            $images = json_decode($images, true) ?: [];
+        }
+
+        $images = is_array($images) ? $images : [];
+
+        // Decode multiple PDFs
+        $pdfs = $systemProblem->multiple_pdfs ?? [];
+
+        if (is_string($pdfs)) {
+            $pdfs = json_decode($pdfs, true) ?: [];
+        }
+
+        $pdfs = is_array($pdfs) ? $pdfs : [];
+
+        // Primary file information
+        $singleFile = $systemProblem->problem_file;
+
+        $singleExtension = $singleFile
+            ? strtolower(pathinfo($singleFile, PATHINFO_EXTENSION))
+            : '';
+
+        $singleIsImage = in_array(
+            $singleExtension,
+            ['jpg', 'jpeg', 'png', 'gif', 'webp']
+        );
+
+        $singleIsPdf = $singleExtension === 'pdf';
+
+        return view(
+            'backend.setting_management.system_problem.show',
+            compact(
+                'systemProblem',
+                'priority',
+                'priorityClass',
+                'images',
+                'pdfs',
+                'singleFile',
+                'singleExtension',
+                'singleIsImage',
+                'singleIsPdf'
+            )
+        );
     }
 
 
@@ -198,9 +255,51 @@ class SystemProblemController extends Controller
 
     public function edit(SystemProblem $system_problem)
     {
+        // Decode multiple images
+        $images = $system_problem->multiple_images ?? [];
+
+        if (is_string($images)) {
+            $images = json_decode($images, true) ?: [];
+        }
+
+        $images = is_array($images) ? $images : [];
+
+        // Decode multiple PDFs
+        $pdfs = $system_problem->multiple_pdfs ?? [];
+
+        if (is_string($pdfs)) {
+            $pdfs = json_decode($pdfs, true) ?: [];
+        }
+
+        $pdfs = is_array($pdfs) ? $pdfs : [];
+
+        // Primary file information
+        $primaryExtension = strtolower(
+            pathinfo($system_problem->problem_file ?? '', PATHINFO_EXTENSION)
+        );
+
+        $primaryIsImage = in_array(
+            $primaryExtension,
+            ['jpg', 'jpeg', 'png', 'webp', 'gif']
+        );
+
+        $primaryPath = $system_problem->problem_file
+            ? asset(
+                ($primaryIsImage ? 'uploads/problem/images/' : 'uploads/problem/files/') .
+                    $system_problem->problem_file
+            )
+            : null;
+
         return view(
             'backend.setting_management.system_problem.edit',
-            compact('system_problem')
+            compact(
+                'system_problem',
+                'images',
+                'pdfs',
+                'primaryExtension',
+                'primaryIsImage',
+                'primaryPath'
+            )
         );
     }
 

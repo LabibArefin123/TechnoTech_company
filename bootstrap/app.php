@@ -4,6 +4,7 @@ use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use App\Http\Middleware\CheckPermission;
 use App\Http\Middleware\ShareOrganizationData;
+use App\Http\Middleware\SetApplicationLocale;
 use App\Http\Middleware\DisableDebugbar;
 use App\Http\Middleware\DebugbarPreference;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -24,11 +25,13 @@ return Application::configure(basePath: dirname(__DIR__))
             'check_banned_device' => \App\Http\Middleware\CheckBannedDevice::class,
             'detect.attack' => \App\Http\Middleware\DetectAttack::class,
             'debugbar.preference' => DebugbarPreference::class,
+
         ]);
         // ✅ ADD THIS PART (IMPORTANT)
         $middleware->web(append: [
             \App\Http\Middleware\UpdateLastSeen::class,
             ShareOrganizationData::class,
+            SetApplicationLocale::class,
             DisableDebugbar::class,
         ]);
     })

@@ -13,41 +13,6 @@
 @stop
 
 @section('content')
-    @php
-        $priority = strtolower($systemProblem->status ?? 'low');
-
-        $priorityClasses = [
-            'low' => 'priority-low',
-            'medium' => 'priority-medium',
-            'high' => 'priority-high',
-            'critical' => 'priority-critical',
-        ];
-
-        $priorityClass = $priorityClasses[$priority] ?? 'priority-default';
-
-        $images = $systemProblem->multiple_images ?? [];
-        $pdfs = $systemProblem->multiple_pdfs ?? [];
-
-        if (is_string($images)) {
-            $images = json_decode($images, true) ?: [];
-        }
-
-        if (is_string($pdfs)) {
-            $pdfs = json_decode($pdfs, true) ?: [];
-        }
-
-        $images = is_array($images) ? $images : [];
-        $pdfs = is_array($pdfs) ? $pdfs : [];
-
-        $singleFile = $systemProblem->problem_file;
-        $singleExtension = $singleFile
-            ? strtolower(pathinfo($singleFile, PATHINFO_EXTENSION))
-            : '';
-
-        $singleIsImage = in_array($singleExtension, ['jpg', 'jpeg', 'png', 'gif', 'webp']);
-        $singleIsPdf = $singleExtension === 'pdf';
-    @endphp
-
     <div class="system-problem-show">
 
         {{-- Page Header --}}
