@@ -1,0 +1,115 @@
+
+.about-form-card {
+    margin-bottom: 22px;
+    overflow: hidden;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(30, 50, 75, .045);
+}
+
+.about-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 20px 24px;
+    border-bottom: 1px solid #edf1f5;
+    background: linear-gradient(180deg, #fff 0%, #fbfcfe 100%);
+}
+
+.about-card-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    color: #2872aa;
+    background: #eaf3fb;
+    font-size: 16px;
+}
+
+.about-card-heading-icon.mission-icon {
+    color: #8b65bd;
+    background: #f2edfb;
+}
+
+.about-card-heading-icon.image-icon {
+    color: #188b78;
+    background: #e6f6f2;
+}
+
+.about-card-heading-icon.status-icon {
+    color: #bd8730;
+    background: #fff5df;
+}
+
+.about-card-heading h5 {
+    margin: 0 0 4px;
+    color: #24364b;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.about-card-heading p {
+    margin: 0;
+    color: #8491a1;
+    font-size: 11px;
+}
+
+.about-card-body {
+    padding: 25px;
+}
+
+.about-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 11px;
+    padding: 18px 20px;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(30, 50, 75, .04);
+}
+
+.about-cancel-btn,
+.about-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 42px;
+    padding: 10px 19px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: .2s ease;
+}
+
+.about-cancel-btn {
+    border: 1px solid #dce3eb;
+    color: #637286 !important;
+    background: #fff;
+}
+
+.about-cancel-btn:hover {
+    color: #34465a !important;
+    background: #f3f6f9;
+}
+
+.about-submit-btn {
+    color: #fff;
+    background: linear-gradient(120deg, #176b55, #239777);
+    box-shadow: 0 4px 12px rgba(35, 151, 119, .18);
+}
+
+.about-submit-btn:hover {
+    color: #fff;
+    background: linear-gradient(120deg, #125944, #1b8064);
+    box-shadow: 0 6px 15px rgba(35, 151, 119, .25);
+    transform: translateY(-1px);
+}

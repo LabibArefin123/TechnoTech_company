@@ -1,0 +1,144 @@
+
+.activity-show-card {
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 1px solid #e7edf3;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 17px rgba(28, 45, 68, 0.045);
+}
+
+.activity-show-card:last-child {
+    margin-bottom: 0;
+}
+
+.activity-show-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 19px 21px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.activity-show-card-header h4 {
+    margin: 0 0 5px;
+    color: #304258;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.activity-show-card-header p {
+    margin: 0;
+    color: #95a0ad;
+    font-size: 10px;
+}
+
+.activity-show-card-header > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background: #edf4fa;
+    color: #4483ad;
+    font-size: 15px;
+}
+
+.activity-show-image-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    padding: 20px;
+    background: #f7f9fc;
+}
+
+.activity-show-image {
+    display: block;
+    width: 100%;
+    max-height: 320px;
+    border-radius: 9px;
+    object-fit: contain;
+}
+
+.activity-show-no-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.activity-show-no-image > i {
+    margin-bottom: 13px;
+    color: #a8b6c4;
+    font-size: 43px;
+}
+
+.activity-show-no-image h5 {
+    margin: 0 0 6px;
+    color: #53657a;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.activity-show-no-image p {
+    margin: 0;
+    color: #98a3b0;
+    font-size: 11px;
+}
+
+.activity-image-caption {
+    padding: 12px 19px;
+    border-top: 1px solid #edf0f5;
+    color: #269166;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.activity-image-caption i {
+    margin-right: 5px;
+}
+
+.activity-icon-display {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 21px;
+}
+
+.activity-large-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #edf4fb;
+    color: #347ba9;
+    font-size: 25px;
+}
+
+.activity-icon-display > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.activity-icon-display span {
+    color: #98a3b1;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.activity-icon-display strong {
+    color: #42576e;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}

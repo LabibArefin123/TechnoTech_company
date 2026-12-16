@@ -1,0 +1,116 @@
+
+@media (max-width: 767.98px) {
+    .about-show-heading {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .about-show-heading h3 {
+        font-size: 21px;
+    }
+
+    .about-show-header-actions {
+        width: 100%;
+    }
+
+    .about-show-header-actions a {
+        flex: 1;
+    }
+
+    .about-show-overview {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 19px;
+    }
+
+    .about-overview-status {
+        align-items: flex-start;
+        padding-left: 75px;
+    }
+
+    .about-overview-info h2 {
+        font-size: 19px;
+    }
+
+    .about-show-card-heading {
+        padding: 16px;
+    }
+
+    .about-show-card-body {
+        padding: 18px;
+    }
+
+    .about-purpose-row > div {
+        margin-bottom: 15px;
+    }
+
+    .about-purpose-card {
+        min-height: auto;
+        padding: 19px;
+    }
+
+    .about-gallery-image {
+        height: 220px;
+    }
+
+    .about-show-bottom-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-bottom-back,
+    .about-bottom-edit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-show-heading {
+        gap: 14px;
+    }
+
+    .about-show-heading h3 {
+        font-size: 19px;
+    }
+
+    .about-show-header-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-show-overview {
+        padding: 16px;
+    }
+
+    .about-overview-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 19px;
+    }
+
+    .about-overview-main {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .about-overview-status {
+        padding-left: 60px;
+    }
+
+    .about-description-item {
+        gap: 10px;
+    }
+
+    .about-paragraph-number {
+        width: 29px;
+        height: 29px;
+    }
+
+    .about-description-text {
+        font-size: 12px;
+    }
+
+    .about-gallery-image {
+        height: 185px;
+    }
+}

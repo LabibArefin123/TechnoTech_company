@@ -1,0 +1,70 @@
+
+.about-index-page {
+    padding-bottom: 30px;
+}
+
+.about-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.about-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 105px;
+    padding: 21px;
+    border: 1px solid #e9edf3;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(28, 45, 68, 0.045);
+    transition: all 0.25s ease;
+}
+
+.about-summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(28, 45, 68, 0.08);
+}
+
+.about-summary-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.about-summary-icon.total {
+    background: #eaf2fb;
+    color: #3478bd;
+}
+
+.about-summary-icon.active {
+    background: #e7f7ef;
+    color: #15945b;
+}
+
+.about-summary-icon.inactive {
+    background: #fff0ed;
+    color: #df695b;
+}
+
+.about-summary-card span {
+    display: block;
+    margin-bottom: 5px;
+    color: #78879a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.about-summary-card h3 {
+    margin: 0;
+    color: #26394f;
+    font-size: 25px;
+    font-weight: 750;
+}

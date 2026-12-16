@@ -1,0 +1,81 @@
+
+.about-form-page .form-field {
+    margin-bottom: 22px;
+}
+
+.about-form-page .form-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #35465b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.about-form-page .required {
+    color: #dc3545;
+    font-weight: 800;
+}
+
+.about-form-page .form-control {
+    min-height: 42px;
+    padding: 10px 13px;
+    border: 1px solid #dce4ed;
+    border-radius: 8px;
+    color: #34465a;
+    background-color: #fff;
+    font-size: 12px;
+    box-shadow: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.about-form-page textarea.form-control {
+    min-height: 105px;
+    resize: vertical;
+    line-height: 1.65;
+}
+
+.about-form-page .form-control::placeholder {
+    color: #a7b1bf;
+}
+
+.about-form-page .form-control:focus {
+    border-color: #5a9bc8;
+    box-shadow: 0 0 0 3px rgba(50, 123, 170, .11);
+}
+
+.about-form-page .form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.about-form-page .invalid-feedback {
+    font-size: 11px;
+}
+
+.about-status-control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 17px 18px;
+    border: 1px solid #e8edf3;
+    border-radius: 10px;
+    background: #f9fbfd;
+}
+
+.about-status-control strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #34465a;
+    font-size: 13px;
+}
+
+.about-status-control p {
+    margin: 0;
+    color: #8995a4;
+    font-size: 11px;
+}
+
+.about-status-control select {
+    width: 160px;
+    flex-shrink: 0;
+}

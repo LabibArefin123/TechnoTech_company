@@ -1,0 +1,153 @@
+
+.activity-upload-area {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 23px;
+    border: 1px dashed #cbd9e7;
+    border-radius: 11px;
+    background: #f8fbfe;
+    transition: all 0.25s ease;
+}
+
+.activity-upload-area:hover {
+    border-color: #5b9ac3;
+    background: #f2f8fd;
+}
+
+.activity-upload-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 57px;
+    height: 57px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: #e8f2fa;
+    color: #4284b1;
+    font-size: 24px;
+}
+
+.activity-upload-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.activity-upload-content h6 {
+    margin: 0 0 5px;
+    color: #34495e;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.activity-upload-content p {
+    margin: 0 0 11px;
+    color: #8996a5;
+    font-size: 11px;
+}
+
+.activity-file-input {
+    max-width: 440px;
+    min-height: 39px;
+    border: 1px solid #dce4ed;
+    border-radius: 7px;
+    background: #fff;
+    color: #63748a;
+    font-size: 11px;
+}
+
+.activity-file-input::file-selector-button {
+    height: 37px;
+    margin: -1px 12px -1px -1px;
+    padding: 0 13px;
+    border: none;
+    border-right: 1px solid #dce4ed;
+    background: #edf4fa;
+    color: #376f98;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.activity-upload-content > small {
+    display: block;
+    margin-top: 7px;
+    color: #9aa5b1;
+    font-size: 10px;
+}
+
+.activity-edit-media {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.activity-current-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 175px;
+    padding: 12px;
+    border: 1px solid #e5ebf1;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.activity-media-label {
+    margin-bottom: 10px;
+    color: #718198;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.activity-current-image img {
+    width: 100%;
+    height: 125px;
+    border-radius: 7px;
+    object-fit: contain;
+}
+
+.activity-no-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    color: #9aa6b4;
+    font-size: 11px;
+}
+
+.activity-no-image i {
+    font-size: 30px;
+}
+
+.activity-edit-upload {
+    min-width: 0;
+    align-self: stretch;
+}
+
+@media (max-width: 767.98px) {
+    .activity-edit-media {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-current-image {
+        min-height: 160px;
+    }
+
+    .activity-current-image img {
+        max-width: 220px;
+    }
+
+    .activity-upload-area {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .activity-file-input {
+        max-width: 100%;
+    }
+}

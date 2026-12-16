@@ -1,0 +1,131 @@
+
+.about-action-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.about-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 34px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.about-action-btn.view {
+    border-color: #dceefa;
+    background: #edf7fd;
+    color: #3486b9;
+}
+
+.about-action-btn.edit {
+    border-color: #f7e8c9;
+    background: #fff7e9;
+    color: #d2922d;
+}
+
+.about-action-btn.delete {
+    border-color: #f5dedd;
+    background: #fff0ef;
+    color: #d75d57;
+}
+
+.about-action-btn.view:hover {
+    background: #3486b9;
+    color: #fff;
+}
+
+.about-action-btn.edit:hover {
+    background: #d2922d;
+    color: #fff;
+}
+
+.about-action-btn.delete:hover {
+    background: #d75d57;
+    color: #fff;
+}
+
+.about-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.about-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.about-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 17px;
+    border-radius: 20px;
+    background: #edf4fa;
+    color: #4a85b0;
+    font-size: 29px;
+}
+
+.about-empty-state h4 {
+    margin: 0 0 8px;
+    color: #304258;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.about-empty-state p {
+    max-width: 380px;
+    margin-bottom: 18px;
+    color: #8995a5;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.about-empty-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 17px;
+    border-radius: 8px;
+    background: #24668c;
+    color: #fff !important;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.about-empty-btn:hover {
+    background: #174967;
+    transform: translateY(-2px);
+}
+
+/* SweetAlert Styling */
+
+.about-delete-popup {
+    border-radius: 14px !important;
+    font-family: inherit;
+}
+
+.about-swal-confirm,
+.about-swal-cancel {
+    min-width: 100px;
+    padding: 10px 17px !important;
+    border-radius: 7px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+}

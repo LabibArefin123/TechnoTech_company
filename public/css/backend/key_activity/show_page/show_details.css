@@ -1,0 +1,113 @@
+
+.activity-details-list {
+    padding: 7px 21px;
+}
+
+.activity-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px 0;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.activity-detail-item:last-child {
+    border-bottom: none;
+}
+
+.activity-detail-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.activity-detail-icon.title-icon {
+    background: #edf4fb;
+    color: #4282b0;
+}
+
+.activity-detail-icon.serial-icon {
+    background: #fff5e8;
+    color: #d3963c;
+}
+
+.activity-detail-icon.status-icon {
+    background: #e9f7ef;
+    color: #279466;
+}
+
+.activity-detail-icon.identity-icon {
+    background: #f1edfb;
+    color: #8064b2;
+}
+
+.activity-detail-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.activity-detail-content > span {
+    color: #96a2af;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.activity-detail-content > strong {
+    color: #34495f;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.activity-inline-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+}
+
+.activity-inline-status.active {
+    background: #e9f7ef;
+    color: #178454;
+}
+
+.activity-inline-status.inactive {
+    background: #fff0ee;
+    color: #d35c52;
+}
+
+.activity-description-content {
+    min-height: 125px;
+    padding: 21px;
+}
+
+.activity-description-content > p {
+    margin: 0;
+    color: #68788b;
+    font-size: 13px;
+    line-height: 1.9;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.activity-empty-description {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f7f9fc;
+    color: #9aa5b1;
+    font-size: 11px;
+}
+
+.activity-empty-description i {
+    font-size: 19px;
+}

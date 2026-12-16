@@ -1,0 +1,113 @@
+
+.key-action-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.key-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 33px;
+    height: 33px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.key-action-btn.view {
+    border-color: #dceefa;
+    background: #edf7fd;
+    color: #3486b9;
+}
+
+.key-action-btn.edit {
+    border-color: #f7e8c9;
+    background: #fff7e9;
+    color: #d2922d;
+}
+
+.key-action-btn.delete {
+    border-color: #f5dedd;
+    background: #fff0ef;
+    color: #d75d57;
+}
+
+.key-action-btn.view:hover {
+    background: #3486b9;
+    color: #fff;
+}
+
+.key-action-btn.edit:hover {
+    background: #d2922d;
+    color: #fff;
+}
+
+.key-action-btn.delete:hover {
+    background: #d75d57;
+    color: #fff;
+}
+
+.key-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.key-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.key-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 17px;
+    border-radius: 20px;
+    background: #edf4fa;
+    color: #4a85b0;
+    font-size: 29px;
+}
+
+.key-empty-state h4 {
+    margin: 0 0 8px;
+    color: #304258;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.key-empty-state p {
+    margin-bottom: 18px;
+    color: #8995a5;
+    font-size: 13px;
+}
+
+.key-empty-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 17px;
+    border-radius: 8px;
+    background: #24668c;
+    color: #fff !important;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.key-empty-btn:hover {
+    background: #174967;
+    transform: translateY(-2px);
+}

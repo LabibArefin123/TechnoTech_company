@@ -1,0 +1,145 @@
+
+.activity-form-page {
+    padding-bottom: 30px;
+}
+
+.activity-form-card {
+    overflow: hidden;
+    border: 1px solid #e7edf3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 22px rgba(28, 45, 68, 0.055);
+}
+
+.activity-form-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 23px 27px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.activity-form-card-header h4 {
+    margin: 0 0 6px;
+    color: #293d53;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.activity-form-card-header h4 i {
+    margin-right: 8px;
+    color: #3479a8;
+}
+
+.activity-form-card-header p {
+    margin: 0;
+    color: #8995a5;
+    font-size: 12px;
+}
+
+.activity-required-note {
+    color: #8491a0;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.activity-required-note span {
+    color: #df5b55;
+    font-weight: 700;
+}
+
+.activity-form-card-body {
+    padding: 27px;
+}
+
+.activity-form-section-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 23px;
+}
+
+.activity-section-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #edf4fa;
+    color: #3478a9;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.activity-form-section-title h5 {
+    margin: 0 0 4px;
+    color: #304258;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.activity-form-section-title p {
+    margin: 0;
+    color: #96a1af;
+    font-size: 11px;
+}
+
+.activity-form-divider {
+    height: 1px;
+    margin: 7px 0 25px;
+    background: #edf0f4;
+}
+
+.activity-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 11px;
+    padding: 19px 27px;
+    border-top: 1px solid #edf0f5;
+    background: #fbfcfe;
+}
+
+.activity-cancel-btn,
+.activity-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 10px 19px;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.activity-cancel-btn {
+    border: 1px solid #e0e5eb;
+    background: #fff;
+    color: #657487 !important;
+}
+
+.activity-cancel-btn:hover {
+    border-color: #cbd4df;
+    background: #f1f4f7;
+}
+
+.activity-submit-btn {
+    background: linear-gradient(120deg, #237b58, #168d65);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(22, 141, 101, 0.15);
+}
+
+.activity-submit-btn:hover {
+    background: linear-gradient(120deg, #176b4a, #117c56);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(22, 141, 101, 0.23);
+}

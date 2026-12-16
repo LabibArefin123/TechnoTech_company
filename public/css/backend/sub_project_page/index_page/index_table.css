@@ -206,7 +206,7 @@
 }
 
 .sub-project-action-btn {
-    width: 33px;
+    width: 50px;
     height: 33px;
     display: inline-flex;
     align-items: center;
@@ -243,6 +243,18 @@
 .action-edit:hover {
     background: #d99a36;
     color: #fff;
+}
+
+.sub-project-action-btn.action-delete {
+    color: #dc3545;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.sub-project-action-btn.action-delete:hover {
+    background: #dc3545;
+    color: #ffffff;
+    border-color: #dc3545;
 }
 
 .sub-project-empty-state {

@@ -1,0 +1,77 @@
+.activity-form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 28px;
+    margin-bottom: 24px;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #173653, #28678a);
+    box-shadow: 0 8px 24px rgba(23, 54, 83, 0.13);
+    color: #fff;
+}
+
+.activity-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.activity-form-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-size: 22px;
+}
+
+.activity-form-heading h1 {
+    margin: 0 0 5px;
+    color: #fff;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.activity-form-heading p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+}
+
+.activity-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.13);
+    color: #fff !important;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.activity-back-btn:hover {
+    background: #fff;
+    color: #205477 !important;
+    transform: translateY(-2px);
+}
+
+.activity-edit-id {
+    padding: 8px 13px;
+    border: 1px solid #e2eaf2;
+    border-radius: 8px;
+    background: #f5f8fb;
+    color: #54718c;
+    font-size: 12px;
+    font-weight: 700;
+}

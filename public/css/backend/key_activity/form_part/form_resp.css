@@ -1,0 +1,78 @@
+
+@media (max-width: 767.98px) {
+    .activity-form-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .activity-back-btn {
+        width: 100%;
+    }
+
+    .activity-form-heading-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 19px;
+    }
+
+    .activity-form-heading h1 {
+        font-size: 20px;
+    }
+
+    .activity-form-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 19px;
+    }
+
+    .activity-form-card-body {
+        padding: 20px;
+    }
+
+    .activity-form-footer {
+        padding: 16px 20px;
+    }
+
+    .activity-cancel-btn,
+    .activity-submit-btn {
+        flex: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .activity-form-heading h1 {
+        font-size: 18px;
+    }
+
+    .activity-form-heading p {
+        font-size: 11px;
+    }
+
+    .activity-form-card-body {
+        padding: 16px;
+    }
+
+    .activity-form-footer {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .activity-cancel-btn,
+    .activity-submit-btn {
+        width: 100%;
+    }
+
+    .activity-form-section-title {
+        gap: 10px;
+    }
+
+    .activity-section-number {
+        width: 34px;
+        height: 34px;
+    }
+
+    .activity-upload-area {
+        padding: 16px;
+    }
+}

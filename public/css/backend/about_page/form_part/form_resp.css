@@ -1,0 +1,81 @@
+
+@media (max-width: 767.98px) {
+    .about-form-heading {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .about-form-heading h3 {
+        font-size: 21px;
+    }
+
+    .about-back-btn {
+        padding: 9px 12px;
+    }
+
+    .about-card-heading {
+        padding: 17px;
+    }
+
+    .about-card-body {
+        padding: 18px;
+    }
+
+    .about-form-page .form-field {
+        margin-bottom: 18px;
+    }
+
+    .about-status-control {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .about-status-control select {
+        width: 100%;
+    }
+
+    .about-upload-preview {
+        height: 155px;
+    }
+
+    .about-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .about-cancel-btn,
+    .about-submit-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-form-heading {
+        gap: 14px;
+    }
+
+    .about-form-heading h3 {
+        font-size: 19px;
+    }
+
+    .about-heading-eyebrow {
+        font-size: 9px;
+    }
+
+    .about-card-heading-icon {
+        width: 37px;
+        height: 37px;
+    }
+
+    .about-card-heading h5 {
+        font-size: 13px;
+    }
+
+    .about-card-heading p {
+        font-size: 10px;
+    }
+
+    .about-card-body {
+        padding: 15px;
+    }
+}

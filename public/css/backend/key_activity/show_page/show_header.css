@@ -1,0 +1,86 @@
+
+.activity-show-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 28px;
+    margin-bottom: 24px;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #173653, #28678a);
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(23, 54, 83, 0.13);
+}
+
+.activity-show-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.activity-show-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.15);
+    font-size: 22px;
+}
+
+.activity-show-heading h1 {
+    margin: 0 0 5px;
+    color: #fff;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.activity-show-heading p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+}
+
+.activity-show-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.activity-show-back,
+.activity-show-edit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.activity-show-back {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff !important;
+}
+
+.activity-show-edit {
+    background: #fff;
+    color: #25618a !important;
+}
+
+.activity-show-back:hover {
+    background: #fff;
+    color: #205477 !important;
+}
+
+.activity-show-edit:hover {
+    background: #eaf3fa;
+    transform: translateY(-2px);
+}

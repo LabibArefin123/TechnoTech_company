@@ -79,7 +79,9 @@
 
                 <div class="project-show-image-body">
                     @if ($project->image)
-                        <img src="{{ asset($project->image) }}" alt="{{ $project->title }}" class="project-show-image">
+                        <img src="{{ asset($project->image) }}" alt="{{ $project->title }}"
+                            data-global-image="{{ asset($project->image) }}" data-caption="{{ $project->title }}"
+                            class="project-show-image">
                     @else
                         <div class="project-show-image-placeholder">
                             <span>No Project Image</span>

@@ -1,0 +1,97 @@
+
+.activity-field-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #3a4c61;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.activity-field-label span {
+    color: #df5b55;
+}
+
+.activity-input,
+.activity-textarea {
+    width: 100%;
+    border: 1px solid #dfe5ec;
+    border-radius: 8px;
+    background: #fff;
+    color: #34475d;
+    font-size: 13px;
+    box-shadow: none !important;
+    transition: all 0.2s ease;
+}
+
+.activity-input {
+    height: 43px;
+    padding: 9px 13px;
+}
+
+.activity-textarea {
+    min-height: 125px;
+    padding: 12px 14px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.activity-input::placeholder,
+.activity-textarea::placeholder {
+    color: #a7b0bc;
+    font-size: 12px;
+}
+
+.activity-input:focus,
+.activity-textarea:focus {
+    border-color: #5797c0;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(65, 135, 183, 0.10) !important;
+}
+
+.activity-input.is-invalid,
+.activity-textarea.is-invalid {
+    border-color: #dc6863;
+}
+
+.activity-field-hint {
+    display: block;
+    margin-top: 7px;
+    color: #929eac;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.activity-error {
+    margin-top: 6px;
+    color: #d35450;
+    font-size: 11px;
+}
+
+.activity-icon-input-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.activity-input-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 43px;
+    flex-shrink: 0;
+    border: 1px solid #dfe5ec;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    background: #f3f7fb;
+    color: #3478a9;
+    font-size: 17px;
+}
+
+.activity-icon-input-wrapper .activity-input {
+    border-radius: 0 8px 8px 0;
+}
+
+.activity-icon-input-wrapper .activity-input:focus {
+    position: relative;
+    z-index: 1;
+}

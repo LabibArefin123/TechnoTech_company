@@ -1,0 +1,230 @@
+.about-show-card {
+    margin-bottom: 22px;
+    overflow: hidden;
+    border: 1px solid #e7edf3;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(30, 50, 75, 0.045);
+}
+
+.about-show-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 19px 23px;
+    border-bottom: 1px solid #edf1f5;
+    background: linear-gradient(180deg, #fff, #fbfcfe);
+}
+
+.about-show-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    color: #2872aa;
+    background: #eaf3fb;
+    font-size: 16px;
+}
+
+.about-show-card-icon.gallery-icon {
+    color: #188b78;
+    background: #e6f6f2;
+}
+
+.about-show-card-heading h5 {
+    margin: 0 0 4px;
+    color: #2c4056;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.about-show-card-heading p {
+    margin: 0;
+    color: #8995a4;
+    font-size: 11px;
+}
+
+.about-show-card-body {
+    padding: 24px;
+}
+
+.about-description-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-description-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.about-paragraph-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    color: #2872aa;
+    background: #edf5fc;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.about-description-text {
+    padding-top: 5px;
+    color: #566679;
+    font-size: 13px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.about-show-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 125px;
+    color: #9aa7b5;
+    font-size: 12px;
+}
+
+.about-show-empty i {
+    font-size: 27px;
+    color: #bdc9d5;
+}
+
+.about-purpose-row {
+    margin-bottom: 22px;
+}
+
+.about-purpose-row > div {
+    margin-bottom: 0;
+}
+
+.about-purpose-card {
+    height: 100%;
+    min-height: 220px;
+    padding: 23px;
+    border: 1px solid #e7edf3;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(30, 50, 75, 0.045);
+}
+
+.about-purpose-heading {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 19px;
+}
+
+.about-purpose-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.about-purpose-heading span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.mission-card {
+    border-top: 3px solid #4788c0;
+}
+
+.mission-card .about-purpose-icon {
+    color: #2872aa;
+    background: #eaf3fb;
+}
+
+.mission-card .about-purpose-heading span {
+    color: #2872aa;
+}
+
+.vision-card {
+    border-top: 3px solid #20a17c;
+}
+
+.vision-card .about-purpose-icon {
+    color: #188b78;
+    background: #e6f6f2;
+}
+
+.vision-card .about-purpose-heading span {
+    color: #188b78;
+}
+
+.about-purpose-card h4 {
+    margin: 0 0 11px;
+    color: #2c4056;
+    font-size: 17px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.about-purpose-card p {
+    margin: 0;
+    color: #6e7d8e;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.about-show-bottom-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 17px 20px;
+    border: 1px solid #e7edf3;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.about-bottom-back,
+.about-bottom-edit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: 0.2s ease;
+}
+
+.about-bottom-back {
+    border: 1px solid #dce4ec;
+    color: #637286 !important;
+    background: #fff;
+}
+
+.about-bottom-edit {
+    color: #fff !important;
+    background: linear-gradient(120deg, #176b55, #239777);
+}
+
+.about-bottom-back:hover {
+    background: #f2f5f8;
+}
+
+.about-bottom-edit:hover {
+    background: #176b55;
+    transform: translateY(-1px);
+}

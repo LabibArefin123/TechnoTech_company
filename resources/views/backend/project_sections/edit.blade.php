@@ -107,7 +107,9 @@
                                 <div class="project-current-image">
                                     <span>Current Project Image</span>
 
-                                    <img src="{{ asset($project->image) }}" alt="{{ $project->title }}">
+                                    <img src="{{ asset($project->image) }}" alt="{{ $project->title }}"
+                                        data-global-image="{{ asset($project->image) }}"
+                                        data-caption="{{ $project->title }}">
                                 </div>
                             @else
                                 <div class="project-no-image">

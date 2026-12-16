@@ -72,14 +72,15 @@
                         @foreach ($projects as $key => $project)
                             <tr>
                                 <td class="project-number">
-                                    {{ $key + 1 }}
+                                    {{ $loop->iteration }}
                                 </td>
 
                                 <td>
                                     <div class="project-image-wrapper">
                                         @if ($project->image)
                                             <img src="{{ asset($project->image) }}" alt="{{ $project->title }}"
-                                                class="project-thumbnail">
+                                                data-global-image="{{ asset($project->image) }}"
+                                                data-caption="{{ $project->title }}" class="project-thumbnail">
                                         @else
                                             <div class="project-image-placeholder">
                                                 No Image

@@ -1,0 +1,78 @@
+
+@media (max-width: 991.98px) {
+    .about-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-index-header {
+        padding: 21px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .about-index-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .about-add-btn {
+        width: 100%;
+    }
+
+    .about-header-content h1 {
+        font-size: 20px;
+    }
+
+    .about-summary-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .about-summary-card {
+        min-height: 90px;
+        padding: 16px;
+    }
+
+    .about-table-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .about-table-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 14px 18px;
+    }
+}
+
+@media (max-width: 420px) {
+    .about-header-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .about-header-content h1 {
+        font-size: 18px;
+    }
+
+    .about-header-content p {
+        font-size: 11px;
+    }
+
+    .about-summary-card h3 {
+        font-size: 22px;
+    }
+
+    .about-image-gallery {
+        gap: 6px;
+    }
+
+    .about-image-item,
+    .about-image-placeholder {
+        width: 52px;
+        height: 46px;
+    }
+}

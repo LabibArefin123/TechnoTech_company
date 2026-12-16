@@ -206,13 +206,24 @@
 
                                         <a href="{{ route('sub_project_sections.show', $group['id']) }}"
                                             class="sub-project-action-btn action-view" title="View Details">
-                                            <i class="fas fa-eye"></i>
+                                            View
                                         </a>
 
                                         <a href="{{ route('sub_project_sections.edit', $group['id']) }}"
                                             class="sub-project-action-btn action-edit" title="Edit Gallery">
-                                            <i class="fas fa-pen"></i>
+                                            Edit
                                         </a>
+
+                                        <form action="{{ route('sub_project_sections.destroy', $group['id']) }}"
+                                            method="POST" class="d-inline delete-form">
+                                            @csrf
+                                            @method('DELETE')
+
+                                            <button type="submit" class="sub-project-action-btn action-delete"
+                                                title="Delete Gallery">
+                                                Delete
+                                            </button>
+                                        </form>
 
                                     </div>
                                 </td>
