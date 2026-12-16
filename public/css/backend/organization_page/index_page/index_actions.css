@@ -1,0 +1,107 @@
+
+/* ==========================================
+   ORGANIZATION ACTION BUTTONS
+========================================== */
+
+.organization-action-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.organization-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px 9px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all .2s ease;
+    white-space: nowrap;
+}
+
+.organization-action-btn.show {
+    color: #2876a4;
+    background: #edf6fb;
+    border-color: #dcecf5;
+}
+
+.organization-action-btn.show:hover {
+    color: #fff;
+    background: #2876a4;
+}
+
+.organization-action-btn.edit {
+    color: #b17a22;
+    background: #fff7e9;
+    border-color: #f5e8c9;
+}
+
+.organization-action-btn.edit:hover {
+    color: #fff;
+    background: #d39a35;
+}
+
+.organization-action-btn.delete {
+    color: #cf5151;
+    background: #fff0f0;
+    border-color: #f6dddd;
+}
+
+.organization-action-btn.delete:hover {
+    color: #fff;
+    background: #cf5151;
+}
+
+.organization-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+/* Pagination */
+
+.organization-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 17px 23px;
+    border-top: 1px solid #edf0f4;
+}
+
+.organization-pagination-info {
+    color: #8793a2;
+    font-size: 12px;
+}
+
+.organization-pagination-info strong {
+    color: #34485e;
+}
+
+.organization-pagination .pagination {
+    margin: 0;
+}
+
+.organization-pagination .page-link {
+    padding: 7px 11px;
+    color: #42647f;
+    border-color: #e7ecf1;
+    font-size: 12px;
+}
+
+.organization-pagination .page-item.active .page-link {
+    color: #fff;
+    background: #28678a;
+    border-color: #28678a;
+}
+
+.organization-pagination .page-link:focus {
+    box-shadow: none;
+}

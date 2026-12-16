@@ -1,0 +1,72 @@
+/* ==========================================
+   ORGANIZATION INDEX HEADER
+========================================== */
+
+.organization-index-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    padding: 24px 28px;
+    background: linear-gradient(120deg, #173653, #28678a);
+    border-radius: 14px;
+    box-shadow: 0 7px 22px rgba(23, 54, 83, 0.13);
+    color: #fff;
+}
+
+.organization-header-content {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.organization-header-icon {
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 13px;
+    font-size: 23px;
+}
+
+.organization-header-content h1 {
+    margin: 0 0 6px;
+    font-size: 23px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.organization-header-content p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 13px;
+}
+
+.organization-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 19px;
+    background: #fff;
+    color: #205579 !important;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+.organization-add-btn:hover {
+    background: #eaf4fa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 13px rgba(0, 0, 0, 0.13);
+}

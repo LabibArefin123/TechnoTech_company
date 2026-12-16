@@ -1,4 +1,3 @@
-
 @extends('adminlte::page')
 
 @section('title', 'News Management')
@@ -11,7 +10,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/news_page/index_page/news_resp.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="news-header">
         <div class="news-header-content">
             <div class="news-breadcrumb">
@@ -30,10 +29,6 @@
             </a>
         </div>
     </div>
-@stop
-
-@section('content')
-
     <div class="news-index-wrapper">
 
         {{-- News Overview --}}
@@ -90,9 +85,7 @@
                             <tr>
 
                                 <td class="news-number">
-                                    {{ $news instanceof \Illuminate\Pagination\AbstractPaginator
-                                        ? $news->firstItem() + $key
-                                        : $key + 1 }}
+                                    {{ $news instanceof \Illuminate\Pagination\AbstractPaginator ? $news->firstItem() + $key : $key + 1 }}
                                 </td>
 
                                 <td>
@@ -153,24 +146,21 @@
                                 <td>
                                     <div class="news-action-group">
 
-                                        <a href="{{ route('news.show', $item->id) }}"
-                                            class="news-action-btn view-btn">
+                                        <a href="{{ route('news.show', $item->id) }}" class="news-action-btn view-btn">
                                             View
                                         </a>
 
-                                        <a href="{{ route('news.edit', $item->id) }}"
-                                            class="news-action-btn edit-btn">
+                                        <a href="{{ route('news.edit', $item->id) }}" class="news-action-btn edit-btn">
                                             Edit
                                         </a>
 
-                                        <form action="{{ route('news.destroy', $item->id) }}"
-                                            method="POST"
-                                            class="news-delete-form" onsubmit="return confirm('Are you sure you want to delete this news?');">
+                                        <form action="{{ route('news.destroy', $item->id) }}" method="POST"
+                                            class="news-delete-form"
+                                            onsubmit="return confirm('Are you sure you want to delete this news?');">
                                             @csrf
                                             @method('DELETE')
 
-                                            <button type="button"
-                                                class="news-action-btn delete-btn">
+                                            <button type="button" class="news-action-btn delete-btn">
                                                 Delete
                                             </button>
 

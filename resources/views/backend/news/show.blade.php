@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/news_page/show_page/news_show_resp.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="news-show-header">
         <div class="news-show-heading">
             <span class="news-show-eyebrow">CONTENT MANAGEMENT</span>
@@ -28,11 +28,7 @@
             </a>
         </div>
     </div>
-@stop
-
-@section('content')
     <div class="news-show-wrapper">
-
         {{-- News Overview --}}
         <div class="news-overview-card">
             <div class="news-overview-top">

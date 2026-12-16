@@ -1,0 +1,110 @@
+/* ==========================================
+   ORGANIZATION RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 991.98px) {
+    .organization-table-header {
+        padding: 18px;
+    }
+
+    .organization-table thead th,
+    .organization-table tbody td {
+        padding: 11px;
+    }
+
+    .organization-logo-wrapper {
+        width: 215px;
+        min-width: 215px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .organization-index-header {
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .organization-header-content {
+        align-items: flex-start;
+    }
+
+    .organization-header-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 19px;
+    }
+
+    .organization-header-content h1 {
+        font-size: 19px;
+    }
+
+    .organization-header-content p {
+        line-height: 1.6;
+    }
+
+    .organization-add-btn {
+        width: 100%;
+    }
+
+    .organization-summary {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .organization-summary-card {
+        padding: 17px 19px;
+    }
+
+    .organization-table-header {
+        align-items: flex-start;
+    }
+
+    .organization-pagination {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .organization-pagination > div:last-child {
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .organization-index-header {
+        padding: 17px;
+    }
+
+    .organization-header-content {
+        gap: 11px;
+    }
+
+    .organization-header-content h1 {
+        font-size: 17px;
+    }
+
+    .organization-header-content p {
+        font-size: 11px;
+    }
+
+    .organization-summary-info h3 {
+        font-size: 23px;
+    }
+
+    .organization-table-header h5 {
+        font-size: 14px;
+    }
+
+    .organization-action-btn {
+        padding: 7px;
+    }
+
+    .organization-action-btn span {
+        display: none;
+    }
+
+    .organization-action-btn i {
+        font-size: 12px;
+    }
+}

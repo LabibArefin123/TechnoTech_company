@@ -1,4 +1,3 @@
-
 @extends('adminlte::page')
 
 @section('title', 'Add News')
@@ -11,7 +10,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/news_page/form_part/news_form_resp.css') }}">
 @stop
 
-@section('content_header')
+@section('content')
     <div class="news-form-header">
         <div>
             <div class="news-form-breadcrumb">
@@ -30,10 +29,6 @@
             Back to News
         </a>
     </div>
-@stop
-
-@section('content')
-
     <div class="news-form-wrapper">
 
         {{-- Form Introduction --}}
@@ -80,13 +75,9 @@
                                     Category <span>*</span>
                                 </label>
 
-                                <input type="text"
-                                    name="category"
-                                    id="category"
-                                    value="{{ old('category') }}"
+                                <input type="text" name="category" id="category" value="{{ old('category') }}"
                                     class="form-control news-form-control @error('category') is-invalid @enderror"
-                                    placeholder="e.g. Engineering"
-                                    required>
+                                    placeholder="e.g. Engineering" required>
 
                                 @error('category')
                                     <div class="invalid-feedback">{{ $message }}</div>
@@ -99,13 +90,9 @@
                                     News Title <span>*</span>
                                 </label>
 
-                                <input type="text"
-                                    name="title"
-                                    id="title"
-                                    value="{{ old('title') }}"
+                                <input type="text" name="title" id="title" value="{{ old('title') }}"
                                     class="form-control news-form-control @error('title') is-invalid @enderror"
-                                    placeholder="Enter news title"
-                                    required>
+                                    placeholder="Enter news title" required>
 
                                 @error('title')
                                     <div class="invalid-feedback">{{ $message }}</div>
@@ -118,10 +105,7 @@
                                     Author
                                 </label>
 
-                                <input type="text"
-                                    name="author"
-                                    id="author"
-                                    value="{{ old('author') }}"
+                                <input type="text" name="author" id="author" value="{{ old('author') }}"
                                     class="form-control news-form-control @error('author') is-invalid @enderror"
                                     placeholder="e.g. TechnoTech Engineering Ltd">
 
@@ -136,10 +120,7 @@
                                     News Date
                                 </label>
 
-                                <input type="date"
-                                    name="news_date"
-                                    id="news_date"
-                                    value="{{ old('news_date') }}"
+                                <input type="date" name="news_date" id="news_date" value="{{ old('news_date') }}"
                                     class="form-control news-form-control @error('news_date') is-invalid @enderror">
 
                                 @error('news_date')
@@ -169,10 +150,8 @@
                                     News Type <span>*</span>
                                 </label>
 
-                                <select name="type"
-                                    id="type"
-                                    class="form-control news-form-control @error('type') is-invalid @enderror"
-                                    required>
+                                <select name="type" id="type"
+                                    class="form-control news-form-control @error('type') is-invalid @enderror" required>
 
                                     <option value="list" {{ old('type', 'list') == 'list' ? 'selected' : '' }}>
                                         List News
@@ -199,10 +178,8 @@
                                     Publication Status <span>*</span>
                                 </label>
 
-                                <select name="status"
-                                    id="status"
-                                    class="form-control news-form-control @error('status') is-invalid @enderror"
-                                    required>
+                                <select name="status" id="status"
+                                    class="form-control news-form-control @error('status') is-invalid @enderror" required>
 
                                     <option value="1" {{ old('status', '1') == '1' ? 'selected' : '' }}>
                                         Active
@@ -245,10 +222,7 @@
                                     Video Embed URL
                                 </label>
 
-                                <input type="text"
-                                    name="video_url"
-                                    id="video_url"
-                                    value="{{ old('video_url') }}"
+                                <input type="text" name="video_url" id="video_url" value="{{ old('video_url') }}"
                                     class="form-control news-form-control @error('video_url') is-invalid @enderror"
                                     placeholder="Enter Facebook or YouTube embed URL">
 
@@ -280,9 +254,7 @@
                             Description
                         </label>
 
-                        <textarea name="description"
-                            id="description"
-                            rows="6"
+                        <textarea name="description" id="description" rows="6"
                             class="form-control news-form-control news-description-control @error('description') is-invalid @enderror"
                             placeholder="Write your news description here...">{{ old('description') }}</textarea>
 

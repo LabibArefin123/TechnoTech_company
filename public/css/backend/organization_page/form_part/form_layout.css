@@ -1,0 +1,160 @@
+/* ==========================================
+   ORGANIZATION FORM LAYOUT
+========================================== */
+
+.organization-form-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    box-shadow: 0 4px 18px rgba(30, 50, 75, 0.055);
+}
+
+.organization-form-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 21px 25px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.organization-form-card-header h5 {
+    margin: 0 0 6px;
+    color: #293e54;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.organization-form-card-header h5 i {
+    margin-right: 7px;
+    color: #2876a4;
+}
+
+.organization-form-card-header p {
+    margin: 0;
+    color: #8b97a6;
+    font-size: 12px;
+}
+
+.organization-required-note {
+    padding: 7px 11px;
+    color: #758397;
+    background: #f5f7fa;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.organization-required-note span,
+.organization-form-section label .required {
+    color: #df5353;
+}
+
+.organization-form-body {
+    padding: 27px 26px;
+}
+
+.organization-form-section {
+    width: 100%;
+}
+
+.organization-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 24px;
+}
+
+.organization-section-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2876a4;
+    background: #eaf4fa;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.organization-section-icon.contact {
+    color: #25977c;
+    background: #e9f7f2;
+}
+
+.organization-section-icon.upload {
+    color: #8064bb;
+    background: #f1edfa;
+}
+
+.organization-section-heading h6 {
+    margin: 0 0 5px;
+    color: #34485e;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.organization-section-heading p {
+    margin: 0;
+    color: #929eac;
+    font-size: 11px;
+}
+
+.organization-form-divider {
+    height: 1px;
+    margin: 25px 0;
+    background: #edf0f4;
+}
+
+.organization-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding: 19px 25px;
+    background: #fafbfd;
+    border-top: 1px solid #edf0f4;
+}
+
+.organization-cancel-btn,
+.organization-submit-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    min-height: 41px;
+    padding: 10px 20px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.organization-cancel-btn {
+    color: #68788b !important;
+    background: #fff;
+    border: 1px solid #dfe5ec;
+}
+
+.organization-cancel-btn:hover {
+    color: #35495e !important;
+    background: #f1f4f7;
+}
+
+.organization-submit-btn {
+    color: #fff;
+    background: linear-gradient(120deg, #21865e, #27a477);
+    border: 1px solid #21865e;
+}
+
+.organization-submit-btn:hover {
+    color: #fff;
+    background: #19764f;
+    box-shadow: 0 4px 12px rgba(33, 134, 94, 0.2);
+    transform: translateY(-2px);
+}

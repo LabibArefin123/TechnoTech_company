@@ -1,0 +1,153 @@
+
+/* ==========================================
+   ORGANIZATION LOGO UPLOAD
+========================================== */
+
+.organization-upload-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 105px;
+    margin-top: 13px;
+    padding: 15px;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 9px;
+}
+
+.organization-preview-placeholder {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    color: #94a1b0;
+    font-size: 11px;
+    text-align: center;
+}
+
+.organization-preview-placeholder i {
+    font-size: 25px;
+}
+
+.organization-preview-image {
+    display: block;
+    width: 200px;
+    height: 50px;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.organization-preview-file {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #53677c;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.organization-preview-file i {
+    color: #d84d4d;
+    font-size: 25px;
+}
+
+/* Current File */
+
+.organization-current-file {
+    height: 100%;
+    min-height: 180px;
+    padding: 17px;
+    background: #f9fbfd;
+    border: 1px solid #e7edf3;
+    border-radius: 9px;
+}
+
+.organization-current-file-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    color: #53667c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.organization-current-file-heading i {
+    color: #2876a4;
+}
+
+.organization-current-logo-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 85px;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 7px;
+}
+
+.organization-current-logo {
+    display: block;
+    width: 200px;
+    height: 50px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.organization-current-file-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    color: #2876a4;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.organization-current-file-link:hover {
+    color: #174d70;
+    text-decoration: underline;
+}
+
+.organization-current-pdf {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    color: #65758a;
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+.organization-current-pdf > i {
+    color: #d84d4d;
+    font-size: 34px;
+}
+
+.organization-current-pdf a {
+    color: #2876a4;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.organization-current-file-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 9px;
+    min-height: 95px;
+    color: #c25b5b;
+    font-size: 11px;
+}
+
+.organization-current-file-empty i {
+    font-size: 25px;
+}

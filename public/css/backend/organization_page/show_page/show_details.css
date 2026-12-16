@@ -1,0 +1,71 @@
+
+/* ==========================================
+   ORGANIZATION DETAIL ROWS
+========================================== */
+
+.organization-detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.organization-detail-item:last-child {
+    border-bottom: none;
+}
+
+.organization-detail-item > span {
+    flex: 0 0 42%;
+    color: #8794a4;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.organization-detail-item strong {
+    flex: 1;
+    color: #40546a;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.organization-detail-location-icon {
+    margin-right: 5px;
+    color: #269477;
+}
+
+.organization-contact-icon {
+    margin-right: 6px;
+    color: #2876a4;
+}
+
+/* Footer */
+
+.organization-show-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 19px 23px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 11px;
+    box-shadow: 0 3px 12px rgba(30, 50, 75, .04);
+}
+
+.organization-show-footer h6 {
+    margin: 0 0 5px;
+    color: #40556c;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.organization-show-footer p {
+    margin: 0;
+    color: #929eac;
+    font-size: 11px;
+}

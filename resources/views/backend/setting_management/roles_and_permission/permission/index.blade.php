@@ -20,15 +20,7 @@
 @stop
 
 @section('content')
-    <div class="d-flex justify-content-between align-items-center">
-        <h1>Permissions List</h1>
-        @if (auth()->user()->hasRole('admin'))
-            <button type="button" id="delete-selected" class="btn btn-danger btn-sm">
-                <i class="fas fa-trash-alt me-1"></i>
-                Delete Selected
-            </button>
-        @endif
-    </div>
+    @include('backend.setting_management.roles_and_permission.permission.partials.index_page.header_part')
     {{-- Validation Errors --}}
     @if ($errors->any())
         <div class="alert alert-danger">
@@ -61,5 +53,13 @@
 @stop
 
 @section('js')
-    @include('backend.setting_management.roles_and_permission.permission.partials.index_page._permission_scripts')
+    {{--  Permission Generator Modules --}}
+    <script src="{{ asset('js/backend/setting_management/permission/create_page/generator-core.js') }}"></script>
+    <script src="{{ asset('js/backend/setting_management/permission/create_page/generator-save.js') }}"></script>
+    <script src="{{ asset('js/backend/setting_management/permission/create_page/generator-ui.js') }}"></script>
+
+    {{--  Permission Table Modules --}}
+    <script src="{{ asset('js/backend/setting_management/permission/index_page/permission-table-selection.js') }}">
+    </script>
+    <script src="{{ asset('js/backend/setting_management/permission/index_page/permission-bulk-delete.js') }}"></script>
 @stop

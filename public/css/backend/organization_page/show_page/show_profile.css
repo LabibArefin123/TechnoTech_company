@@ -1,0 +1,233 @@
+/* ==========================================
+   ORGANIZATION PROFILE
+========================================== */
+
+.organization-profile-card {
+    overflow: hidden;
+    margin-bottom: 22px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    box-shadow: 0 4px 17px rgba(30, 50, 75, 0.055);
+}
+
+.organization-profile-top {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 25px 27px;
+    background: linear-gradient(120deg, #f4f8fc, #ffffff);
+    border-bottom: 1px solid #edf0f4;
+}
+
+.organization-profile-avatar {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2876a4;
+    background: #e7f1f8;
+    border: 1px solid #d8e9f3;
+    border-radius: 14px;
+    font-size: 25px;
+}
+
+.organization-profile-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.organization-profile-label {
+    display: block;
+    margin-bottom: 6px;
+    color: #8292a5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+}
+
+.organization-profile-details h2 {
+    margin: 0 0 7px;
+    color: #263d55;
+    font-size: 21px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.organization-profile-details p {
+    margin: 0;
+    color: #8492a2;
+    font-size: 12px;
+}
+
+.organization-profile-details p i {
+    margin-right: 5px;
+    color: #29977e;
+}
+
+.organization-profile-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    color: #268267;
+    background: #eaf7f1;
+    border: 1px solid #d9eee5;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Logo Section */
+
+.organization-profile-logo-section {
+    padding: 24px 27px;
+}
+
+.organization-profile-logo-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.organization-profile-logo-heading h6 {
+    margin: 0 0 5px;
+    color: #354a60;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.organization-profile-logo-heading p {
+    margin: 0;
+    color: #96a1af;
+    font-size: 11px;
+}
+
+.organization-logo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 11px;
+    color: #2876a4;
+    background: #edf6fb;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.organization-profile-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 125px;
+    padding: 20px;
+    background: #f9fbfd;
+    border: 1px dashed #d9e2eb;
+    border-radius: 9px;
+}
+
+.organization-show-logo-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+}
+
+.organization-show-logo {
+    display: block;
+    width: 350px;
+    height: 75px;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.organization-show-logo-link:hover .organization-show-logo {
+    transform: scale(1.03);
+}
+
+.organization-logo-caption {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    font-size: 11px;
+}
+
+.organization-logo-caption span {
+    color: #8996a6;
+}
+
+.organization-logo-caption strong {
+    color: #455c73;
+}
+
+.organization-show-no-logo {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 9px;
+    color: #96a3b2;
+    font-size: 11px;
+}
+
+.organization-show-no-logo i {
+    font-size: 28px;
+}
+
+/* PDF */
+
+.organization-show-pdf {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.organization-show-pdf > i {
+    color: #d84d4d;
+    font-size: 38px;
+}
+
+.organization-show-pdf div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.organization-show-pdf strong {
+    color: #42566b;
+    font-size: 12px;
+}
+
+.organization-show-pdf span {
+    color: #929eac;
+    font-size: 10px;
+}
+
+.organization-show-file-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 13px;
+    color: #2876a4 !important;
+    background: #eaf4fa;
+    border: 1px solid #d8e9f3;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: all 0.2s ease;
+}
+
+.organization-show-file-btn:hover {
+    color: #fff !important;
+    background: #2876a4;
+}

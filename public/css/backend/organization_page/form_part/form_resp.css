@@ -1,0 +1,95 @@
+/* ==========================================
+   ORGANIZATION FORM RESPONSIVE
+========================================== */
+
+@media (max-width: 991.98px) {
+    .organization-form-body {
+        padding: 22px;
+    }
+
+    .organization-current-file {
+        margin-top: 15px;
+        min-height: auto;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .organization-form-header {
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .organization-form-header-content {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .organization-form-header-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 19px;
+    }
+
+    .organization-form-header h1 {
+        font-size: 19px;
+    }
+
+    .organization-form-header p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .organization-form-back-btn {
+        width: 100%;
+    }
+
+    .organization-form-card-header {
+        padding: 18px;
+    }
+
+    .organization-form-body {
+        padding: 19px 17px;
+    }
+
+    .organization-section-heading {
+        margin-bottom: 20px;
+    }
+
+    .organization-form-footer {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .organization-form-header {
+        padding: 16px;
+    }
+
+    .organization-form-header h1 {
+        font-size: 17px;
+    }
+
+    .organization-form-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .organization-form-body {
+        padding: 17px 14px;
+    }
+
+    .organization-section-heading p {
+        font-size: 10px;
+    }
+
+    .organization-form-footer {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .organization-cancel-btn,
+    .organization-submit-btn {
+        width: 100%;
+    }
+}

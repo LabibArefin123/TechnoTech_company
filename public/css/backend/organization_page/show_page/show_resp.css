@@ -1,0 +1,148 @@
+
+/* ==========================================
+   ORGANIZATION SHOW RESPONSIVE
+========================================== */
+
+@media (max-width: 991.98px) {
+    .organization-show-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .organization-profile-top {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .organization-show-header {
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .organization-show-header-content {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .organization-show-header-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 19px;
+    }
+
+    .organization-show-header h1 {
+        font-size: 19px;
+    }
+
+    .organization-show-header p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .organization-show-header-actions {
+        width: 100%;
+    }
+
+    .organization-show-header-actions a {
+        flex: 1;
+    }
+
+    .organization-profile-top {
+        flex-wrap: wrap;
+        padding: 19px;
+    }
+
+    .organization-profile-details h2 {
+        font-size: 18px;
+    }
+
+    .organization-profile-status {
+        margin-left: 77px;
+    }
+
+    .organization-profile-logo-section {
+        padding: 19px;
+    }
+
+    .organization-show-card-header {
+        padding: 16px;
+    }
+
+    .organization-show-card-body {
+        padding: 4px 16px 8px;
+    }
+
+    .organization-detail-item {
+        gap: 10px;
+    }
+
+    .organization-show-footer {
+        align-items: flex-start;
+    }
+
+    .organization-show-footer .organization-show-edit-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .organization-show-header {
+        padding: 16px;
+    }
+
+    .organization-show-header h1 {
+        font-size: 17px;
+    }
+
+    .organization-show-header-actions {
+        flex-direction: column;
+    }
+
+    .organization-show-header-actions a {
+        width: 100%;
+    }
+
+    .organization-profile-avatar {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 20px;
+    }
+
+    .organization-profile-details h2 {
+        font-size: 16px;
+    }
+
+    .organization-profile-status {
+        margin-left: 0;
+    }
+
+    .organization-profile-logo-heading {
+        align-items: flex-start;
+    }
+
+    .organization-show-logo {
+        width: 280px;
+        height: 65px;
+    }
+
+    .organization-show-pdf {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .organization-detail-item {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .organization-detail-item > span {
+        flex-basis: auto;
+    }
+
+    .organization-detail-item strong {
+        width: 100%;
+        text-align: left;
+    }
+}

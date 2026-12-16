@@ -10,10 +10,46 @@ class OrganizationController extends Controller
     /**
      * Display a listing of the organizations.
      */
+
     public function index()
     {
-        $organizations = Organization::latest()->paginate(10);
-        return view('backend.organization_management.index', compact('organizations'));
+        $organizations = Organization::latest()
+            ->paginate(10)
+            ->through(function ($organization) {
+                $organization->logo_file_path = null;
+                $organization->logo_file_type = null;
+
+                if ($organization->organization_picture) {
+                    $basePath = public_path(
+                        'uploads/images/backend/organization/' .
+                            $organization->organization_picture
+                    );
+
+                    foreach (['jpg', 'jpeg', 'png', 'webp', 'pdf'] as $extension) {
+                        $fullPath = $basePath . '.' . $extension;
+
+                        if (file_exists($fullPath)) {
+                            $organization->logo_file_path = asset(
+                                'uploads/images/backend/organization/' .
+                                    $organization->organization_picture .
+                                    '.' . $extension
+                            );
+
+                            $organization->logo_file_type = $extension;
+                            break;
+                        }
+                    }
+                }
+
+                return $organization;
+            });
+
+        $totalOrganizations = Organization::count();
+
+        return view('backend.organization_management.index', compact(
+            'organizations',
+            'totalOrganizations'
+        ));
     }
 
     /**
@@ -75,19 +111,75 @@ class OrganizationController extends Controller
     /**
      * Display the specified organization.
      */
+
     public function show(Organization $organization)
     {
-        return view('backend.organization_management.show', compact('organization'));
+        $organizationFilePath = null;
+        $organizationFileType = null;
+
+        if ($organization->organization_picture) {
+            $basePath = public_path(
+                'uploads/images/backend/organization/' .
+                    $organization->organization_picture
+            );
+
+            foreach (['jpg', 'jpeg', 'png', 'webp', 'pdf'] as $extension) {
+                if (file_exists($basePath . '.' . $extension)) {
+                    $organizationFilePath = asset(
+                        'uploads/images/backend/organization/' .
+                            $organization->organization_picture .
+                            '.' . $extension
+                    );
+
+                    $organizationFileType = $extension;
+                    break;
+                }
+            }
+        }
+
+        return view('backend.organization_management.show', compact(
+            'organization',
+            'organizationFilePath',
+            'organizationFileType'
+        ));
     }
+
 
     /**
      * Show the form for editing the specified organization.
      */
+
     public function edit(Organization $organization)
     {
-        return view('backend.organization_management.edit', compact('organization'));
-    }
+        $organizationFilePath = null;
+        $organizationFileType = null;
 
+        if ($organization->organization_picture) {
+            $basePath = public_path(
+                'uploads/images/backend/organization/' .
+                    $organization->organization_picture
+            );
+
+            foreach (['jpg', 'jpeg', 'png', 'webp', 'pdf'] as $extension) {
+                if (file_exists($basePath . '.' . $extension)) {
+                    $organizationFilePath = asset(
+                        'uploads/images/backend/organization/' .
+                            $organization->organization_picture .
+                            '.' . $extension
+                    );
+
+                    $organizationFileType = $extension;
+                    break;
+                }
+            }
+        }
+
+        return view('backend.organization_management.edit', compact(
+            'organization',
+            'organizationFilePath',
+            'organizationFileType'
+        ));
+    }
     /**
      * Update the specified organization in storage.
      */

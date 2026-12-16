@@ -1,0 +1,94 @@
+/* ==========================================
+   ORGANIZATION SHOW HEADER
+========================================== */
+
+.organization-show-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 23px;
+    padding: 24px 28px;
+    color: #fff;
+    background: linear-gradient(120deg, #173653, #28678a);
+    border-radius: 14px;
+    box-shadow: 0 7px 22px rgba(23, 54, 83, 0.13);
+}
+
+.organization-show-header-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.organization-show-header-icon {
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 13px;
+    font-size: 22px;
+}
+
+.organization-show-header h1 {
+    margin: 0 0 6px;
+    color: #fff;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.organization-show-header p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 12px;
+}
+
+.organization-show-header-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.organization-show-back-btn,
+.organization-show-edit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+.organization-show-back-btn {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.organization-show-back-btn:hover {
+    color: #205579 !important;
+    background: #fff;
+}
+
+.organization-show-edit-btn {
+    color: #205579 !important;
+    background: #fff;
+    border: 1px solid #fff;
+}
+
+.organization-show-edit-btn:hover {
+    background: #eaf4fa;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
