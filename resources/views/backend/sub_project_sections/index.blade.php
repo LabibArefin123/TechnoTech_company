@@ -1,148 +1,247 @@
 @extends('adminlte::page')
 
-@section('title', 'Sub Projects')
+@section('title', 'Sub Project Management')
 
-@section('content_header')
-    <div class="d-flex justify-content-between align-items-center">
-        <h4>📂 Sub Project Management</h4>
-        <a href="{{ route('sub_project_sections.create') }}" class="btn btn-success">
-            <i class="fas fa-plus"></i> Add New
-        </a>
-    </div>
+@section('adminlte_css')
+    <link rel="stylesheet" href="{{ asset('css/backend/sub_project_page/index_page/index_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/sub_project_page/index_page/index_stats.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/sub_project_page/index_page/index_table.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/sub_project_page/index_page/index_gallery.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/sub_project_page/index_page/index_resp.css') }}">
 @stop
 
 @section('content')
-    <div class="card shadow-lg">
-        <div class="card-body table-responsive">
-            <table class="table table-bordered table-hover" id="dataTables">
-                <thead class="table-dark">
-                    <tr>
-                        <th>#</th>
-                        <th>Project</th>
-                        <th>Image</th>
-                        <th>Title</th>
-                        <th>Status</th>
-                        <th width="150">Action</th>
-                    </tr>
-                </thead>
-                <tbody>
+    <div class="sub-project-header">
+        <div class="sub-project-header-content">
+            <div class="sub-project-heading">
+                <div class="sub-project-heading-icon">
+                    <i class="fas fa-layer-group"></i>
+                </div>
 
-                    @foreach ($data as $group)
-                        @php
-                            $first = $group->first();
-                        @endphp
+                <div>
+                    <span class="sub-project-eyebrow">CONTENT MANAGEMENT</span>
+                    <h1>Sub Project Management</h1>
+                    <p>Manage project galleries, images and their content.</p>
+                </div>
+            </div>
 
-                        <tr>
+            <div class="sub-project-header-actions">
+                <a href="{{ route('sub_project_sections.create') }}" class="sub-project-add-btn">
+                    <i class="fas fa-plus"></i>
+                    <span>Add Sub Project</span>
+                </a>
+            </div>
+        </div>
 
-                            <td>
-                                {{ $loop->iteration }}
-                            </td>
-
-                            <td>
-                                <span class="badge bg-primary">
-                                    {{ $first->project->title ?? 'N/A' }}
-                                </span>
-                            </td>
-
-                            <td style="min-width:500px;">
-
-                                <div class="d-flex flex-wrap gap-2">
-
-                                    @foreach ($group->take(5) as $image)
-                                        <div>
-                                            <img src="{{ asset($image->image) }}" class="galleryZoom"
-                                                data-image="{{ asset($image->image) }}"
-                                                style="
-                                                 width:90px;
-                                                 height:70px;
-                                                 object-fit:cover;
-                                                 border-radius:8px;
-                                                 cursor:pointer;
-                                                 transition:.3s;">
-                                        </div>
-                                    @endforeach
-
-                                </div>
-
-                                @if ($group->count() > 5)
-                                    <div class="mt-2">
-
-                                        <span class="badge bg-info">
-
-                                            Showing 5 of {{ $group->count() }} Images
-
-                                        </span>
-
-                                    </div>
-                                @endif
-
-                            </td>
-                            <td style="min-width:300px;">
-
-                                <div style=" max-height:120px;overflow-y:auto;">
-
-                                    <ul class="mb-0 ps-3">
-
-                                        @foreach ($group as $gallery)
-                                            <li class="mb-1">
-
-                                                {{ $gallery->title ?: 'No Title' }}
-
-                                            </li>
-                                        @endforeach
-
-                                    </ul>
-
-                                </div>
-
-                                @if ($group->count() > 5)
-                                    <small class="text-muted">
-
-                                        Total Titles:
-                                        {{ $group->count() }}
-
-                                    </small>
-                                @endif
-
-                            </td>
-
-                            <td>
-
-                                @if ($first->is_active)
-                                    <span class="badge bg-success">
-                                        Active
-                                    </span>
-                                @else
-                                    <span class="badge bg-danger">
-                                        Hidden
-                                    </span>
-                                @endif
-
-                            </td>
-
-                            <td>
-
-                                <a href="{{ route('sub_project_sections.show', $first->id) }}"
-                                    class="btn btn-primary btn-sm">
-
-                                    <i class="fas fa-eye"></i>
-
-                                </a>
-
-                                <a href="{{ route('sub_project_sections.edit', $first->id) }}"
-                                    class="btn btn-warning btn-sm">
-
-                                    <i class="fas fa-edit"></i>
-
-                                </a>
-
-                            </td>
-
-                        </tr>
-                    @endforeach
-
-                </tbody>
-            </table>
+        <div class="sub-project-header-decoration">
+            <i class="fas fa-images"></i>
         </div>
     </div>
+    {{-- STATISTICS --}}
+    <div class="sub-project-stats-grid">
+
+        <div class="sub-project-stat-card">
+            <div class="sub-project-stat-icon stat-icon-blue">
+                <i class="fas fa-folder-open"></i>
+            </div>
+            <div class="sub-project-stat-info">
+                <span>Total Projects</span>
+                <h3>{{ $totalGroups }}</h3>
+                <small>Project gallery groups</small>
+            </div>
+        </div>
+
+        <div class="sub-project-stat-card">
+            <div class="sub-project-stat-icon stat-icon-purple">
+                <i class="fas fa-images"></i>
+            </div>
+            <div class="sub-project-stat-info">
+                <span>Total Images</span>
+                <h3>{{ $totalImages }}</h3>
+                <small>Gallery images available</small>
+            </div>
+        </div>
+
+        <div class="sub-project-stat-card">
+            <div class="sub-project-stat-icon stat-icon-green">
+                <i class="fas fa-eye"></i>
+            </div>
+            <div class="sub-project-stat-info">
+                <span>Active Groups</span>
+                <h3>{{ $activeGroups }}</h3>
+                <small>Visible project galleries</small>
+            </div>
+        </div>
+
+        <div class="sub-project-stat-card">
+            <div class="sub-project-stat-icon stat-icon-orange">
+                <i class="fas fa-eye-slash"></i>
+            </div>
+            <div class="sub-project-stat-info">
+                <span>Hidden Groups</span>
+                <h3>{{ $hiddenGroups }}</h3>
+                <small>Currently unpublished</small>
+            </div>
+        </div>
+
+    </div>
+
+    {{-- MAIN TABLE CARD --}}
+    <div class="sub-project-table-card">
+
+        <div class="sub-project-table-header">
+            <div>
+                <h5>
+                    <i class="fas fa-list-ul"></i>
+                    Project Gallery Records
+                </h5>
+                <p>Browse and manage grouped sub project galleries.</p>
+            </div>
+
+            <div class="sub-project-record-count">
+                <i class="fas fa-database"></i>
+                {{ $totalGroups }} Groups
+            </div>
+        </div>
+
+        <div class="sub-project-table-body">
+            <div class="table-responsive">
+
+                <table class="table sub-project-table" id="dataTables">
+                    <thead>
+                        <tr>
+                            <th class="column-number">#</th>
+                            <th>Project</th>
+                            <th>Gallery Preview</th>
+                            <th>Image Titles</th>
+                            <th>Status</th>
+                            <th class="column-actions">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @forelse ($data as $group)
+                            <tr>
+                                <td class="column-number">
+                                    <span class="sub-project-row-number">
+                                        {{ $loop->iteration }}
+                                    </span>
+                                </td>
+
+                                {{-- PROJECT --}}
+                                <td>
+                                    <div class="sub-project-project-info">
+                                        <div class="sub-project-project-icon">
+                                            <i class="fas fa-folder"></i>
+                                        </div>
+
+                                        <div class="sub-project-project-name">
+                                            <strong>{{ $group['project_title'] }}</strong>
+                                            <small>Project Gallery</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                {{-- IMAGE GALLERY --}}
+                                <td>
+                                    <div class="sub-project-gallery">
+
+                                        @forelse ($group['images'] as $image)
+                                            <img src="{{ $image['url'] }}" alt="{{ $image['caption'] }}"
+                                                class="sub-project-gallery-image" data-global-image="{{ $image['url'] }}"
+                                                data-caption="{{ $group['project_title'] }} - {{ $image['caption'] }}"
+                                                title="View image" loading="lazy">
+                                        @empty
+                                            <div class="sub-project-empty-gallery">
+                                                <i class="fas fa-image"></i>
+                                                No Images
+                                            </div>
+                                        @endforelse
+
+                                    </div>
+
+                                    <div class="sub-project-gallery-meta">
+                                        <span>
+                                            <i class="fas fa-images"></i>
+                                            {{ min(5, $group['total_count']) }}
+                                            of {{ $group['total_count'] }} images
+                                        </span>
+                                    </div>
+                                </td>
+
+                                {{-- TITLES --}}
+                                <td>
+                                    <div class="sub-project-title-list">
+                                        @foreach ($group['titles'] as $title)
+                                            <div class="sub-project-title-item">
+                                                <i class="fas fa-circle"></i>
+                                                <span>{{ $title }}</span>
+                                            </div>
+                                        @endforeach
+                                    </div>
+
+                                    <div class="sub-project-title-count">
+                                        {{ $group['total_count'] }} total titles
+                                    </div>
+                                </td>
+
+                                {{-- STATUS --}}
+                                <td>
+                                    @if ($group['is_active'])
+                                        <span class="sub-project-status status-active">
+                                            <span></span>
+                                            Active
+                                        </span>
+                                    @else
+                                        <span class="sub-project-status status-hidden">
+                                            <span></span>
+                                            Hidden
+                                        </span>
+                                    @endif
+                                </td>
+
+                                {{-- ACTIONS --}}
+                                <td>
+                                    <div class="sub-project-actions">
+
+                                        <a href="{{ route('sub_project_sections.show', $group['id']) }}"
+                                            class="sub-project-action-btn action-view" title="View Details">
+                                            <i class="fas fa-eye"></i>
+                                        </a>
+
+                                        <a href="{{ route('sub_project_sections.edit', $group['id']) }}"
+                                            class="sub-project-action-btn action-edit" title="Edit Gallery">
+                                            <i class="fas fa-pen"></i>
+                                        </a>
+
+                                    </div>
+                                </td>
+                            </tr>
+                        @empty
+                            <tr>
+                                <td colspan="6">
+                                    <div class="sub-project-empty-state">
+                                        <div class="sub-project-empty-icon">
+                                            <i class="fas fa-images"></i>
+                                        </div>
+                                        <h5>No Sub Projects Found</h5>
+                                        <p>Start by adding your first sub project gallery.</p>
+
+                                        <a href="{{ route('sub_project_sections.create') }}" class="sub-project-add-btn">
+                                            <i class="fas fa-plus"></i>
+                                            Add Sub Project
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        @endforelse
+                    </tbody>
+
+                </table>
+
+            </div>
+        </div>
+
+    </div>
+
 @stop

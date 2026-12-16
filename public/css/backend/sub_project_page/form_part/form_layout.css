@@ -1,0 +1,180 @@
+/* =========================================
+   SUB PROJECT FORM - LAYOUT
+========================================= */
+
+.sub-project-form {
+    padding-bottom: 25px;
+}
+
+.sub-project-form-card {
+    overflow: hidden;
+    margin-bottom: 22px;
+    border: 1px solid #e8edf3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 17px rgba(30, 52, 79, 0.045);
+}
+
+.sub-project-form-card-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 19px 23px;
+    border-bottom: 1px solid #edf0f4;
+    background: #fff;
+}
+
+.sub-project-section-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #edf4fc;
+    color: #3979b5;
+    font-size: 16px;
+}
+
+.upload-section-icon {
+    background: #eaf7f1;
+    color: #26976b;
+}
+
+.existing-section-icon {
+    background: #f1edff;
+    color: #7958c8;
+}
+
+.sub-project-form-card-header > div:nth-child(2) {
+    min-width: 0;
+}
+
+.sub-project-form-card-header h5 {
+    margin: 0;
+    color: #30445b;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.sub-project-form-card-header p {
+    margin: 5px 0 0;
+    color: #96a1ae;
+    font-size: 11px;
+}
+
+.sub-project-form-card-body {
+    padding: 24px;
+}
+
+.sub-project-required-badge,
+.sub-project-edit-badge,
+.sub-project-gallery-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+    padding: 7px 11px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.sub-project-required-badge {
+    background: #fff2ed;
+    color: #d36c48;
+}
+
+.sub-project-edit-badge {
+    background: #edf5ff;
+    color: #3678bd;
+}
+
+.sub-project-gallery-count {
+    background: #f1edff;
+    color: #7958c8;
+}
+
+.sub-project-form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 19px 22px;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(30, 52, 79, 0.04);
+}
+
+.sub-project-footer-note {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #8996a6;
+    font-size: 11px;
+}
+
+.sub-project-footer-note i {
+    color: #3985b5;
+    font-size: 14px;
+}
+
+.sub-project-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.sub-project-cancel-btn,
+.sub-project-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 115px;
+    padding: 11px 17px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.sub-project-cancel-btn {
+    border: 1px solid #e1e7ee;
+    background: #f7f9fb;
+    color: #65758a;
+}
+
+.sub-project-cancel-btn:hover {
+    background: #edf1f5;
+    color: #34475d;
+    text-decoration: none;
+}
+
+.sub-project-submit-btn {
+    background: #21845f;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(33, 132, 95, 0.15);
+}
+
+.sub-project-submit-btn:hover {
+    background: #176b4b;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.edit-submit-btn {
+    background: #286b9b;
+    box-shadow: 0 4px 10px rgba(40, 107, 155, 0.15);
+}
+
+.edit-submit-btn:hover {
+    background: #1d557e;
+}

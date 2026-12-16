@@ -1,0 +1,125 @@
+/* =========================================
+   SUB PROJECT - RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+    .sub-project-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sub-project-table-body {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .sub-project-gallery-image {
+        width: 58px;
+        height: 47px;
+    }
+}
+
+@media (max-width: 767px) {
+    .sub-project-header {
+        padding: 22px 19px;
+    }
+
+    .sub-project-header-content {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .sub-project-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .sub-project-heading-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 11px;
+        font-size: 19px;
+    }
+
+    .sub-project-heading h1 {
+        font-size: 20px;
+    }
+
+    .sub-project-heading p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .sub-project-add-btn {
+        width: 100%;
+        padding: 11px 15px;
+    }
+
+    .sub-project-header-decoration {
+        right: 10px;
+        bottom: -35px;
+        font-size: 125px;
+    }
+
+    .sub-project-stats-grid {
+        gap: 10px;
+    }
+
+    .sub-project-stat-card {
+        min-height: 98px;
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .sub-project-stat-icon {
+        width: 39px;
+        height: 39px;
+        border-radius: 10px;
+        font-size: 15px;
+    }
+
+    .sub-project-stat-info h3 {
+        font-size: 21px;
+    }
+
+    .sub-project-stat-info span {
+        font-size: 10px;
+    }
+
+    .sub-project-stat-info small {
+        font-size: 9px;
+    }
+
+    .sub-project-table-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .sub-project-table-body {
+        padding: 0 12px 14px;
+    }
+
+    .sub-project-table {
+        min-width: 850px;
+    }
+
+    .sub-project-gallery-image {
+        width: 55px;
+        height: 45px;
+    }
+}
+
+@media (max-width: 420px) {
+    .sub-project-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sub-project-stat-card {
+        min-height: 85px;
+    }
+
+    .sub-project-heading h1 {
+        font-size: 18px;
+    }
+}

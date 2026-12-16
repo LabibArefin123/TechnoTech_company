@@ -1,0 +1,108 @@
+/* =========================================
+   SUB PROJECT FORM - HEADER
+========================================= */
+
+.sub-project-form-header {
+    position: relative;
+    overflow: hidden;
+    padding: 27px 30px;
+    margin-bottom: 24px;
+    border-radius: 15px;
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(23, 54, 83, 0.13);
+}
+
+.create-header {
+    background: linear-gradient(120deg, #17604b, #21856b 55%, #32a080);
+}
+
+.edit-header {
+    background: linear-gradient(120deg, #173653, #245d83 55%, #287fa0);
+}
+
+.sub-project-form-header-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.sub-project-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.sub-project-form-heading-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.13);
+    font-size: 23px;
+}
+
+.sub-project-form-eyebrow {
+    display: block;
+    margin-bottom: 5px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.sub-project-form-heading h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 750;
+    letter-spacing: -0.4px;
+}
+
+.sub-project-form-heading p {
+    margin: 6px 0 0;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 12px;
+}
+
+.sub-project-back-btn {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.13);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.sub-project-back-btn:hover {
+    background: #fff;
+    color: #245d83;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+.sub-project-form-header-decoration {
+    position: absolute;
+    right: 190px;
+    bottom: -55px;
+    color: rgba(255, 255, 255, 0.055);
+    font-size: 185px;
+    transform: rotate(-15deg);
+    pointer-events: none;
+}

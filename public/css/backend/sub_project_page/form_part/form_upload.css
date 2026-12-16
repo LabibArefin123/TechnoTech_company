@@ -1,0 +1,250 @@
+/* =========================================
+   SUB PROJECT FORM - UPLOAD
+========================================= */
+
+.sub-project-upload-intro {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+    padding: 15px;
+    border: 1px solid #e4edf5;
+    border-radius: 10px;
+    background: #f7fafe;
+}
+
+.sub-project-upload-intro-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #e4f0fc;
+    color: #3c80ba;
+    font-size: 18px;
+}
+
+.sub-project-upload-intro strong {
+    display: block;
+    color: #3b5067;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.sub-project-upload-intro p {
+    margin: 4px 0 0;
+    color: #8b98a8;
+    font-size: 11px;
+}
+
+.sub-project-file-input-wrapper {
+    margin-bottom: 13px;
+}
+
+.sub-project-file-input {
+    width: 100%;
+    min-height: 43px;
+    padding: 6px 9px;
+    border: 1px solid #dfe6ee;
+    border-radius: 8px;
+    background: #fff;
+    color: #65758a;
+    font-size: 11px;
+}
+
+.sub-project-file-input::file-selector-button {
+    margin-right: 12px;
+    padding: 7px 12px;
+    border: 0;
+    border-radius: 6px;
+    background: #edf4fc;
+    color: #3678b5;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.sub-project-file-input:focus {
+    border-color: #6ca4cf;
+    outline: 0;
+    box-shadow: 0 0 0 3px rgba(63, 133, 186, 0.1);
+}
+
+.sub-project-upload-stage {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 43px;
+    margin: 15px 0;
+    padding: 10px 14px;
+    border: 1px solid #dceaf6;
+    border-radius: 8px;
+    background: #f1f7fc;
+    color: #4d7fa7;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.sub-project-upload-stage i {
+    font-size: 14px;
+}
+
+.sub-project-image-queue {
+    margin-bottom: 15px;
+}
+
+.sub-project-dynamic-titles,
+.sub-project-preview-container {
+    margin-top: 10px;
+}
+
+.sub-project-drop-zone {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 190px;
+    margin-top: 18px;
+    padding: 25px;
+    border: 2px dashed #c8d9e8;
+    border-radius: 13px;
+    background: #f8fbfe;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.sub-project-drop-zone:hover,
+.sub-project-drop-zone.dragover,
+.sub-project-drop-zone.drag-over {
+    border-color: #4a91c4;
+    background: #eff7fd;
+}
+
+.sub-project-drop-icon {
+    width: 53px;
+    height: 53px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    border-radius: 15px;
+    background: #e8f2fc;
+    color: #4386ba;
+    font-size: 22px;
+}
+
+.sub-project-drop-zone h6 {
+    margin: 0;
+    color: #43576d;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.sub-project-drop-zone p {
+    margin: 7px 0 12px;
+    color: #98a4b2;
+    font-size: 11px;
+}
+
+.sub-project-drop-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #7e94a9;
+    font-size: 10px;
+}
+
+.sub-project-drop-hint i {
+    color: #5994c0;
+}
+
+/* Existing Gallery Cards */
+.sub-project-existing-card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #e7edf3;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(30, 52, 79, 0.045);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.sub-project-existing-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(30, 52, 79, 0.09);
+}
+
+.sub-project-existing-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 175px;
+    background: #f0f3f7;
+}
+
+.sub-project-existing-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.sub-project-existing-image:hover {
+    transform: scale(1.04);
+}
+
+.sub-project-image-number {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 5px 9px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 6px;
+    background: rgba(24, 48, 70, 0.76);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+.sub-project-existing-card-body {
+    padding: 15px;
+}
+
+.sub-project-existing-card-body .sub-project-form-label {
+    margin-bottom: 7px;
+}
+
+.sub-project-no-existing-images {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    padding: 35px 15px;
+    border: 1px dashed #d5e0eb;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: #8997a7;
+    text-align: center;
+}
+
+.sub-project-no-existing-images i {
+    margin-bottom: 4px;
+    color: #8ca9c2;
+    font-size: 27px;
+}
+
+.sub-project-no-existing-images strong {
+    color: #52677e;
+    font-size: 12px;
+}
+
+.sub-project-no-existing-images span {
+    font-size: 11px;
+}

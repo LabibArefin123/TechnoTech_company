@@ -1,4 +1,3 @@
-
 @extends('adminlte::page')
 
 @section('title', 'Organizations')
@@ -12,7 +11,7 @@
 @stop
 
 @section('content')
- <div class="organization-index-header">
+    <div class="organization-index-header">
         <div class="organization-header-content">
             <div class="organization-header-icon">
                 <i class="fas fa-building"></i>
@@ -105,25 +104,19 @@
                                 <div class="organization-logo-wrapper">
 
                                     @if ($organization->logo_file_path)
-
                                         @if ($organization->logo_file_type === 'pdf')
-                                            <a href="{{ $organization->logo_file_path }}"
-                                                target="_blank"
+                                            <a href="{{ $organization->logo_file_path }}" target="_blank"
                                                 class="organization-pdf-link">
                                                 <i class="fas fa-file-pdf"></i>
                                                 View PDF
                                             </a>
                                         @else
-                                            <a href="{{ $organization->logo_file_path }}"
-                                                target="_blank"
-                                                class="organization-logo-link">
-                                                <img
-                                                    src="{{ $organization->logo_file_path }}"
-                                                    alt="{{ $organization->name }} Logo"
-                                                    class="organization-logo">
-                                            </a>
+                                            <img src="{{ $organization->logo_file_path }}"
+                                                alt="{{ $organization->name }} Logo" class="organization-logo"
+                                                data-global-image="{{ $organization->logo_file_path }}"
+                                                data-caption="{{ $organization->name }} - Organization Logo"
+                                                title="Click to view image" loading="lazy">
                                         @endif
-
                                     @else
                                         <div class="organization-no-logo">
                                             <i class="fas fa-image"></i>
@@ -175,29 +168,25 @@
                                 <div class="organization-action-group">
 
                                     <a href="{{ route('organizations.show', $organization->id) }}"
-                                        class="organization-action-btn show"
-                                        title="View Organization">
+                                        class="organization-action-btn show" title="View Organization">
                                         <i class="fas fa-eye"></i>
                                         <span>View</span>
                                     </a>
 
                                     <a href="{{ route('organizations.edit', $organization->id) }}"
-                                        class="organization-action-btn edit"
-                                        title="Edit Organization">
+                                        class="organization-action-btn edit" title="Edit Organization">
                                         <i class="fas fa-edit"></i>
                                         <span>Edit</span>
                                     </a>
 
-                                    <form action="{{ route('organizations.destroy', $organization->id) }}"
-                                        method="POST"
+                                    <form action="{{ route('organizations.destroy', $organization->id) }}" method="POST"
                                         class="organization-delete-form"
                                         onsubmit="return confirm('Are you sure you want to delete this organization?');">
 
                                         @csrf
                                         @method('DELETE')
 
-                                        <button type="submit"
-                                            class="organization-action-btn delete"
+                                        <button type="submit" class="organization-action-btn delete"
                                             title="Delete Organization">
                                             <i class="fas fa-trash-alt"></i>
                                             <span>Delete</span>
@@ -218,8 +207,7 @@
                                     <h5>No Organizations Found</h5>
                                     <p>There are currently no organizations registered.</p>
 
-                                    <a href="{{ route('organizations.create') }}"
-                                        class="organization-add-btn">
+                                    <a href="{{ route('organizations.create') }}" class="organization-add-btn">
                                         <i class="fas fa-plus"></i>
                                         Add First Organization
                                     </a>

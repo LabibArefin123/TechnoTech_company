@@ -3,7 +3,7 @@
 ========================================================= */
 
 #global_image {
-    --image-bg: #0b1220;
+    --image-bg: #a8b8d8;
     --image-panel: #111c2e;
     --image-border: rgba(255, 255, 255, 0.09);
     --image-text: #f8fafc;
@@ -52,7 +52,11 @@
     min-height: 350px;
     padding: 65px 28px 25px;
     background:
-        radial-gradient(circle at center, rgba(99, 102, 241, 0.09), transparent 65%),
+        radial-gradient(
+            circle at center,
+            rgba(99, 102, 241, 0.09),
+            transparent 65%
+        ),
         #0b1220;
 }
 

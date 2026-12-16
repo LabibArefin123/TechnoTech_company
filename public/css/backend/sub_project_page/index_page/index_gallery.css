@@ -1,0 +1,98 @@
+/* =========================================
+   SUB PROJECT - GALLERY AND TITLES
+========================================= */
+
+.sub-project-gallery {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 180px;
+}
+
+.sub-project-gallery-image {
+    width: 65px;
+    height: 52px;
+    display: block;
+    flex-shrink: 0;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    background: #f1f4f8;
+    object-fit: cover;
+    cursor: pointer;
+    box-shadow: 0 2px 7px rgba(35, 55, 80, 0.12);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.sub-project-gallery-image:hover {
+    position: relative;
+    z-index: 2;
+    transform: translateY(-3px) scale(1.06);
+    box-shadow: 0 6px 13px rgba(35, 55, 80, 0.2);
+}
+
+.sub-project-gallery-meta {
+    margin-top: 8px;
+    color: #8996a6;
+    font-size: 10px;
+}
+
+.sub-project-gallery-meta i {
+    margin-right: 4px;
+    color: #6792b7;
+}
+
+.sub-project-empty-gallery {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #a0aab6;
+    font-size: 11px;
+}
+
+.sub-project-title-list {
+    max-height: 105px;
+    min-width: 180px;
+    overflow-y: auto;
+    padding: 2px 7px 2px 0;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd6e2 transparent;
+}
+
+.sub-project-title-list::-webkit-scrollbar {
+    width: 4px;
+}
+
+.sub-project-title-list::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: #cbd6e2;
+}
+
+.sub-project-title-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 5px 0;
+    color: #596a7d;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.sub-project-title-item i {
+    margin-top: 5px;
+    color: #77a3c6;
+    font-size: 5px;
+}
+
+.sub-project-title-item span {
+    overflow-wrap: anywhere;
+}
+
+.sub-project-title-count {
+    margin-top: 6px;
+    color: #9aa5b2;
+    font-size: 10px;
+    font-weight: 600;
+}

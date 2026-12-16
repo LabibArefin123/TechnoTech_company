@@ -1,0 +1,78 @@
+/* =========================================
+   SUB PROJECT FORM - FIELDS
+========================================= */
+
+.sub-project-form-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #45566c;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.required-mark {
+    color: #e05c55;
+}
+
+.sub-project-input-wrapper {
+    position: relative;
+}
+
+.sub-project-input-wrapper .input-icon {
+    position: absolute;
+    top: 50%;
+    left: 13px;
+    z-index: 2;
+    color: #8b9aac;
+    font-size: 13px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.sub-project-form-control {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 13px;
+    border: 1px solid #dfe6ee;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #35485e;
+    font-size: 12px;
+    box-shadow: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.sub-project-input-wrapper .sub-project-form-control {
+    padding-left: 38px;
+}
+
+.sub-project-form-control:focus {
+    border-color: #6ca4cf;
+    outline: 0;
+    box-shadow: 0 0 0 3px rgba(63, 133, 186, 0.1);
+}
+
+.sub-project-form-control::placeholder {
+    color: #a7b1bd;
+}
+
+.sub-project-field-error {
+    display: block;
+    margin-top: 6px;
+    color: #d9534f;
+    font-size: 11px;
+}
+
+.sub-project-form-control.is-invalid,
+.sub-project-file-input.is-invalid {
+    border-color: #dc6460;
+}
+
+/* Bootstrap validation */
+.sub-project-form .invalid-feedback {
+    display: block;
+    margin-top: 6px;
+    font-size: 11px;
+}

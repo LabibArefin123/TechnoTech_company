@@ -1,0 +1,102 @@
+/* =========================================
+   SUB PROJECT - HEADER
+========================================= */
+
+.sub-project-header {
+    position: relative;
+    overflow: hidden;
+    padding: 27px 30px;
+    margin-bottom: 24px;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #173653 0%, #245d83 55%, #287fa0 100%);
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(23, 54, 83, 0.13);
+}
+
+.sub-project-header-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.sub-project-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.sub-project-heading-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.13);
+    font-size: 24px;
+}
+
+.sub-project-eyebrow {
+    display: block;
+    margin-bottom: 5px;
+    color: #b8d9ec;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.sub-project-heading h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+.sub-project-heading p {
+    margin: 6px 0 0;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 13px;
+}
+
+.sub-project-add-btn {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 19px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 9px;
+    background: #fff;
+    color: #194e70;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.sub-project-add-btn:hover {
+    transform: translateY(-2px);
+    background: #edf7fc;
+    color: #123b57;
+    box-shadow: 0 6px 17px rgba(0, 0, 0, 0.13);
+    text-decoration: none;
+}
+
+.sub-project-header-decoration {
+    position: absolute;
+    right: 205px;
+    bottom: -53px;
+    color: rgba(255, 255, 255, 0.055);
+    font-size: 185px;
+    transform: rotate(-15deg);
+    pointer-events: none;
+}

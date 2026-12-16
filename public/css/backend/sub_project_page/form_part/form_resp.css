@@ -1,0 +1,166 @@
+/* =========================================
+   SUB PROJECT FORM - RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+    .sub-project-form-card-body {
+        padding: 20px;
+    }
+
+    .sub-project-existing-image-wrapper {
+        height: 155px;
+    }
+
+    .sub-project-form-header-decoration {
+        right: 70px;
+    }
+}
+
+@media (max-width: 767px) {
+    .sub-project-form-header {
+        padding: 21px 18px;
+    }
+
+    .sub-project-form-header-content {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    .sub-project-form-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .sub-project-form-heading-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 11px;
+        font-size: 19px;
+    }
+
+    .sub-project-form-heading h1 {
+        font-size: 19px;
+    }
+
+    .sub-project-form-heading p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .sub-project-back-btn {
+        width: 100%;
+    }
+
+    .sub-project-form-header-decoration {
+        right: 10px;
+        bottom: -35px;
+        font-size: 120px;
+    }
+
+    .sub-project-form-card-header {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .sub-project-form-card-header h5 {
+        font-size: 13px;
+    }
+
+    .sub-project-form-card-header p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .sub-project-form-card-body {
+        padding: 17px;
+    }
+
+    .sub-project-required-badge,
+    .sub-project-edit-badge,
+    .sub-project-gallery-count {
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+
+    .sub-project-upload-intro {
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    .sub-project-drop-zone {
+        min-height: 165px;
+        padding: 20px 12px;
+    }
+
+    .sub-project-form-footer {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .sub-project-footer-note {
+        align-items: flex-start;
+        line-height: 1.6;
+    }
+
+    .sub-project-form-actions {
+        width: 100%;
+    }
+
+    .sub-project-cancel-btn,
+    .sub-project-submit-btn {
+        flex: 1;
+        min-width: 0;
+        padding: 11px 10px;
+    }
+
+    .sub-project-existing-image-wrapper {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sub-project-form-heading h1 {
+        font-size: 17px;
+    }
+
+    .sub-project-section-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+    .sub-project-form-card-header {
+        flex-wrap: wrap;
+    }
+
+    .sub-project-form-card-header > div:nth-child(2) {
+        flex: 1;
+    }
+
+    .sub-project-required-badge,
+    .sub-project-edit-badge,
+    .sub-project-gallery-count {
+        margin-left: auto;
+    }
+
+    .sub-project-upload-intro-icon {
+        width: 37px;
+        height: 37px;
+        font-size: 15px;
+    }
+
+    .sub-project-upload-intro strong {
+        font-size: 11px;
+    }
+
+    .sub-project-upload-intro p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .sub-project-existing-image-wrapper {
+        height: 165px;
+    }
+}

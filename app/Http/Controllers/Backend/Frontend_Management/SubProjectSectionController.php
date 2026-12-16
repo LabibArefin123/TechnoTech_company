@@ -11,18 +11,56 @@ use Illuminate\Support\Facades\File;
 
 class SubProjectSectionController extends Controller
 {
+
     public function index()
     {
-        $data = SubProjectSection::with('project')
+        $groupedData = SubProjectSection::with('project')
             ->orderBy('project_id')
+            ->orderBy('id')
             ->get()
             ->groupBy('project_id');
 
-        return view(
-            'backend.sub_project_sections.index',
-            compact('data')
-        );
+        $data = $groupedData->map(function ($items) {
+            $first = $items->first();
+
+            return [
+                'id' => $first->id,
+
+                'project_title' => $first->project->title ?? 'N/A',
+
+                'is_active' => (bool) $first->is_active,
+
+                'images' => $items->take(5)->map(function ($image) {
+                    return [
+                        'url' => asset($image->image),
+                        'caption' => $image->title ?: 'Sub Project Image',
+                    ];
+                }),
+
+                'titles' => $items->map(function ($gallery) {
+                    return $gallery->title ?: 'No Title';
+                })->values(),
+
+                'total_count' => $items->count(),
+
+                'has_more_images' => $items->count() > 5,
+            ];
+        })->values();
+
+        $totalGroups = $data->count();
+        $totalImages = $data->sum('total_count');
+        $activeGroups = $data->where('is_active', true)->count();
+        $hiddenGroups = $totalGroups - $activeGroups;
+
+        return view('backend.sub_project_sections.index', compact(
+            'data',
+            'totalGroups',
+            'totalImages',
+            'activeGroups',
+            'hiddenGroups'
+        ));
     }
+
 
     public function create()
     {

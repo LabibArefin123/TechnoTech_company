@@ -36,12 +36,7 @@ use App\Http\Controllers\Auth\LoginController;
 use Illuminate\Support\Facades\Auth;
 
 
-/*
-|--------------------------------------------------------------------------
-| Public Website Routes
-|--------------------------------------------------------------------------
-*/
-
+/*Public Website Routes*/
 Route::get('/', [FrontendController::class, 'index'])->name('welcome');
 Route::get('/contact-us', [FrontendController::class, 'contact'])->name('contact');
 Route::get('/our-project', [FrontendController::class, 'projects'])->name('project');
@@ -51,14 +46,8 @@ Route::post('/quote', [FrontendController::class, 'quote_request_store'])->name(
 Route::post('/system-problem/store', [FrontendController::class, 'system_problem_store'])->name('system_problem.store');
 Route::post('/settings/update', [FrontendController::class, 'updateSettings'])->name('settings.update');
 
-/*
-|--------------------------------------------------------------------------
-| SEO / Utility Routes
-|--------------------------------------------------------------------------
-*/
-
+/*SEO / Utility Routes*/
 Route::get('/generate-sitemap', function () {
-
     Sitemap::create()
         ->add(Url::create('/'))
         ->add(Url::create('/about'))
@@ -68,12 +57,7 @@ Route::get('/generate-sitemap', function () {
 });
 
 
-/*
-|--------------------------------------------------------------------------
-| Authentication Routes
-|--------------------------------------------------------------------------
-*/
-
+/* Authentication Routes*/
 require __DIR__ . '/auth.php';
 Route::middleware('guest')->group(function () {
     Route::get('/login', [LoginController::class, 'showLoginForm'])
@@ -90,31 +74,16 @@ Route::post('/logout', function () {
 
     return redirect('/');
 })->name('logout');
-/*
-|--------------------------------------------------------------------------
-| Developer Mode
-|--------------------------------------------------------------------------
-*/
 
+/* Developer Mode*/
 Route::post('/developer-unlock', function (Request $request) {
-
     session(['developer_mode' => true]);
-
     return response()->json(['status' => 'ok']);
 });
 
-
-/*
-|--------------------------------------------------------------------------
-| Authenticated Admin Panel
-|--------------------------------------------------------------------------
-*/
-
-Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack']],  function () {
-
-    /*
-    | Dashboard
-    */
+/*Authenticated Admin Panel*/
+Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack', 'debugbar.preference']],  function () {
+    /* Dashboard */
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     Route::get('/global-search', [DashboardController::class, 'globalSearch'])->name('global.search');
     Route::get('/search/result', [DashboardController::class, 'searchResult'])->name('search.result');
@@ -122,28 +91,15 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack']],
     Route::post('/system/table/truncate', [DashboardController::class, 'truncateTable'])->name('dashboard.system.table.truncate');
     Route::get('/system_dashboard', [DashboardController::class, 'system_index'])->name('dashboard.system');
 
-    /*
-    | SEO Management
-    */
-    Route::get('/admin/seo', [SeoSettingController::class, 'index'])
-        ->name('seo.index');
+    /* SEO Management*/
+    Route::get('/admin/seo', [SeoSettingController::class, 'index'])->name('seo.index');
+    Route::get('/admin/seo/edit', [SeoSettingController::class, 'edit'])->name('seo.edit');
+    Route::post('/admin/seo/update', [SeoSettingController::class, 'update'])->name('seo.update');
 
-    Route::get('/admin/seo/edit', [SeoSettingController::class, 'edit'])
-        ->name('seo.edit');
-
-    Route::post('/admin/seo/update', [SeoSettingController::class, 'update'])
-        ->name('seo.update');
-
-
-    /*
-    | Organization Management
-    */
+    /*Organization Management*/
     Route::resource('organizations', OrganizationController::class);
 
-
-    /*
-    | Frontend Content Management
-    */
+    /*Frontend Content Management*/
     Route::resource('about_sections', AboutSectionController::class);
     Route::resource('project_sections', ProjectSectionController::class);
     Route::resource('sub_project_sections', SubProjectSectionController::class);
@@ -153,37 +109,18 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack']],
     Route::resource('skill_sections', SkillSectionController::class);
     Route::resource('contact_cards', ContactCardController::class);
 
+    /*User Profile */
+    Route::get('/user_profile', [ProfileController::class, 'user_profile_show'])->name('user_profile_show');
+    Route::get('/user_profile_edit', [ProfileController::class, 'user_profile_edit'])->name('user_profile_edit');
+    Route::put('/user_profile_edit', [ProfileController::class, 'user_profile_update'])->name('user_profile_update');
 
-    /*
-    | User Profile
-    */
-    Route::get('/user_profile', [ProfileController::class, 'user_profile_show'])
-        ->name('user_profile_show');
-
-    Route::get('/user_profile_edit', [ProfileController::class, 'user_profile_edit'])
-        ->name('user_profile_edit');
-
-    Route::put('/user_profile_edit', [ProfileController::class, 'user_profile_update'])
-        ->name('user_profile_update');
-
-
-    /*
-    | Access Control
-    */
+    /*Access Control */
     Route::resource('roles', RoleController::class);
-
     Route::resource('permissions', PermissionController::class);
 
-    Route::post(
-        '/permissions/delete-selected',
-        [PermissionController::class, 'deleteSelected']
-    )
-        ->name('permissions.deleteSelected');
+    Route::post('/permissions/delete-selected',[PermissionController::class, 'deleteSelected'])->name('permissions.deleteSelected');
 
-
-    /*
-    | System Users
-    */
+    /* System Users */
     Route::resource('system_users', SystemUserController::class);
     Route::post('/system-users/{user}/change-password', [SystemUserController::class, 'updatePassword'])->name('system_users.password.update');
 
