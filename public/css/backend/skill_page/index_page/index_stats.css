@@ -1,0 +1,75 @@
+
+.skill-index-page {
+    padding-bottom: 30px;
+}
+
+.skill-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+    margin-bottom: 22px;
+}
+
+.skill-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 21px;
+    border: 1px solid #e9eef4;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(31, 55, 80, .045);
+    transition: .25s ease;
+}
+
+.skill-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(31, 55, 80, .09);
+}
+
+.skill-stat-icon {
+    flex: 0 0 47px;
+    width: 47px;
+    height: 47px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+.skill-stat-icon.total {
+    color: #3478b9;
+    background: #eaf3fc;
+}
+
+.skill-stat-icon.active {
+    color: #168451;
+    background: #e8f7ef;
+}
+
+.skill-stat-icon.inactive {
+    color: #d15b64;
+    background: #fff0f0;
+}
+
+.skill-stat-icon.average {
+    color: #a87920;
+    background: #fff6e5;
+}
+
+.skill-stat-card span {
+    display: block;
+    margin-bottom: 5px;
+    color: #8794a3;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.skill-stat-card h4 {
+    margin: 0;
+    color: #293d52;
+    font-size: 23px;
+    font-weight: 750;
+}

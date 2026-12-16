@@ -1,0 +1,122 @@
+.skill-form-page {
+    padding-bottom: 30px;
+}
+
+.skill-form-card {
+    padding: 27px;
+    border: 1px solid #e8edf3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(31, 55, 80, 0.045);
+}
+
+.skill-form-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 23px;
+}
+
+.skill-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    color: #28678a;
+    background: #eaf3f9;
+    font-size: 17px;
+}
+
+.skill-section-icon.proficiency-icon {
+    color: #168451;
+    background: #e8f7ef;
+}
+
+.skill-section-icon.image-icon {
+    color: #a87920;
+    background: #fff6e5;
+}
+
+.skill-form-section-heading h5 {
+    margin: 0 0 5px;
+    color: #26394d;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.skill-form-section-heading p {
+    margin: 0;
+    color: #8996a5;
+    font-size: 12px;
+}
+
+.skill-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.skill-form-group {
+    min-width: 0;
+}
+
+.skill-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.skill-form-divider {
+    height: 1px;
+    margin: 28px 0;
+    background: #edf0f4;
+}
+
+.skill-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 11px;
+    margin-top: 28px;
+    padding-top: 21px;
+    border-top: 1px solid #edf0f4;
+}
+
+.skill-cancel-btn,
+.skill-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 120px;
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.skill-cancel-btn {
+    color: #596a7b;
+    background: #eef2f6;
+}
+
+.skill-cancel-btn:hover {
+    color: #293d52;
+    background: #e1e7ee;
+}
+
+.skill-submit-btn {
+    color: #fff;
+    background: linear-gradient(120deg, #168451, #20a464);
+}
+
+.skill-submit-btn:hover {
+    color: #fff;
+    background: #126d42;
+    transform: translateY(-2px);
+}

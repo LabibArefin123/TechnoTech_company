@@ -1,0 +1,64 @@
+.skill-index-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 25px 28px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    color: #fff;
+    background: linear-gradient(120deg, #173653, #28678a);
+    box-shadow: 0 8px 22px rgba(23, 54, 83, 0.13);
+}
+
+.skill-header-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.skill-header-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.15);
+    font-size: 22px;
+}
+
+.skill-header-content h3 {
+    margin: 0 0 5px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.skill-header-content p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+}
+
+.skill-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: #173653;
+    background: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: 0.25s ease;
+}
+
+.skill-add-btn:hover {
+    color: #fff;
+    background: #198754;
+    transform: translateY(-2px);
+}

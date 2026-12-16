@@ -1,0 +1,100 @@
+
+.skill-action-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.skill-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 33px;
+    height: 33px;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: .22s ease;
+}
+
+.skill-action-btn.view {
+    color: #2878ae;
+    background: #eaf4fb;
+}
+
+.skill-action-btn.edit {
+    color: #b27a1d;
+    background: #fff5e3;
+}
+
+.skill-action-btn.delete {
+    color: #d04d59;
+    background: #fff0f0;
+}
+
+.skill-action-btn.view:hover {
+    color: #fff;
+    background: #2878ae;
+}
+
+.skill-action-btn.edit:hover {
+    color: #fff;
+    background: #d99a2b;
+}
+
+.skill-action-btn.delete:hover {
+    color: #fff;
+    background: #d04d59;
+}
+
+.skill-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.skill-empty-state {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.skill-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 15px;
+    border-radius: 18px;
+    color: #8299ad;
+    background: #f0f4f8;
+    font-size: 27px;
+}
+
+.skill-empty-state h5 {
+    margin-bottom: 7px;
+    color: #34485c;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.skill-empty-state p {
+    margin-bottom: 17px;
+    color: #8996a5;
+    font-size: 12px;
+}
+
+.skill-empty-state a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: #fff;
+    background: #28678a;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}

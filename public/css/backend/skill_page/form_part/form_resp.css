@@ -1,0 +1,59 @@
+
+@media (max-width: 767px) {
+    .skill-form-header {
+        padding: 20px;
+    }
+
+    .skill-form-header h3 {
+        font-size: 19px;
+    }
+
+    .skill-form-header-back-btn {
+        width: 100%;
+    }
+
+    .skill-form-card {
+        padding: 20px;
+    }
+
+    .skill-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .skill-form-group.full-width {
+        grid-column: auto;
+    }
+
+    .skill-image-upload {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-image-preview {
+        max-width: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skill-form-header-content {
+        width: 100%;
+    }
+
+    .skill-form-back-btn {
+        width: 100%;
+    }
+
+    .skill-form-footer {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .skill-cancel-btn,
+    .skill-submit-btn {
+        width: 100%;
+    }
+
+    .skill-form-section-heading {
+        align-items: flex-start;
+    }
+}

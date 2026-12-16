@@ -1,0 +1,58 @@
+
+.skill-show-card-icon.image {
+    color: #a87920;
+    background: #fff6e5;
+}
+
+.skill-show-image-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    border: 1px solid #e9eef4;
+    border-radius: 11px;
+    background: #f9fbfd;
+}
+
+.skill-show-image-wrapper img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: 250px;
+    padding: 8px;
+    border-radius: 9px;
+    background: #fff;
+    object-fit: contain;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.skill-show-image-wrapper img:hover {
+    transform: scale(1.02);
+}
+
+.skill-show-no-image {
+    padding: 38px 20px;
+    border: 1px dashed #dce4ec;
+    border-radius: 11px;
+    background: #f9fbfd;
+    text-align: center;
+}
+
+.skill-show-no-image > i {
+    margin-bottom: 12px;
+    color: #9aabba;
+    font-size: 35px;
+}
+
+.skill-show-no-image h6 {
+    margin-bottom: 6px;
+    color: #34485c;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.skill-show-no-image p {
+    margin: 0;
+    color: #8996a5;
+    font-size: 12px;
+}

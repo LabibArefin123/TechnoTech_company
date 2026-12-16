@@ -1,0 +1,71 @@
+
+.skill-form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 25px 28px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    color: #fff;
+    box-shadow: 0 8px 22px rgba(23, 54, 83, .13);
+}
+
+.skill-form-header.create-header {
+    background: linear-gradient(120deg, #173653, #28678a);
+}
+
+.skill-form-header.edit-header {
+    background: linear-gradient(120deg, #344b68, #52799a);
+}
+
+.skill-form-header-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.skill-form-header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, .15);
+    font-size: 22px;
+}
+
+.skill-form-header h3 {
+    margin: 0 0 5px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.skill-form-header p {
+    margin: 0;
+    color: rgba(255, 255, 255, .75);
+    font-size: 13px;
+}
+
+.skill-form-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 8px;
+    color: #fff;
+    background: rgba(255, 255, 255, .1);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: .25s ease;
+}
+
+.skill-form-back-btn:hover {
+    color: #173653;
+    background: #fff;
+}

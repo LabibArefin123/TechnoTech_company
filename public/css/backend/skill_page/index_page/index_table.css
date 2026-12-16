@@ -1,0 +1,219 @@
+.skill-table-card {
+    overflow: hidden;
+    border: 1px solid #e8edf3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(31, 55, 80, 0.045);
+}
+
+.skill-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 21px 23px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.skill-table-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.skill-table-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    color: #28678a;
+    background: #eaf3f9;
+    font-size: 17px;
+}
+
+.skill-table-heading h5 {
+    margin: 0 0 5px;
+    color: #26394d;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.skill-table-heading p {
+    margin: 0;
+    color: #8996a5;
+    font-size: 12px;
+}
+
+.skill-record-count {
+    padding: 7px 13px;
+    border-radius: 30px;
+    color: #28678a;
+    background: #eaf3f9;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.skill-table-body {
+    padding: 20px 22px;
+}
+
+.skill-data-table {
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0;
+}
+
+.skill-data-table thead th {
+    padding: 14px 13px !important;
+    border-top: 0 !important;
+    border-bottom: 1px solid #e8edf3 !important;
+    color: #718195;
+    background: #f6f8fb;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.45px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.skill-data-table tbody td {
+    padding: 15px 13px !important;
+    border-top: 0 !important;
+    border-bottom: 1px solid #edf1f5 !important;
+    color: #526276;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.skill-data-table tbody tr:last-child td {
+    border-bottom: 0 !important;
+}
+
+.skill-data-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.skill-data-table tbody tr:hover {
+    background: #f8fbfe;
+}
+
+.skill-row-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+    color: #54718c;
+    background: #edf3f8;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.skill-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 150px;
+}
+
+.skill-name-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 37px;
+    width: 37px;
+    height: 37px;
+    border-radius: 10px;
+    color: #3478b9;
+    background: #eaf3fc;
+}
+
+.skill-name {
+    display: block;
+    color: #30445a;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.skill-name-cell small {
+    display: block;
+    margin-top: 3px;
+    color: #9aa5b2;
+    font-size: 10px;
+}
+
+.skill-percent-cell {
+    min-width: 135px;
+}
+
+.skill-percent-heading {
+    margin-bottom: 7px;
+    color: #344b63;
+    font-size: 12px;
+}
+
+.skill-progress-track {
+    height: 7px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #edf1f5;
+}
+
+.skill-progress-fill {
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #28678a, #46a0bb);
+    transition: width 0.35s ease;
+}
+
+.skill-serial {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    padding: 6px 9px;
+    border-radius: 7px;
+    color: #586d82;
+    background: #f0f3f7;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.skill-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 11px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.skill-status-badge > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+
+.skill-status-badge.active {
+    color: #16834d;
+    background: #e7f7ee;
+}
+
+.skill-status-badge.active > span {
+    background: #20a464;
+}
+
+.skill-status-badge.inactive {
+    color: #c14b55;
+    background: #fff0f0;
+}
+
+.skill-status-badge.inactive > span {
+    background: #dc5963;
+}

@@ -9,11 +9,29 @@ use Illuminate\Support\Facades\File;
 
 class SkillSectionController extends Controller
 {
-
     public function index()
     {
-        $skills = SkillSection::orderBy('serial')->get();
-        return view('backend.skill_sections.index', compact('skills'));
+        $skills = SkillSection::orderBy('serial')
+            ->orderBy('id')
+            ->get();
+
+        $totalSkills = $skills->count();
+
+        $activeSkills = $skills->where('status', true)->count();
+
+        $inactiveSkills = $totalSkills - $activeSkills;
+
+        $averagePercent = $totalSkills > 0
+            ? round($skills->avg('percent'))
+            : 0;
+
+        return view('backend.skill_sections.index', compact(
+            'skills',
+            'totalSkills',
+            'activeSkills',
+            'inactiveSkills',
+            'averagePercent'
+        ));
     }
 
     public function create()
