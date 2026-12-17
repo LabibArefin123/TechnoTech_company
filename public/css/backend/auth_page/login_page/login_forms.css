@@ -1,0 +1,255 @@
+.premium-login-form {
+    width: 100%;
+}
+
+.login-field {
+    margin-bottom: 21px;
+}
+
+.login-field label {
+    display: block;
+    color: #334b5d;
+    font-size: 11px;
+    font-weight: 750;
+    margin-bottom: 9px;
+}
+
+.login-input-wrapper {
+    height: 53px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 15px;
+    border: 1px solid #e4e9ed;
+    border-radius: 9px;
+    background: #fafbfc;
+    transition: 0.25s ease;
+}
+
+.login-input-wrapper:focus-within {
+    border-color: #668ca3;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(49, 93, 120, 0.08);
+}
+
+.login-input-wrapper > svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: #91a0a9;
+}
+
+.login-input-wrapper input {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    border: none !important;
+    outline: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #263e50;
+    font-size: 12px;
+}
+
+.login-input-wrapper input::placeholder {
+    color: #aab4bb;
+}
+
+.password-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.forgot-password-link {
+    color: #9c7a44;
+    font-size: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 9px;
+}
+
+.forgot-password-link:hover {
+    color: #315d78;
+}
+
+.password-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    padding: 5px;
+    color: #84939d;
+    cursor: pointer;
+}
+
+.password-toggle svg {
+    width: 17px;
+    height: 17px;
+}
+
+.premium-login-btn {
+    width: 100%;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 29px;
+    border: none;
+    border-radius: 9px;
+    color: #fff;
+    background: linear-gradient(110deg, #18374d, #315d78);
+    box-shadow: 0 8px 20px rgba(28, 65, 89, 0.19);
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 0.4px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.premium-login-btn:hover {
+    background: linear-gradient(110deg, #244b63, #3b708e);
+    box-shadow: 0 12px 25px rgba(28, 65, 89, 0.25);
+    transform: translateY(-2px);
+}
+
+.premium-login-btn svg {
+    width: 18px;
+    transition: transform 0.25s ease;
+}
+
+.premium-login-btn:hover svg {
+    transform: translateX(5px);
+}
+
+.login-security-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+    color: #96a1a8;
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.login-security-note svg {
+    width: 15px;
+    height: 15px;
+    color: #4b9b78;
+    flex-shrink: 0;
+}
+
+.password-label-row label {
+    margin-bottom: 9px;
+}
+
+.login-error-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    margin-top: 9px;
+    color: #c44d4d;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.login-error-message svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+}
+
+.login-notification {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.login-notification svg {
+    width: 17px;
+    flex-shrink: 0;
+}
+
+.login-notification.warning {
+    color: #906b2e;
+    background: #fff8e8;
+    border: 1px solid #f0dfb8;
+}
+
+.login-notification.danger {
+    color: #b34b4b;
+    background: #fff0f0;
+    border: 1px solid #f3d4d4;
+}
+
+.login-support {
+    margin-top: 29px;
+}
+
+.support-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.support-divider span {
+    height: 1px;
+    flex: 1;
+    background: #edf0f2;
+}
+
+.support-divider small {
+    color: #a1aab0;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.problem-report-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1px solid #e9edef;
+    border-radius: 8px;
+    background: #fff;
+    color: #526979;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.problem-report-btn > svg {
+    width: 17px;
+    height: 17px;
+    color: #b18c52;
+}
+
+.problem-report-btn .support-arrow {
+    margin-left: auto;
+    color: #a1adb5;
+}
+
+.problem-report-btn:hover {
+    background: #f7f9fa;
+    border-color: #c8a66a;
+    color: #18374d;
+}
+
+.login-support > p {
+    margin: 10px 0 0;
+    color: #a0aab1;
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.6;
+}

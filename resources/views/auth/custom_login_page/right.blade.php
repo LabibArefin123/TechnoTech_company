@@ -1,72 +1,161 @@
- {{-- RIGHT : LOGIN --}}
- <div class="login-panel">
-     <div class="text-center mb-4">
-         <h4 class="fw-bold">Secure Login</h4>
-         <p class="text-muted">TechnoTech Engineering Ltd</p>
-     </div>
+<div class="login-panel">
 
-     <form method="POST" action="{{ route('login') }}">
-         @csrf
-         <div class="mb-3">
-             <label class="form-label fw-semibold">Email or Username</label>
-             <input type="text" name="login" class="form-control form-control-lg"
-                 placeholder="Enter email or username">
-         </div>
+    <div class="login-panel-inner">
 
-         <div class="mb-4">
-             <label for="password" class="form-label fw-semibold"></label>
-             <input id="password" type="password"
-                 class="form-control form-control-lg rounded-3 shadow-sm @error('login') is-invalid @enderror"
-                 name="password" placeholder="Enter your password" required>
+        {{-- Login Top Label --}}
+        <div class="login-security-label">
+            <div class="security-indicator">
+                <i data-lucide="lock-keyhole"></i>
+            </div>
 
-             {{-- Show password errors only if maintenance is OFF --}}
-             @error('login')
-                 @unless (session('maintenance'))
-                     <div class="invalid-feedback d-block mt-2">
-                         <strong>{{ $message }}</strong>
-                     </div>
-                 @endunless
-             @enderror
+            <span>SECURE ACCESS PORTAL</span>
 
-             {{-- Maintenance Message --}}
-             @if (session('maintenance'))
-                 <div class="alert alert-warning mt-3 mb-0 py-2 px-3 rounded-3">
-                     <i class="fas fa-tools mr-1"></i>
-                     {{ session('maintenance') }}
-                 </div>
-             @endif
+            <div class="security-status">
+                <span></span>
+                Protected
+            </div>
+        </div>
 
-             {{-- Banned Message --}}
-             @if (session('banned'))
-                 <div class="alert alert-danger mt-3 mb-0 py-2 px-3 rounded-3">
-                     <i class="fas fa-ban mr-1"></i>
-                     {{ session('banned') }}
-                 </div>
-             @endif
-         </div>
-         @if ($errors->has('login'))
-             <div class="alert alert-danger mt-2">
-                 {{ $errors->first('login') }}
-             </div>
-         @endif
-         <button class="btn login-btn w-100 py-2 rounded-pill mt-3">
-             Login
-         </button>
+        {{-- Heading --}}
+        <div class="login-heading">
 
-         <div class="text-center mt-3">
-             <a href="{{ route('password.request') }}" id="forgotPasswordLink" class="text-decoration-none dev-link">
-                 Forgot Password?
-             </a>
-         </div>
-         <hr class="my-4">
+            <span class="login-overline">WELCOME BACK</span>
 
-         <div class="text-center">
-             <a href="javascript:void(0)" id="openProblemBtn" class="text-decoration-none dev-link fw-semibold">
-                 ⚠ Facing a system problem?
-             </a>
-             <p class="text-muted small mt-1">
-                 Let us know — our technical team will take care of it.
-             </p>
-         </div>
-     </form>
- </div>
+            <h2>Sign in to your <span>workspace.</span></h2>
+
+            <p>
+                Access your engineering management platform
+                with your account credentials.
+            </p>
+
+        </div>
+
+        {{-- Authentication Form --}}
+        <form method="POST" action="{{ route('login') }}" class="premium-login-form">
+
+            @csrf
+
+            {{-- Username / Email --}}
+            <div class="login-field">
+
+                <label for="login">
+                    Email or Username
+                </label>
+
+                <div class="login-input-wrapper">
+
+                    <i data-lucide="user-round"></i>
+
+                    <input type="text" id="login" name="login" value="{{ old('login') }}"
+                        placeholder="Enter your email or username" autocomplete="username" required autofocus
+                        class="@error('login') is-invalid @enderror">
+
+                </div>
+
+            </div>
+
+            {{-- Password --}}
+            <div class="login-field">
+
+                <div class="password-label-row">
+
+                    <label for="password">Password</label>
+
+                    <a href="{{ route('password.request') }}" class="forgot-password-link">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+                <div class="login-input-wrapper">
+
+                    <i data-lucide="key-round"></i>
+
+                    <input type="password" id="password" name="password" placeholder="Enter your password"
+                        autocomplete="current-password" required class="@error('login') is-invalid @enderror">
+
+                    <button type="button" class="password-toggle" id="togglePassword" aria-label="Show password">
+                        <i data-lucide="eye"></i>
+                    </button>
+
+                </div>
+
+                {{-- Login Error --}}
+                @error('login')
+                    @unless (session('maintenance'))
+                        <div class="login-error-message">
+                            <i data-lucide="alert-circle"></i>
+                            <span>{{ $message }}</span>
+                        </div>
+                    @endunless
+                @enderror
+
+            </div>
+
+            {{-- Maintenance Message --}}
+            @if (session('maintenance'))
+                <div class="login-notification warning">
+                    <i data-lucide="construction"></i>
+                    <span>{{ session('maintenance') }}</span>
+                </div>
+            @endif
+
+            {{-- Banned Message --}}
+            @if (session('banned'))
+                <div class="login-notification danger">
+                    <i data-lucide="shield-alert"></i>
+                    <span>{{ session('banned') }}</span>
+                </div>
+            @endif
+
+            {{-- Login Button --}}
+            <button type="submit" class="premium-login-btn">
+
+                <span>Sign In to Dashboard</span>
+
+                <i data-lucide="arrow-right"></i>
+
+            </button>
+
+            {{-- Security Information --}}
+            <div class="login-security-note">
+
+                <i data-lucide="shield-check"></i>
+
+                <span>
+                    Your credentials are encrypted and securely protected.
+                </span>
+
+            </div>
+
+        </form>
+
+        {{-- System Problem --}}
+        <div class="login-support">
+
+            <div class="support-divider">
+                <span></span>
+                <small>NEED ASSISTANCE?</small>
+                <span></span>
+            </div>
+
+            <button type="button" id="openProblemBtn" class="problem-report-btn">
+
+                <i data-lucide="message-circle-warning"></i>
+
+                <span>Report a System Problem</span>
+
+                <i data-lucide="arrow-up-right" class="support-arrow"></i>
+
+            </button>
+
+            <p>
+                Experiencing technical difficulties?
+                Our technical team is here to help.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
