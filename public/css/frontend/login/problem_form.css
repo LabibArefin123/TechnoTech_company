@@ -1,0 +1,213 @@
+
+.problem-form-group {
+    margin-bottom: 17px;
+}
+
+.problem-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334b5d;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.problem-form-group label span {
+    color: #d65a5a;
+}
+
+.problem-input-wrapper {
+    height: 43px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 12px;
+    border: 1px solid #e2e8ec;
+    border-radius: 8px;
+    background: #fff;
+    transition: .2s ease;
+}
+
+.problem-input-wrapper:focus-within,
+.problem-textarea-wrapper:focus-within {
+    border-color: #668ca3;
+    box-shadow: 0 0 0 3px rgba(49,93,120,.07);
+}
+
+.problem-input-wrapper > svg {
+    width: 16px;
+    flex-shrink: 0;
+    color: #a1adb5;
+}
+
+.problem-input-wrapper .form-control {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: transparent;
+    color: #334b5d;
+    font-size: 11px;
+}
+
+.problem-textarea-wrapper {
+    border: 1px solid #e2e8ec;
+    border-radius: 8px;
+    background: #fff;
+    transition: .2s ease;
+}
+
+.problem-textarea-wrapper textarea {
+    width: 100%;
+    min-height: 95px;
+    padding: 12px;
+    border: none;
+    resize: vertical;
+    outline: none;
+    background: transparent;
+    color: #334b5d;
+    font-size: 11px;
+}
+
+.problem-form-group input::placeholder,
+.problem-form-group textarea::placeholder {
+    color: #aab4bb;
+}
+
+.problem-attachment-section {
+    margin-top: 23px;
+}
+
+.problem-tabs {
+    display: flex;
+    flex-wrap: nowrap;
+    border-bottom: 1px solid #e6ebee;
+}
+
+.problem-tabs .nav-item {
+    flex: 1;
+}
+
+.problem-tabs .nav-link {
+    width: 100%;
+    padding: 10px 4px;
+    border: none;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    color: #82909a;
+    background: transparent;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.problem-tabs .nav-link.active {
+    color: #254b64;
+    background: transparent;
+    border-bottom-color: #c8a66a;
+}
+
+.problem-tab-content {
+    padding-top: 13px;
+}
+
+.problem-upload-label {
+    position: relative;
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 15px;
+    overflow: hidden;
+    border: 1px dashed #bdcbd3;
+    border-radius: 9px;
+    background: #fff;
+    color: #315d78;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.problem-upload-label:hover {
+    border-color: #c8a66a;
+    background: #fffdf8;
+}
+
+.problem-upload-label > svg {
+    width: 25px;
+    height: 25px;
+    color: #b18c52;
+}
+
+.problem-upload-label span {
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.problem-upload-label small {
+    color: #9ba7ae;
+    font-size: 9px;
+}
+
+.problem-upload-label input[type="file"] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.progress-circle-box {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 10px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-ring {
+    transform: rotate(-90deg);
+}
+
+.progress-ring circle {
+    fill: none;
+    stroke-width: 8;
+}
+
+.progress-ring .bg {
+    stroke: #e9eef1;
+}
+
+.progress-ring .progress {
+    stroke: #3c9470;
+    stroke-dasharray: 314;
+    stroke-dashoffset: 314;
+    stroke-linecap: round;
+    transition: stroke-dashoffset .35s ease;
+}
+
+.progress-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #254b64;
+    font-size: 23px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.progress-caption {
+    margin: 4px 0 22px;
+    color: #96a2aa;
+    font-size: 9px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: .5px;
+}

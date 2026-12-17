@@ -131,6 +131,8 @@
         </form>
 
         {{-- System Problem --}}
+
+        {{-- System Problem Support --}}
         <div class="login-support">
 
             <div class="support-divider">
@@ -139,22 +141,25 @@
                 <span></span>
             </div>
 
-            <button type="button" id="openProblemBtn" class="problem-report-btn">
-
-                <i data-lucide="message-circle-warning"></i>
-
-                <span>Report a System Problem</span>
-
-                <i data-lucide="arrow-up-right" class="support-arrow"></i>
-
-            </button>
-
-            <p>
-                Experiencing technical difficulties?
-                Our technical team is here to help.
+            <p class="support-question">
+                Having trouble with the system?
             </p>
 
+            <button type="button" id="openProblemBtn" class="problem-report-link">
+                <span class="problem-link-icon">
+                    <i data-lucide="message-square-warning"></i>
+                </span>
+
+                <span class="problem-link-text">
+                    <strong>Report a System Problem</strong>
+                    <small>Click here to contact our technical team.</small>
+                </span>
+
+                <i data-lucide="arrow-up-right" class="problem-link-arrow"></i>
+            </button>
+
         </div>
+
 
     </div>
 

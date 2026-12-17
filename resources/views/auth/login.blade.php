@@ -50,6 +50,10 @@
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_panel.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_forms.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_resp.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_form.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_preview.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_resp.css') }}">
 
     {{-- Login JS --}}
     <script src="{{ asset('js/frontend/login_page/login_background.js') }}"></script>

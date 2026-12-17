@@ -22,11 +22,6 @@
 
     {{-- Main Introduction --}}
     <div class="about-content short" id="aboutShort">
-
-        <div class="about-heading-icon">
-            <i data-lucide="drafting-compass"></i>
-        </div>
-
         <h1>
             Building Ideas.
             <span>Engineering Tomorrow.</span>
