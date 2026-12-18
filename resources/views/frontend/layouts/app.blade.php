@@ -67,6 +67,13 @@
     {{-- Design 3 --}}
     <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/custom_about_3.css') }}">
     {{--  About Section CSS End --}}
+    {{-- Login Page CSS Start --}}
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_panel.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_forms.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_resp.css') }}">
+    {{-- Login Page CSS End --}}
 </head>
 
 <body>
