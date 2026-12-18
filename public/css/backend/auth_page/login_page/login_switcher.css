@@ -1,0 +1,187 @@
+/* Single switch button positioned on the centre divider */
+.login-switch-control {
+    position: absolute;
+    top: 50%;
+    left: 43%;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    color: var(--arch-deep);
+    border: 5px solid #fff;
+    border-radius: 50%;
+    background: var(--arch-gold);
+    box-shadow: 0 5px 22px rgba(9, 25, 39, 0.22);
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    transition:
+        left 0.85s var(--login-transition),
+        color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.login-switch-control:hover {
+    color: #fff;
+    background: var(--arch-blue);
+    box-shadow: 0 8px 26px rgba(9, 25, 39, 0.3);
+    transform: translate(-50%, -50%) scale(1.08);
+}
+
+.login-switch-control svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2.7;
+}
+
+/* Button position when a panel fills the card */
+.login-glass.company-view .login-switch-control,
+.login-glass.login-view .login-switch-control {
+    left: 50%;
+}
+
+/* Default split: show the left arrow */
+.login-switch-control .switch-arrow-left {
+    display: block;
+}
+
+.login-switch-control .switch-arrow-right {
+    display: none;
+}
+
+/* Company full view: show right arrow to return to login */
+.login-glass.company-view .login-switch-control .switch-arrow-left {
+    display: none;
+}
+
+.login-glass.company-view .login-switch-control .switch-arrow-right {
+    display: block;
+}
+
+/* Login full view: show left arrow to return to company */
+.login-glass.login-view .login-switch-control .switch-arrow-left {
+    display: block;
+}
+
+.login-glass.login-view .login-switch-control .switch-arrow-right {
+    display: none;
+}
+
+/* Full company view */
+.login-glass.company-view .about-slider {
+    width: 100%;
+    flex: 0 0 100%;
+    padding: 42px 55px 32px;
+}
+
+.login-glass.company-view .login-panel {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    padding-right: 0;
+    padding-left: 0;
+    opacity: 0;
+    transform: translateX(35px);
+    pointer-events: none;
+}
+
+/* Full login view */
+.login-glass.login-view .about-slider {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    padding-right: 0;
+    padding-left: 0;
+    opacity: 0;
+    transform: translateX(-35px);
+    pointer-events: none;
+}
+
+.login-glass.login-view .login-panel {
+    width: 100%;
+    flex: 0 0 100%;
+    padding: 45px 55px;
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.login-glass.login-view .login-panel-inner {
+    max-width: 470px;
+}
+
+/* Centre divider decoration in split mode */
+.login-glass:not(.company-view):not(.login-view)::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 43%;
+    z-index: 10;
+    width: 1px;
+    background: rgba(20, 43, 60, 0.12);
+    content: "";
+    pointer-events: none;
+}
+
+/* Water-like reveal */
+.login-glass.water-transition::after {
+    position: absolute;
+    top: var(--water-y, 50%);
+    left: var(--water-x, 43%);
+    z-index: 15;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(200, 166, 106, 0.36) 0%,
+        rgba(200, 166, 106, 0.19) 38%,
+        rgba(255, 255, 255, 0.08) 68%,
+        transparent 72%
+    );
+    content: "";
+    pointer-events: none;
+    transform: translate(-50%, -50%) scale(0);
+    animation: loginWaterReveal 0.95s var(--login-transition) forwards;
+}
+
+@keyframes loginWaterReveal {
+    0% {
+        opacity: 0.85;
+        transform: translate(-50%, -50%) scale(0);
+    }
+
+    55% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(55);
+    }
+}
+
+/* Keep the active panel content above the transition layer */
+.about-slider,
+.login-panel {
+    z-index: 1;
+}
+
+.login-switch-control {
+    z-index: 25;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-slider,
+    .login-panel,
+    .login-switch-control {
+        transition: none !important;
+    }
+
+    .login-glass.water-transition::after {
+        animation-duration: 0.01ms;
+    }
+}

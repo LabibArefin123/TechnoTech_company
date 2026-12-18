@@ -16,17 +16,22 @@
 
         {{-- Main Login Container --}}
         <main class="login-wrapper">
-
             <div class="login-glass" id="sliderContainer">
-
-                {{-- Left Company Information --}}
+                {{-- Company Information --}}
                 @include('auth.custom_login_page.left')
-
-                {{-- Right Login Form --}}
+                {{-- Login Credentials --}}
                 @include('auth.custom_login_page.right')
 
-            </div>
+                {{-- Single Centre Switch --}}
+                <button type="button" class="login-switch-control" id="loginPanelSwitch"
+                    aria-label="Show company information" title="Show company information">
 
+                    <i data-lucide="arrow-left" class="switch-arrow-left"></i>
+                    <i data-lucide="arrow-right" class="switch-arrow-right"></i>
+
+                </button>
+
+            </div>
         </main>
 
         {{-- Architectural footer --}}
@@ -45,7 +50,7 @@
     <script src="https://unpkg.com/lucide@latest"></script>
 
     {{-- Login CSS --}}
-  
+
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_form.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_preview.css') }}">
@@ -53,5 +58,6 @@
 
     {{-- Login JS --}}
     <script src="{{ asset('js/frontend/login_page/login_background.js') }}"></script>
+    <script src="{{ asset('js/frontend/login_page/login_switcher.js') }}"></script>
     <script src="{{ asset('js/frontend/login_page/login_interactions.js') }}"></script>
 @endsection

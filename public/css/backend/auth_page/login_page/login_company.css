@@ -1,0 +1,250 @@
+/* Company panel */
+.about-slider {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    background:
+        radial-gradient(
+            circle at 8% 90%,
+            rgba(200, 166, 106, 0.13),
+            transparent 32%
+        ),
+        linear-gradient(145deg, #19394e 0%, #10293b 55%, #0c1e2c 100%);
+}
+
+.about-content {
+    position: relative;
+    z-index: 1;
+}
+
+.about-content h1 {
+    margin: 0 0 17px;
+    color: #fff;
+    font-size: clamp(29px, 3vw, 39px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.1px;
+}
+
+.about-content h1 span {
+    display: block;
+    color: var(--arch-gold);
+}
+
+.about-description,
+.about-content.full > p {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.about-description {
+    margin-bottom: 21px;
+}
+
+/* Services */
+.architecture-services {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 42px;
+    padding: 9px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.055);
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-2px);
+    border-color: rgba(200, 166, 106, 0.4);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.service-item i,
+.service-item svg {
+    flex: 0 0 17px;
+    width: 17px;
+    height: 17px;
+    color: var(--arch-gold);
+}
+
+.service-item span {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* Explore button */
+.about-more-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 39px;
+    padding: 10px 15px;
+    color: var(--arch-deep);
+    border: 1px solid var(--arch-gold);
+    border-radius: 6px;
+    background: var(--arch-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.about-more-btn:hover {
+    transform: translateY(-2px);
+    color: var(--arch-gold);
+    background: transparent;
+}
+
+.about-more-btn svg {
+    width: 15px;
+    height: 15px;
+}
+
+/* Expanded company content */
+.about-content.full {
+    display: none;
+    max-height: 440px;
+    padding-right: 8px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(200, 166, 106, 0.55) transparent;
+}
+
+.about-content.full::-webkit-scrollbar {
+    width: 4px;
+}
+
+.about-content.full::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: rgba(200, 166, 106, 0.55);
+}
+
+.expanded-heading {
+    margin-bottom: 15px;
+}
+
+.expanded-heading > span {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--arch-gold);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.expanded-heading h2 {
+    margin: 0;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.about-content.full > p {
+    margin-bottom: 18px;
+}
+
+.about-content.full h5 {
+    margin: 19px 0 10px;
+    color: var(--arch-gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.company-service-list {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.company-service-list li {
+    position: relative;
+    padding-left: 17px;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 10px;
+    line-height: 1.65;
+}
+
+.company-service-list li::before {
+    position: absolute;
+    top: 6px;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--arch-gold);
+    content: "";
+}
+
+/* Additional company highlights */
+.company-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin: 18px 0;
+}
+
+.company-highlight {
+    padding: 12px 9px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.055);
+}
+
+.company-highlight strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--arch-gold);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.company-highlight span {
+    display: block;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+.company-commitment {
+    margin: 18px 0;
+    padding: 13px 14px;
+    border-left: 2px solid var(--arch-gold);
+    border-radius: 0 8px 8px 0;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.company-commitment strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #fff;
+    font-size: 11px;
+}
+
+.company-commitment p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 10px;
+    line-height: 1.7;
+}

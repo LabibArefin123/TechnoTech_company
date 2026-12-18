@@ -1,128 +1,199 @@
 @extends('frontend.layouts.app')
 
+@section('title', 'Create Account | TechnoTech Engineering Ltd')
+
 @section('content')
-    <div class="login-wrapper">
-        <div class="login-glass">
 
-            {{-- LEFT : ABOUT --}}
-            @include('auth.custom_login_page.left')
+    <div class="architect-register-page">
 
-            {{-- RIGHT : REGISTER --}}
-            <div class="login-panel">
-                <div class="text-center mb-4">
-                    <h4 class="fw-bold">Create Account</h4>
-                    <p class="text-muted">Register your account</p>
-                </div>
+        <div class="register-background">
+            <div class="register-grid"></div>
+            <div class="register-glow"></div>
+        </div>
 
-                <form method="POST" action="{{ route('register') }}">
-                    @csrf
+        <main class="register-wrapper">
 
-                    {{-- NAME --}}
-                    <div class="mb-3">
-                        <label class="form-label fw-semibold">Full Name</label>
-                        <input type="text" name="name"
-                            class="form-control form-control-lg @error('name') is-invalid @enderror"
-                            value="{{ old('name') }}" required autofocus>
+            <div class="register-glass">
 
-                        @error('name')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
+                {{-- Company information --}}
+                @include('auth.custom_login_page.left')
+
+                {{-- Registration form --}}
+                <section class="register-panel">
+
+                    <div class="register-panel-inner">
+
+                        <div class="register-heading">
+
+                            <div class="register-heading-icon">
+                                <i data-lucide="user-round-plus"></i>
                             </div>
-                        @enderror
-                    </div>
 
-                    {{-- PHONE --}}
-                    <div class="mb-3">
-                        <label class="form-label fw-semibold">Phone Number</label>
-                        <input type="text" name="phone_1"
-                            class="form-control form-control-lg @error('phone_1') is-invalid @enderror"
-                            value="{{ old('phone_1') }}" required>
-
-                        @error('phone_1')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
+                            <div>
+                                <span class="register-overline">NEW WORKSPACE ACCESS</span>
+                                <h2>Create your <span>account.</span></h2>
+                                <p>Complete the details below to request your account.</p>
                             </div>
-                        @enderror
-                    </div>
 
-                    {{-- EMAIL --}}
-                    <div class="mb-3">
-                        <label class="form-label fw-semibold">Email Address</label>
-                        <input type="email" name="email"
-                            class="form-control form-control-lg @error('email') is-invalid @enderror"
-                            value="{{ old('email') }}" required>
+                        </div>
 
-                        @error('email')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
+                        <form method="POST" action="{{ route('register') }}" class="premium-register-form"
+                            id="registerForm">
+
+                            @csrf
+
+                            <div class="register-form-grid">
+
+                                {{-- Full Name --}}
+                                <div class="register-field register-field-full">
+                                    <label for="registerName">Full Name</label>
+
+                                    <div class="register-input-wrapper">
+                                        <i data-lucide="user-round"></i>
+
+                                        <input type="text" id="registerName" name="name" value="{{ old('name') }}"
+                                            placeholder="Enter your full name" autocomplete="name" required autofocus>
+                                    </div>
+
+                                    @error('name')
+                                        <div class="register-error">{{ $message }}</div>
+                                    @enderror
+                                </div>
+
+                                {{-- Phone --}}
+                                <div class="register-field">
+                                    <label for="registerPhone">Phone Number</label>
+
+                                    <div class="register-input-wrapper">
+                                        <i data-lucide="phone"></i>
+
+                                        <input type="text" id="registerPhone" name="phone_1" value="{{ old('phone_1') }}"
+                                            placeholder="Enter phone number" autocomplete="tel" required>
+                                    </div>
+
+                                    @error('phone_1')
+                                        <div class="register-error">{{ $message }}</div>
+                                    @enderror
+                                </div>
+
+                                {{-- Email --}}
+                                <div class="register-field">
+                                    <label for="registerEmail">Email Address</label>
+
+                                    <div class="register-input-wrapper">
+                                        <i data-lucide="mail"></i>
+
+                                        <input type="email" id="registerEmail" name="email" value="{{ old('email') }}"
+                                            placeholder="Enter email address" autocomplete="email" required>
+                                    </div>
+
+                                    @error('email')
+                                        <div class="register-error">{{ $message }}</div>
+                                    @enderror
+                                </div>
+
+                                {{-- Password --}}
+                                <div class="register-field">
+                                    <label for="registerPassword">Password</label>
+
+                                    <div class="register-input-wrapper">
+                                        <i data-lucide="lock-keyhole"></i>
+
+                                        <input type="password" id="registerPassword" name="password"
+                                            placeholder="Create a password" autocomplete="new-password" required>
+
+                                        <button type="button" class="register-password-toggle"
+                                            data-password-target="registerPassword" aria-label="Show password">
+                                            <i data-lucide="eye"></i>
+                                        </button>
+                                    </div>
+
+                                    @error('password')
+                                        <div class="register-error">{{ $message }}</div>
+                                    @enderror
+                                </div>
+
+                                {{-- Confirm Password --}}
+                                <div class="register-field">
+                                    <label for="registerPasswordConfirmation">
+                                        Confirm Password
+                                    </label>
+
+                                    <div class="register-input-wrapper">
+                                        <i data-lucide="shield-check"></i>
+
+                                        <input type="password" id="registerPasswordConfirmation"
+                                            name="password_confirmation" placeholder="Confirm your password"
+                                            autocomplete="new-password" required>
+
+                                        <button type="button" class="register-password-toggle"
+                                            data-password-target="registerPasswordConfirmation" aria-label="Show password">
+                                            <i data-lucide="eye"></i>
+                                        </button>
+                                    </div>
+
+                                    @error('password_confirmation')
+                                        <div class="register-error">{{ $message }}</div>
+                                    @enderror
+                                </div>
+
                             </div>
-                        @enderror
-                    </div>
 
-                    {{-- PASSWORD --}}
-                    <div class="mb-3">
-                        <label class="form-label fw-semibold">Password</label>
-                        <input type="password" name="password"
-                            class="form-control form-control-lg @error('password') is-invalid @enderror" required>
-
-                        @error('password')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
+                            <div class="register-security-note">
+                                <i data-lucide="shield-check"></i>
+                                <span>Your information is handled securely.</span>
                             </div>
-                        @enderror
-                    </div>
 
-                    {{-- CONFIRM PASSWORD --}}
-                    <div class="mb-4">
-                        <label class="form-label fw-semibold">Confirm Password</label>
-                        <input type="password" name="password_confirmation"
-                            class="form-control form-control-lg @error('password_confirmation') is-invalid @enderror"
-                            required>
+                            <button type="submit" class="premium-register-btn" id="registerSubmit">
 
-                        @error('password_confirmation')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
+                                <span>Create Account</span>
+                                <i data-lucide="arrow-right"></i>
+
+                            </button>
+
+                            <div class="register-login-link">
+                                Already have an account?
+                                <a href="{{ route('login') }}">Sign in here</a>
                             </div>
-                        @enderror
+
+                        </form>
+
+                        {{-- Helpdesk --}}
+                        <div class="register-helpdesk">
+                            <span>NEED ASSISTANCE?</span>
+
+                            <a href="tel:+8801776197999">
+                                <i data-lucide="phone"></i>
+                                (+88) 01776197999
+                            </a>
+
+                            <a href="mailto:mdlabibarefin@gmail.com">
+                                <i data-lucide="mail"></i>
+                                mdlabibarefin@gmail.com
+                            </a>
+                        </div>
+
                     </div>
 
-                    {{-- BUTTON --}}
-                    <button class="btn login-btn w-100 py-2 rounded-pill">
-                        Register
-                    </button>
+                </section>
 
-                    {{-- LOGIN LINK --}}
-                    <div class="text-center mt-3">
-                        <a href="{{ route('login') }}" class="text-decoration-none dev-link">
-                            Already have an account? Login
-                        </a>
-                    </div>
-                </form>
-
-                {{-- OPTIONAL HELPDESK --}}
-                <hr class="my-4">
-                <div class="text-center small text-muted">
-                    <p class="mb-1">Helpdesk</p>
-                    <p class="mb-1">
-                        <a href="tel:+8801776197999" class="text-decoration-none">(+88)01776197999</a>
-                    </p>
-                    <p>
-                        <a href="mailto:mdlabibarefin@gmail.com" class="text-decoration-none">
-                            mdlabibarefin@gmail.com
-                        </a>
-                    </p>
-                </div>
             </div>
 
+        </main>
+
+        <div class="register-footer">
+            © {{ date('Y') }} TechnoTech Engineering Ltd.
+            <span></span>
+            Engineering Excellence Since 1995
         </div>
+
     </div>
 
-    {{-- SAME BACKGROUND --}}
-    <style>
-        body {
-            background: url('{{ asset('uploads/images/login_page/background.jpg') }}') center/cover no-repeat;
-        }
-    </style>
-
-    <link rel="stylesheet" href="{{ asset('css/backend/custom_login.css') }}">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_panel.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_layout.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_form.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_responsive.css') }}">
+    <script src="{{ asset('js/frontend/register_page/reg_form.js') }}"></script>
 @endsection

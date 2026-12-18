@@ -69,6 +69,8 @@
     {{--  About Section CSS End --}}
     {{-- Login Page CSS Start --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_company.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_switcher.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_panel.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_forms.css') }}">

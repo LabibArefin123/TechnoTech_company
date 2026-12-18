@@ -1,0 +1,110 @@
+@media (max-width: 1050px) {
+    .register-wrapper {
+        max-width: 960px;
+    }
+
+    .register-glass .about-slider {
+        padding: 32px 27px;
+    }
+
+    .register-panel {
+        padding: 32px 30px;
+    }
+
+    .register-heading h2 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 850px) {
+    .architect-register-page {
+        padding: 30px 18px 65px;
+    }
+
+    .register-glass {
+        max-width: 620px;
+        margin: 0 auto;
+        flex-direction: column;
+    }
+
+    .register-glass .about-slider,
+    .register-panel {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .register-glass .about-slider {
+        min-height: 410px;
+    }
+
+    .register-panel {
+        padding: 35px;
+    }
+
+    .register-panel-inner {
+        max-width: 520px;
+    }
+}
+
+@media (max-width: 576px) {
+    .architect-register-page {
+        padding: 18px 11px 65px;
+    }
+
+    .register-glass {
+        border-radius: 13px;
+    }
+
+    .register-glass .about-slider {
+        min-height: auto;
+        padding: 27px 22px;
+    }
+
+    .register-panel {
+        padding: 29px 21px;
+    }
+
+    .register-heading {
+        gap: 11px;
+        margin-bottom: 23px;
+    }
+
+    .register-heading-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .register-heading h2 {
+        font-size: 22px;
+    }
+
+    .register-form-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .register-field-full {
+        grid-column: auto;
+    }
+
+    .register-helpdesk {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .register-footer {
+        flex-wrap: wrap;
+        gap: 7px;
+        padding: 0 10px;
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .architect-register-page *,
+    .architect-register-page *::before,
+    .architect-register-page *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

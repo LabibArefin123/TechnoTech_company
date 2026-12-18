@@ -101,6 +101,42 @@
             <li>Pipeline, Cooling Tower & Fuel System Design & Installation</li>
             <li>Construction Management & Logistics</li>
         </ul>
+        <div class="company-highlights">
+
+            <div class="company-highlight">
+                <strong>1995</strong>
+                <span>Established</span>
+            </div>
+
+            <div class="company-highlight">
+                <strong>Multi</strong>
+                <span>Disciplinary Expertise</span>
+            </div>
+
+            <div class="company-highlight">
+                <strong>End-to-End</strong>
+                <span>Project Solutions</span>
+            </div>
+
+        </div>
+
+        <div class="company-commitment">
+            <strong>Our Commitment</strong>
+            <p>
+                We focus on reliable engineering practices, professional
+                collaboration, quality workmanship, and the successful
+                delivery of complex industrial projects.
+            </p>
+        </div>
+
+        <h5>Our Approach</h5>
+
+        <ul class="company-service-list">
+            <li>Understanding project requirements and technical specifications.</li>
+            <li>Planning resources, schedules, and implementation activities.</li>
+            <li>Coordinating engineering, installation, and construction teams.</li>
+            <li>Maintaining quality and safety throughout project execution.</li>
+        </ul>
 
         <button type="button" class="about-more-btn" onclick="toggleAbout(false)">
             <i data-lucide="arrow-left"></i>

@@ -8,6 +8,8 @@
     --arch-muted: #7c8992;
     --arch-border: #e8ebed;
     --arch-shadow: 0 30px 90px rgba(9, 25, 39, 0.19);
+
+    --login-transition: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .architect-login-page {
@@ -19,9 +21,9 @@
     justify-content: center;
     padding: 55px 25px 65px;
     overflow: hidden;
+    isolation: isolate;
     background: var(--arch-deep);
     font-family: "Inter", "Segoe UI", sans-serif;
-    isolation: isolate;
 }
 
 .architect-login-page *,
@@ -31,25 +33,67 @@
 }
 
 .login-wrapper {
-    width: 100%;
-    max-width: 1190px;
     position: relative;
     z-index: 5;
+    width: 100%;
+    max-width: 1240px;
     margin: auto;
 }
 
 .login-glass {
-    width: 100%;
-    min-height: 670px;
-    display: flex;
-    overflow: hidden;
     position: relative;
-    border-radius: 20px;
+    display: flex;
+    width: 100%;
+    min-height: 610px;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 18px;
     background: var(--arch-white);
     box-shadow: var(--arch-shadow);
-    border: 1px solid rgba(255, 255, 255, 0.35);
 }
 
+/* Default split layout */
+.login-glass {
+    --about-width: 43%;
+    --login-width: 57%;
+}
+
+/* Both panels */
+.about-slider,
+.login-panel {
+    position: relative;
+    min-width: 0;
+    min-height: 610px;
+    overflow: hidden;
+    transition:
+        width 0.85s var(--login-transition),
+        flex-basis 0.85s var(--login-transition),
+        max-width 0.85s var(--login-transition),
+        opacity 0.45s ease,
+        transform 0.85s var(--login-transition),
+        padding 0.6s ease;
+}
+
+.about-slider {
+    width: var(--about-width);
+    flex: 0 0 var(--about-width);
+    padding: 38px 39px 30px;
+}
+
+.login-panel {
+    width: var(--login-width);
+    flex: 0 0 var(--login-width);
+    padding: 38px 43px;
+}
+
+.login-panel-inner {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+/* Brand header */
 .architecture-brand {
     display: flex;
     align-items: center;
@@ -58,15 +102,16 @@
 }
 
 .brand-icon {
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255, 255, 255, 0.12);
-    border: 1px solid rgba(255, 255, 255, 0.22);
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
     color: var(--arch-gold);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
 }
 
 .brand-icon svg {
@@ -75,11 +120,11 @@
 }
 
 .brand-information h5 {
+    margin: 0 0 4px;
     color: #fff;
     font-size: 16px;
-    letter-spacing: 2px;
     font-weight: 800;
-    margin: 0 0 4px;
+    letter-spacing: 2px;
 }
 
 .brand-information span {
@@ -90,6 +135,7 @@
     letter-spacing: 3px;
 }
 
+/* Section label */
 .architecture-label {
     display: flex;
     align-items: center;
@@ -102,50 +148,31 @@
 }
 
 .label-line {
-    height: 1px;
+    flex: 0 0 32px;
     width: 32px;
+    height: 1px;
     background: var(--arch-gold);
 }
 
-.login-footer {
-    position: absolute;
-    bottom: 20px;
-    left: 0;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 13px;
-    z-index: 5;
-    color: rgba(255, 255, 255, 0.55);
-    font-size: 11px;
-    letter-spacing: 0.5px;
-}
-
-.footer-divider {
-    width: 4px;
-    height: 4px;
-    border-radius: 50%;
-    background: var(--arch-gold);
-}
-
+/* Bottom company information */
 .about-bottom {
     display: flex;
     align-items: center;
     gap: 13px;
     margin-top: auto;
-    padding-top: 30px;
+    padding-top: 20px;
 }
 
 .about-bottom-icon {
-    width: 40px;
-    height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
     color: var(--arch-gold);
-    background: rgba(255, 255, 255, 0.09);
     border-radius: 10px;
+    background: rgba(255, 255, 255, 0.09);
 }
 
 .about-bottom-icon svg {
@@ -158,12 +185,44 @@
 }
 
 .about-bottom strong {
-    font-size: 12px;
-    color: #fff;
     margin-bottom: 4px;
+    color: #fff;
+    font-size: 12px;
 }
 
 .about-bottom span {
     color: rgba(255, 255, 255, 0.55);
     font-size: 10px;
+}
+
+/* Login panel spacing */
+.login-security-label {
+    margin-bottom: 27px;
+}
+
+.login-heading p {
+    margin-bottom: 23px;
+}
+
+/* Footer */
+.login-footer {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    width: 100%;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.footer-divider {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--arch-gold);
 }
