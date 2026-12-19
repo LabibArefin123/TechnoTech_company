@@ -1,140 +1,188 @@
-/* Single switch button positioned on the centre divider */
+/* =========================================
+   GLOBAL AUTH PANEL SWITCH
+========================================= */
+
+.auth-layout-card {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Switch button */
+.auth-panel-switch,
 .login-switch-control {
     position: absolute;
     top: 50%;
     left: 43%;
-    z-index: 20;
+    z-index: 30;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 46px;
-    height: 46px;
+
+    width: 44px;
+    height: 44px;
     padding: 0;
+
     color: var(--arch-deep);
+    background: var(--arch-gold);
+
     border: 5px solid #fff;
     border-radius: 50%;
-    background: var(--arch-gold);
-    box-shadow: 0 5px 22px rgba(9, 25, 39, 0.22);
+
+    box-shadow: 0 5px 22px rgba(9, 25, 39, 0.2);
+
     cursor: pointer;
     transform: translate(-50%, -50%);
+
     transition:
-        left 0.85s var(--login-transition),
-        color 0.3s ease,
+        left 0.75s var(--login-transition),
+        top 0.75s var(--login-transition),
         background 0.3s ease,
+        color 0.3s ease,
         box-shadow 0.3s ease,
         transform 0.3s ease;
 }
 
-.login-switch-control:hover {
+.auth-panel-switch:hover {
     color: #fff;
     background: var(--arch-blue);
     box-shadow: 0 8px 26px rgba(9, 25, 39, 0.3);
     transform: translate(-50%, -50%) scale(1.08);
 }
 
-.login-switch-control svg {
-    width: 18px;
-    height: 18px;
+.auth-panel-switch svg {
+    width: 17px;
+    height: 17px;
     stroke-width: 2.7;
 }
 
-/* Button position when a panel fills the card */
-.login-glass.company-view .login-switch-control,
-.login-glass.login-view .login-switch-control {
+/* Initial state: RIGHT arrow */
+.auth-panel-switch .switch-arrow-right {
+    display: block;
+}
+
+.auth-panel-switch .switch-arrow-left {
+    display: none;
+}
+
+/* Company expanded: LEFT arrow */
+.auth-layout-card.company-view .auth-panel-switch {
     left: 50%;
 }
 
-/* Default split: show the left arrow */
-.login-switch-control .switch-arrow-left {
-    display: block;
-}
-
-.login-switch-control .switch-arrow-right {
+.auth-layout-card.company-view .switch-arrow-right {
     display: none;
 }
 
-/* Company full view: show right arrow to return to login */
-.login-glass.company-view .login-switch-control .switch-arrow-left {
-    display: none;
-}
-
-.login-glass.company-view .login-switch-control .switch-arrow-right {
+.auth-layout-card.company-view .switch-arrow-left {
     display: block;
 }
 
-/* Login full view: show left arrow to return to company */
-.login-glass.login-view .login-switch-control .switch-arrow-left {
-    display: block;
+/* Form expanded: RIGHT arrow */
+.auth-layout-card.form-view .auth-panel-switch {
+    left: 50%;
 }
 
-.login-glass.login-view .login-switch-control .switch-arrow-right {
+.auth-layout-card.form-view .switch-arrow-left {
     display: none;
 }
 
-/* Full company view */
-.login-glass.company-view .about-slider {
-    width: 100%;
-    flex: 0 0 100%;
-    padding: 42px 55px 32px;
+.auth-layout-card.form-view .switch-arrow-right {
+    display: block;
 }
 
-.login-glass.company-view .login-panel {
-    width: 0;
-    flex: 0 0 0;
-    max-width: 0;
-    padding-right: 0;
-    padding-left: 0;
-    opacity: 0;
-    transform: translateX(35px);
-    pointer-events: none;
-}
-
-/* Full login view */
-.login-glass.login-view .about-slider {
-    width: 0;
-    flex: 0 0 0;
-    max-width: 0;
-    padding-right: 0;
-    padding-left: 0;
-    opacity: 0;
-    transform: translateX(-35px);
-    pointer-events: none;
-}
-
+/* Login compatibility */
+.login-glass.form-view .login-panel,
 .login-glass.login-view .login-panel {
     width: 100%;
     flex: 0 0 100%;
-    padding: 45px 55px;
+    max-width: 100%;
     opacity: 1;
     transform: translateX(0);
 }
 
-.login-glass.login-view .login-panel-inner {
-    max-width: 470px;
+.login-glass.form-view .about-slider,
+.login-glass.login-view .about-slider {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-35px);
 }
 
-/* Centre divider decoration in split mode */
-.login-glass:not(.company-view):not(.login-view)::before {
+/* Company expanded */
+.auth-layout-card.company-view .about-slider {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 42px 55px 32px;
+    opacity: 1;
+}
+
+.auth-layout-card.company-view .login-panel,
+.auth-layout-card.company-view .register-panel {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transform: translateX(35px);
+}
+
+/* Register form expanded */
+.register-glass.form-view .about-slider {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.register-glass.form-view .register-panel {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    opacity: 1;
+}
+
+/* Divider: fixed at the left edge of the credential panel */
+.login-glass:not(.company-view):not(.form-view)::before,
+.register-glass:not(.company-view):not(.form-view)::before {
     position: absolute;
     top: 0;
     bottom: 0;
     left: 43%;
     z-index: 10;
+
     width: 1px;
-    background: rgba(20, 43, 60, 0.12);
+
+    background: rgba(20, 43, 60, 0.16);
+
     content: "";
     pointer-events: none;
 }
 
-/* Water-like reveal */
-.login-glass.water-transition::after {
+/* Water transition */
+.auth-layout-card.water-transition::after {
     position: absolute;
     top: var(--water-y, 50%);
     left: var(--water-x, 43%);
-    z-index: 15;
+    z-index: 20;
+
     width: 30px;
     height: 30px;
+
     border-radius: 50%;
+
     background: radial-gradient(
         circle,
         rgba(200, 166, 106, 0.36) 0%,
@@ -142,9 +190,12 @@
         rgba(255, 255, 255, 0.08) 68%,
         transparent 72%
     );
+
     content: "";
     pointer-events: none;
+
     transform: translate(-50%, -50%) scale(0);
+
     animation: loginWaterReveal 0.95s var(--login-transition) forwards;
 }
 
@@ -164,24 +215,37 @@
     }
 }
 
-/* Keep the active panel content above the transition layer */
-.about-slider,
-.login-panel {
-    z-index: 1;
+/* Keyboard accessibility */
+.auth-panel-switch:focus-visible {
+    outline: 3px solid rgba(200, 166, 106, 0.5);
+    outline-offset: 4px;
 }
 
-.login-switch-control {
-    z-index: 25;
+/* Mobile */
+@media (max-width: 850px) {
+    .auth-panel-switch {
+        top: var(--auth-switch-top, 410px);
+        left: 50%;
+    }
+
+    .login-glass:not(.company-view):not(.form-view)::before,
+    .register-glass:not(.company-view):not(.form-view)::before {
+        display: none;
+    }
+
+    .auth-layout-card.company-view .auth-panel-switch,
+    .auth-layout-card.form-view .auth-panel-switch {
+        top: 50%;
+        left: 50%;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .about-slider,
-    .login-panel,
-    .login-switch-control {
+    .auth-panel-switch,
+    .auth-layout-card *,
+    .auth-layout-card *::before,
+    .auth-layout-card *::after {
         transition: none !important;
-    }
-
-    .login-glass.water-transition::after {
-        animation-duration: 0.01ms;
+        animation-duration: 0.01ms !important;
     }
 }

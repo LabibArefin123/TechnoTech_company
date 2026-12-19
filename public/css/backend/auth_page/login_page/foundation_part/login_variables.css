@@ -1,0 +1,13 @@
+:root {
+    --arch-navy: #142b3c;
+    --arch-deep: #0c1e2c;
+    --arch-blue: #315d78;
+    --arch-gold: #c8a66a;
+    --arch-ivory: #f7f6f2;
+    --arch-white: #ffffff;
+    --arch-muted: #7c8992;
+    --arch-border: #e8ebed;
+    --arch-shadow: 0 30px 90px rgba(9, 25, 39, 0.19);
+
+    --login-transition: cubic-bezier(0.22, 1, 0.36, 1);
+}

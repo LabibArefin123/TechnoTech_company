@@ -68,14 +68,29 @@
     <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/custom_about_3.css') }}">
     {{--  About Section CSS End --}}
     {{-- Login Page CSS Start --}}
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_header.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_company.css') }}">
+    {{-- Login Foundation Part --}}
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_variables.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_layout.css') }}">
+    {{-- Login Components Part --}}
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_brand.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_panels.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_footer.css') }}">
+    {{-- Login panel switcher --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_switcher.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_panel.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_forms.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_resp.css') }}">
+    @if (request()->routeIs(['login']))
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_company.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_forms.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_resp.css') }}">
+    @endif
     {{-- Login Page CSS End --}}
+    {{-- Register Page CSS Start --}}
+    @if (request()->routeIs(['register']))
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_layout.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_form.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_responsive.css') }}">
+    @endif
+    {{-- Register Page CSS End --}}
 </head>
 
 <body>

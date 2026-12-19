@@ -1,0 +1,65 @@
+/* Bottom company information */
+
+.about-bottom {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.about-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    color: var(--arch-gold);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.about-bottom-icon svg {
+    width: 21px;
+}
+
+.about-bottom strong,
+.about-bottom span {
+    display: block;
+}
+
+.about-bottom strong {
+    margin-bottom: 4px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.about-bottom span {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 10px;
+}
+
+/* Login footer */
+
+.login-footer {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    width: 100%;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.footer-divider {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--arch-gold);
+}

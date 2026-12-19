@@ -13,7 +13,7 @@
 
         <main class="register-wrapper">
 
-            <div class="register-glass">
+            <div class="register-glass auth-layout-card">
 
                 {{-- Company information --}}
                 @include('auth.custom_login_page.left')
@@ -190,10 +190,5 @@
     </div>
 
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_header.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_panel.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_layout.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_form.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/reg_page/reg_responsive.css') }}">
     <script src="{{ asset('js/frontend/register_page/reg_form.js') }}"></script>
 @endsection

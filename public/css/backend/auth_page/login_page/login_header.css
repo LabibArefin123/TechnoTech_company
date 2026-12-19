@@ -44,7 +44,8 @@
     position: relative;
     display: flex;
     width: 100%;
-    min-height: 610px;
+    max-width: 1160px;
+    min-height: 560px;
     overflow: hidden;
     isolation: isolate;
     border: 1px solid rgba(255, 255, 255, 0.35);
@@ -225,4 +226,66 @@
     height: 4px;
     border-radius: 50%;
     background: var(--arch-gold);
+}
+
+.login-glass > .about-slider {
+    width: 43%;
+    flex: 0 0 43%;
+    min-height: 560px;
+    padding: 32px 34px 24px;
+}
+
+.login-glass > .login-panel {
+    width: 57%;
+    flex: 0 0 57%;
+    min-height: 560px;
+    padding: 30px 38px;
+}
+
+.login-panel-inner {
+    max-width: 390px;
+}
+
+.about-content.full {
+    max-height: 390px;
+    scrollbar-width: none;
+}
+
+.about-content.full::-webkit-scrollbar {
+    display: none;
+}
+
+
+@media (max-height: 760px) and (min-width: 851px) {
+    .login-glass {
+        min-height: 520px;
+    }
+
+    .login-glass > .about-slider,
+    .login-glass > .login-panel {
+        min-height: 520px;
+    }
+
+    .login-panel {
+        padding-top: 22px;
+        padding-bottom: 22px;
+    }
+
+    .about-content.full {
+        max-height: 350px;
+    }
+}
+
+@media (max-width: 850px) {
+    .login-glass {
+        max-height: none;
+        min-height: auto;
+    }
+
+    .login-glass > .about-slider,
+    .login-glass > .login-panel {
+        width: 100%;
+        min-height: auto;
+        flex: 0 0 auto;
+    }
 }

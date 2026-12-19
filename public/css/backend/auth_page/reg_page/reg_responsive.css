@@ -1,14 +1,19 @@
+
+/* =========================================
+   RESPONSIVE REGISTRATION
+========================================= */
+
 @media (max-width: 1050px) {
     .register-wrapper {
         max-width: 960px;
     }
 
-    .register-glass .about-slider {
+    .register-glass > .about-slider {
         padding: 32px 27px;
     }
 
     .register-panel {
-        padding: 32px 30px;
+        padding: 28px 30px;
     }
 
     .register-heading h2 {
@@ -16,46 +21,71 @@
     }
 }
 
+/* Tablet and mobile */
 @media (max-width: 850px) {
     .architect-register-page {
+        justify-content: flex-start;
         padding: 30px 18px 65px;
     }
 
+    .register-wrapper {
+        margin: 0 auto;
+    }
+
     .register-glass {
+        height: auto;
+        min-height: auto;
+        max-height: none;
+
         max-width: 620px;
         margin: 0 auto;
+
         flex-direction: column;
     }
 
-    .register-glass .about-slider,
-    .register-panel {
+    .register-glass > .about-slider {
         width: 100%;
         flex: 0 0 auto;
-    }
 
-    .register-glass .about-slider {
         min-height: 410px;
     }
 
     .register-panel {
+        width: 100%;
+        flex: 0 0 auto;
+
+        height: auto;
+        min-height: auto;
+
         padding: 35px;
+
+        overflow: visible;
     }
 
     .register-panel-inner {
         max-width: 520px;
+        padding: 0;
+    }
+
+    .register-footer {
+        position: relative;
+        bottom: auto;
+
+        margin-top: 24px;
     }
 }
 
+/* Small mobile */
 @media (max-width: 576px) {
     .architect-register-page {
-        padding: 18px 11px 65px;
+        padding: 18px 11px 25px;
     }
 
     .register-glass {
         border-radius: 13px;
     }
 
-    .register-glass .about-slider {
+    .register-glass > .about-slider {
         min-height: auto;
         padding: 27px 22px;
     }
@@ -95,8 +125,20 @@
     .register-footer {
         flex-wrap: wrap;
         gap: 7px;
+
         padding: 0 10px;
+
         font-size: 9px;
+    }
+}
+
+@media (max-width: 380px) {
+    .register-panel {
+        padding: 25px 16px;
+    }
+
+    .register-heading h2 {
+        font-size: 20px;
     }
 }
 
@@ -104,7 +146,7 @@
     .architect-register-page *,
     .architect-register-page *::before,
     .architect-register-page *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
     }
 }

@@ -16,21 +16,10 @@
 
         {{-- Main Login Container --}}
         <main class="login-wrapper">
-            <div class="login-glass" id="sliderContainer">
-                {{-- Company Information --}}
+            <div class="login-glass auth-layout-card" id="sliderContainer">
                 @include('auth.custom_login_page.left')
-                {{-- Login Credentials --}}
                 @include('auth.custom_login_page.right')
-
-                {{-- Single Centre Switch --}}
-                <button type="button" class="login-switch-control" id="loginPanelSwitch"
-                    aria-label="Show company information" title="Show company information">
-
-                    <i data-lucide="arrow-left" class="switch-arrow-left"></i>
-                    <i data-lucide="arrow-right" class="switch-arrow-right"></i>
-
-                </button>
-
+                @include('auth.custom_login_page.switch')
             </div>
         </main>
 
