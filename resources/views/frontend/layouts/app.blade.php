@@ -73,6 +73,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_layout.css') }}">
     {{-- Login Components Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_brand.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_panel.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_panels.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_footer.css') }}">
     {{-- Login panel switcher --}}
