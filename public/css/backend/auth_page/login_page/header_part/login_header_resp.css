@@ -1,0 +1,5 @@
+@media (max-height: 760px) and (min-width: 851px) {
+    .about-content.full {
+        max-height: 350px;
+    }
+}

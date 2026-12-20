@@ -1,0 +1,50 @@
+.architect-login-page {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 25px 65px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--arch-deep);
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.architect-login-page *,
+.architect-login-page *::before,
+.architect-login-page *::after {
+    box-sizing: border-box;
+}
+
+.login-wrapper {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 1240px;
+    margin: auto;
+}
+
+.login-panel-inner {
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+}
+
+.login-security-label {
+    margin-bottom: 27px;
+}
+
+.login-heading p {
+    margin-bottom: 23px;
+}
+
+.about-content.full {
+    max-height: 390px;
+    scrollbar-width: none;
+}
+
+.about-content.full::-webkit-scrollbar {
+    display: none;
+}

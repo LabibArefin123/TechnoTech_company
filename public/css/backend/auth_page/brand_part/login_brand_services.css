@@ -1,0 +1,77 @@
+/* Services */
+
+.architecture-services {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 42px;
+    padding: 9px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.055);
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-2px);
+    border-color: rgba(200, 166, 106, 0.4);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.service-item i,
+.service-item svg {
+    flex: 0 0 17px;
+    width: 17px;
+    height: 17px;
+    color: var(--arch-gold);
+}
+
+.service-item span {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* Explore button */
+
+.about-more-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 39px;
+    padding: 10px 15px;
+    color: var(--arch-deep);
+    border: 1px solid var(--arch-gold);
+    border-radius: 6px;
+    background: var(--arch-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.about-more-btn:hover {
+    transform: translateY(-2px);
+    color: var(--arch-gold);
+    background: transparent;
+}
+
+.about-more-btn svg {
+    width: 15px;
+    height: 15px;
+}

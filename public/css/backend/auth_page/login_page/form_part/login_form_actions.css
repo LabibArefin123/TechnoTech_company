@@ -1,0 +1,52 @@
+.premium-login-btn {
+    width: 100%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 29px;
+    border: none;
+    border-radius: 9px;
+    color: #fff;
+    background: linear-gradient(110deg, #18374d, #315d78);
+    box-shadow: 0 8px 20px rgba(28, 65, 89, 0.19);
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 0.4px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.premium-login-btn:hover {
+    background: linear-gradient(110deg, #244b63, #3b708e);
+    box-shadow: 0 12px 25px rgba(28, 65, 89, 0.25);
+    transform: translateY(-2px);
+}
+
+.premium-login-btn svg {
+    width: 18px;
+    transition: transform 0.25s ease;
+}
+
+.premium-login-btn:hover svg {
+    transform: translateX(5px);
+}
+
+.login-security-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+    color: #96a1a8;
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.login-security-note svg {
+    width: 15px;
+    height: 15px;
+    color: #4b9b78;
+    flex-shrink: 0;
+}

@@ -67,6 +67,14 @@
     {{-- Design 3 --}}
     <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/about_layout/custom_about_3.css') }}">
     {{--  About Section CSS End --}}
+    {{-- Services Section CSS Start --}}
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/service_layout/service-section.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/service_layout/service-content.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/service_layout/service-card.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/service_layout/service-icons.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/service_layout/service-effects.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/welcome_page/service_layout/service-responsive.css') }}">
+    {{-- Services Section CSS End --}}
     {{-- Login Page CSS Start --}}
     {{-- Login Foundation Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_variables.css') }}">
@@ -74,6 +82,8 @@
     {{-- Login Components Part --}}
     {{-- Brand Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_brand.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/brand_part/login_brand.css') }}">
+    {{-- Login Panel Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_layout.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_about.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_services.css') }}">
@@ -82,11 +92,16 @@
     {{-- Footer Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_footer.css') }}">
     {{-- Login panel switcher --}}
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_switcher.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_switcher_part/login_switcher.css') }}">
+    {{-- Problem Modal CSS Start --}}
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/header_part/problem_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_form.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_preview.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_resp.css') }}">
+    {{-- Problem Modal CSS End --}}
     @if (request()->routeIs(['login']))
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_company.css') }}">
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_forms.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/form_part/login_forms.css') }}">
         {{-- Responsive styles --}}
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_tablet.css') }}">
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_mobile.css') }}">
@@ -152,13 +167,7 @@
     <!-- External JS only -->
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script>
-        AOS.init({
-            duration: 1000,
-            easing: 'ease-in-out',
-            once: true,
-        });
-    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
     <!-- Global JS Data -->
     <script>
         window.appData = {

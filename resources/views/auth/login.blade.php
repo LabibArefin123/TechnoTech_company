@@ -34,19 +34,7 @@
 
     {{-- System Problem Modal --}}
     @include('auth.custom_login_page.modal.problem')
-
-    {{-- Lucide Icons --}}
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-    {{-- Login CSS --}}
-
-    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_header.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_form.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_preview.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_resp.css') }}">
-
     {{-- Login JS --}}
     <script src="{{ asset('js/frontend/login_page/login_background.js') }}"></script>
-    <script src="{{ asset('js/frontend/login_page/login_switcher.js') }}"></script>
     <script src="{{ asset('js/frontend/login_page/login_interactions.js') }}"></script>
 @endsection

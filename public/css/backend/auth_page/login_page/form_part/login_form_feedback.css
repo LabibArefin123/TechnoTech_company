@@ -1,0 +1,43 @@
+.login-error-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    margin-top: 9px;
+    color: #c44d4d;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.login-error-message svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+}
+
+.login-notification {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.login-notification svg {
+    width: 17px;
+    flex-shrink: 0;
+}
+
+.login-notification.warning {
+    color: #906b2e;
+    background: #fff8e8;
+    border: 1px solid #f0dfb8;
+}
+
+.login-notification.danger {
+    color: #b34b4b;
+    background: #fff0f0;
+    border: 1px solid #f3d4d4;
+}

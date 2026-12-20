@@ -1,0 +1,14 @@
+/* Company panel */
+
+.about-slider {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    background:
+        radial-gradient(
+            circle at 8% 90%,
+            rgba(200, 166, 106, 0.13),
+            transparent 32%
+        ),
+        linear-gradient(145deg, #19394e 0%, #10293b 55%, #0c1e2c 100%);
+}

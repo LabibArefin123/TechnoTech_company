@@ -1,0 +1,63 @@
+.login-support {
+    margin-top: 29px;
+}
+
+.support-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.support-divider span {
+    height: 1px;
+    flex: 1;
+    background: #edf0f2;
+}
+
+.support-divider small {
+    color: #a1aab0;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.problem-report-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1px solid #e9edef;
+    border-radius: 8px;
+    background: #fff;
+    color: #526979;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.problem-report-btn > svg {
+    width: 17px;
+    height: 17px;
+    color: #b18c52;
+}
+
+.problem-report-btn .support-arrow {
+    margin-left: auto;
+    color: #a1adb5;
+}
+
+.problem-report-btn:hover {
+    background: #f7f9fa;
+    border-color: #c8a66a;
+    color: #18374d;
+}
+
+.login-support > p {
+    margin: 10px 0 0;
+    color: #a0aab1;
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.6;
+}
