@@ -1,0 +1,17 @@
+@media (max-width: 1100px) {
+    .login-wrapper {
+        max-width: 1000px;
+    }
+
+    .about-slider {
+        padding: 40px 35px 30px;
+    }
+
+    .login-panel {
+        padding: 40px 35px;
+    }
+
+    .architecture-brand {
+        margin-bottom: 45px;
+    }
+}

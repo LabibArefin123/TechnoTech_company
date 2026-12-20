@@ -1,0 +1,45 @@
+@media (max-width: 850px) {
+    .architect-login-page {
+        padding: 35px 18px 60px;
+    }
+
+    .login-glass {
+        flex-direction: column;
+        max-width: 580px;
+        margin: 0 auto;
+        min-height: auto;
+        max-height: none;
+        border-radius: 17px;
+    }
+
+    .login-glass > .about-slider,
+    .login-glass > .login-panel,
+    .about-slider,
+    .login-panel {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        flex: 0 0 auto;
+    }
+
+    .about-slider {
+        min-height: 490px;
+        padding: 35px;
+    }
+
+    .login-panel {
+        padding: 40px 35px;
+    }
+
+    .architecture-brand {
+        margin-bottom: 35px;
+    }
+
+    .about-bottom {
+        padding-top: 25px;
+    }
+
+    .login-panel-inner {
+        max-width: 460px;
+    }
+}

@@ -1,0 +1,62 @@
+/* Architecture services */
+
+.architecture-services {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 29px;
+}
+
+.service-item {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    background: rgba(255, 255, 255, 0.045);
+    border-radius: 9px;
+    color: rgba(255, 255, 255, 0.83);
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.service-item:hover {
+    border-color: rgba(200, 166, 106, 0.4);
+    background: rgba(200, 166, 106, 0.09);
+    transform: translateY(-3px);
+}
+
+.service-item svg {
+    width: 18px;
+    height: 18px;
+    color: var(--arch-gold);
+    flex-shrink: 0;
+}
+
+/* About more button */
+
+.about-more-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid rgba(200, 166, 106, 0.55);
+    border-radius: 7px;
+    padding: 12px 17px;
+    background: transparent;
+    color: var(--arch-gold);
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.about-more-btn:hover {
+    color: var(--arch-deep);
+    background: var(--arch-gold);
+}
+
+.about-more-btn svg {
+    width: 16px;
+    height: 16px;
+}

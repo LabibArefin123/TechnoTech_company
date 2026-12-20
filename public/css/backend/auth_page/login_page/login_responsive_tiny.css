@@ -1,0 +1,28 @@
+@media (max-width: 380px) {
+    .architecture-services {
+        grid-template-columns: 1fr;
+    }
+
+    .login-panel {
+        padding: 28px 17px;
+    }
+
+    .security-status {
+        font-size: 8px;
+    }
+
+    .login-heading h2 {
+        font-size: 25px;
+    }
+}
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .login-glass *,
+    .login-glass *::before,
+    .login-glass *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

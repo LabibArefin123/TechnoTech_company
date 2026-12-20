@@ -1,0 +1,79 @@
+/* Login security indicator */
+
+.login-security-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 36px;
+}
+
+.security-indicator {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: #315d78;
+    background: #edf3f6;
+}
+
+.security-indicator svg {
+    width: 18px;
+}
+
+.login-security-label > span {
+    color: #687781;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.security-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+    color: #73847a;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.security-status span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #35a878;
+    box-shadow: 0 0 0 4px rgba(53, 168, 120, 0.1);
+}
+
+/* Login heading */
+
+.login-overline {
+    display: block;
+    margin-bottom: 10px;
+    color: #b08c51;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.login-heading h2 {
+    color: var(--arch-navy);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -1px;
+    margin: 0 0 12px;
+}
+
+.login-heading h2 span {
+    color: #b18c52;
+}
+
+.login-heading p {
+    color: #84919a;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
