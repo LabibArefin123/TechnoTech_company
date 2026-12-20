@@ -1,94 +1,166 @@
-@extends('frontend.layouts.app')
 
-@section('content')
-    <div class="login-wrapper">
-        <div class="login-glass">
+@extends('frontend.layouts.shared')
 
-            {{-- LEFT : ABOUT (reuse same) --}}
-            @include('auth.custom_login_page.left')
+@section('title', 'Reset Password | TechnoTech Engineering Ltd')
 
-            {{-- RIGHT : RESET PASSWORD --}}
-            <div class="login-panel auth-layout-card">
-                <div class="text-center mb-4">
-                    <h4 class="fw-bold">Reset Password</h4>
-                    <p class="text-muted">Create a new secure password</p>
+@section('auth-page-class', 'architect-login-page auth-recovery-page auth-reset-page')
+
+@section('auth-right-panel')
+
+    <section class="login-panel auth-recovery-panel">
+
+        <div class="login-panel-inner">
+
+            <div class="auth-form-icon">
+                <i data-lucide="key-round"></i>
+            </div>
+
+            <div class="login-heading">
+
+                <span class="login-overline">ACCOUNT SECURITY</span>
+
+                <h2>
+                    Create a <span>new password.</span>
+                </h2>
+
+                <p>
+                    Choose a strong password to protect your account.
+                </p>
+
+            </div>
+
+            <div class="auth-information-message">
+                <i data-lucide="shield-check"></i>
+
+                <p>
+                    Enter your registered email address and create
+                    a new password to complete your account recovery.
+                </p>
+            </div>
+
+            <form method="POST" action="{{ route('password.store') }}" class="auth-recovery-form">
+
+                @csrf
+
+                <input type="hidden" name="token" value="{{ $request->route('token') }}">
+
+                {{-- EMAIL --}}
+                <div class="login-field">
+
+                    <label for="email">Email Address</label>
+
+                    <div class="login-input-wrapper">
+
+                        <i data-lucide="mail"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            value="{{ old('email', $request->email) }}"
+                            placeholder="Enter your registered email"
+                            autocomplete="email"
+                            required
+                            autofocus
+                        >
+
+                    </div>
+
+                    @error('email')
+                        <div class="login-error-message">
+                            {{ $message }}
+                        </div>
+                    @enderror
+
                 </div>
 
-                <div class="mb-3 text-sm text-muted">
-                    Enter your email and choose a new password to secure your account.
+                {{-- NEW PASSWORD --}}
+                <div class="login-field">
+
+                    <label for="password">New Password</label>
+
+                    <div class="login-input-wrapper">
+
+                        <i data-lucide="lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a new password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                    </div>
+
+                    @error('password')
+                        <div class="login-error-message">
+                            {{ $message }}
+                        </div>
+                    @enderror
+
                 </div>
 
-                <form method="POST" action="{{ route('password.store') }}">
-                    @csrf
+                {{-- CONFIRM PASSWORD --}}
+                <div class="login-field">
 
-                    {{-- TOKEN --}}
-                    <input type="hidden" name="token" value="{{ $request->route('token') }}">
+                    <label for="password_confirmation">Confirm New Password</label>
 
-                    {{-- EMAIL --}}
-                    <div class="mb-3">
-                        <label class="form-label fw-semibold">Email Address</label>
-                        <input type="email" name="email"
-                            class="form-control form-control-lg @error('email') is-invalid @enderror"
-                            value="{{ old('email', $request->email) }}" required autofocus>
+                    <div class="login-input-wrapper">
 
-                        @error('email')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
-                            </div>
-                        @enderror
+                        <i data-lucide="lock-keyhole"></i>
+
+                        <input
+                            type="password"
+                            id="password_confirmation"
+                            name="password_confirmation"
+                            placeholder="Re-enter your new password"
+                            autocomplete="new-password"
+                            required
+                        >
+
                     </div>
 
-                    {{-- PASSWORD --}}
-                    <div class="mb-3">
-                        <label class="form-label fw-semibold">New Password</label>
-                        <input type="password" name="password"
-                            class="form-control form-control-lg @error('password') is-invalid @enderror"
-                            placeholder="Enter new password" required>
+                    @error('password_confirmation')
+                        <div class="login-error-message">
+                            {{ $message }}
+                        </div>
+                    @enderror
 
-                        @error('password')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
-                            </div>
-                        @enderror
-                    </div>
+                </div>
 
-                    {{-- CONFIRM PASSWORD --}}
-                    <div class="mb-4">
-                        <label class="form-label fw-semibold">Confirm Password</label>
-                        <input type="password" name="password_confirmation"
-                            class="form-control form-control-lg @error('password_confirmation') is-invalid @enderror"
-                            placeholder="Confirm password" required>
+                <button type="submit" class="premium-login-btn">
 
-                        @error('password_confirmation')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
-                            </div>
-                        @enderror
-                    </div>
+                    <span>Reset Password</span>
 
-                    {{-- BUTTON --}}
-                    <button class="btn login-btn w-100 py-2 rounded-pill">
-                        Reset Password
-                    </button>
+                    <i data-lucide="arrow-right"></i>
 
-                    {{-- BACK LINK --}}
-                    <div class="text-center mt-3">
-                        <a href="{{ route('login') }}" class="text-decoration-none dev-link">
-                            ← Back to Login
-                        </a>
-                    </div>
-                </form>
+                </button>
+
+                <div class="auth-back-link-wrapper">
+
+                    <a href="{{ route('login') }}" class="forgot-password-link">
+                        <i data-lucide="arrow-left"></i>
+                        <span>Back to Login</span>
+                    </a>
+
+                </div>
+
+            </form>
+
+            <div class="auth-security-note">
+                <i data-lucide="shield-check"></i>
+                <span>Choose a strong password that you haven't used before.</span>
             </div>
 
         </div>
-    </div>
 
-    {{-- SAME BACKGROUND --}}
-    <style>
-        body {
-            background: url('{{ asset('uploads/images/login_page/background.jpg') }}') center/cover no-repeat;
-        }
-    </style>
+    </section>
 
-    <link rel="stylesheet" href="{{ asset('css/backend/custom_login.css') }}">
 @endsection
+
+@push('auth-styles')
+    <link rel="stylesheet" href="{{ asset('css/frontend/auth/recovery/auth_recovery_base.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/auth/recovery/reset_password.css') }}">
+@endpush

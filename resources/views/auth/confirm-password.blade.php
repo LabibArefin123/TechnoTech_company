@@ -1,64 +1,106 @@
-@extends('frontend.layouts.app')
 
-@section('content')
-    <div class="login-wrapper">
-        <div class="login-glass">
+@extends('frontend.layouts.shared')
 
-            {{-- LEFT : ABOUT --}}
-            @include('auth.custom_login_page.left')
+@section('title', 'Confirm Password | TechnoTech Engineering Ltd')
 
-            {{-- RIGHT : CONFIRM PASSWORD --}}
-            <div class="login-panel">
-                <div class="text-center mb-4">
-                    <h4 class="fw-bold">Confirm Password</h4>
-                    <p class="text-muted">Secure Area Access</p>
-                </div>
+@section('auth-page-class', 'architect-login-page auth-recovery-page auth-confirm-page')
 
-                <div class="mb-3 text-muted">
-                    This is a secure area of the application. Please confirm your password before continuing.
-                </div>
+@section('auth-right-panel')
 
-                <form method="POST" action="{{ route('password.confirm') }}">
-                    @csrf
+    <section class="login-panel auth-recovery-panel">
 
-                    {{-- PASSWORD --}}
-                    <div class="mb-4">
-                        <label class="form-label fw-semibold">Password</label>
+        <div class="login-panel-inner">
 
-                        <input type="password" name="password"
-                            class="form-control form-control-lg @error('password') is-invalid @enderror"
-                            placeholder="Enter your password" required autocomplete="current-password">
+            <div class="auth-form-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
 
-                        @error('password')
-                            <div class="invalid-feedback d-block">
-                                {{ $message }}
-                            </div>
-                        @enderror
+            <div class="login-heading">
+
+                <span class="login-overline">SECURE VERIFICATION</span>
+
+                <h2>
+                    Confirm your <span>identity.</span>
+                </h2>
+
+                <p>
+                    One more step to keep your account secure.
+                </p>
+
+            </div>
+
+            <div class="auth-information-message">
+                <i data-lucide="lock-keyhole"></i>
+
+                <p>
+                    This is a protected area of the application.
+                    Please confirm your current password before continuing.
+                </p>
+            </div>
+
+            <form method="POST" action="{{ route('password.confirm') }}" class="auth-recovery-form">
+
+                @csrf
+
+                <div class="login-field">
+
+                    <label for="password">Current Password</label>
+
+                    <div class="login-input-wrapper">
+
+                        <i data-lucide="lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your current password"
+                            autocomplete="current-password"
+                            required
+                            autofocus
+                        >
+
                     </div>
 
-                    {{-- BUTTON --}}
-                    <button class="btn login-btn w-100 py-2 rounded-pill">
-                        Confirm Password
-                    </button>
+                    @error('password')
+                        <div class="login-error-message">
+                            {{ $message }}
+                        </div>
+                    @enderror
 
-                    {{-- BACK --}}
-                    <div class="text-center mt-3">
-                        <a href="{{ url()->previous() }}" class="text-decoration-none dev-link">
-                            ← Go Back
-                        </a>
-                    </div>
-                </form>
+                </div>
+
+                <button type="submit" class="premium-login-btn">
+
+                    <span>Confirm Password</span>
+
+                    <i data-lucide="shield-check"></i>
+
+                </button>
+
+                <div class="auth-back-link-wrapper">
+
+                    <a href="{{ url()->previous() }}" class="forgot-password-link">
+                        <i data-lucide="arrow-left"></i>
+                        <span>Go Back</span>
+                    </a>
+
+                </div>
+
+            </form>
+
+            <div class="auth-security-note">
+                <i data-lucide="shield-check"></i>
+                <span>Your password is securely verified before access is granted.</span>
             </div>
 
         </div>
-    </div>
 
-    {{-- SAME BACKGROUND --}}
-    <style>
-        body {
-            background: url('{{ asset('uploads/images/login_page/background.jpg') }}') center/cover no-repeat;
-        }
-    </style>
+    </section>
 
-    <link rel="stylesheet" href="{{ asset('css/backend/custom_login.css') }}">
 @endsection
+
+@push('auth-styles')
+    <link rel="stylesheet" href="{{ asset('css/frontend/auth/recovery/auth_recovery_base.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/auth/recovery/confirm_password.css') }}">
+@endpush

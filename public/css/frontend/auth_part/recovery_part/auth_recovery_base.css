@@ -1,0 +1,370 @@
+/* =========================================
+   AUTH RECOVERY - BASE
+========================================= */
+
+.auth-recovery-page {
+    min-height: 100vh;
+}
+
+.auth-recovery-page .auth-recovery-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-recovery-page .login-panel-inner {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+/* Icon Header */
+
+.auth-recovery-page .auth-form-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+
+    color: #c8a66a;
+    background: rgba(200, 166, 106, 0.12);
+    border: 1px solid rgba(200, 166, 106, 0.28);
+    border-radius: 19px;
+
+    box-shadow: 0 8px 24px rgba(12, 30, 44, 0.08);
+}
+
+.auth-recovery-page .auth-form-icon svg {
+    width: 29px;
+    height: 29px;
+    stroke-width: 1.7;
+}
+
+/* Heading */
+
+.auth-recovery-page .login-heading {
+    margin-bottom: 28px;
+}
+
+.auth-recovery-page .login-heading h2 {
+    margin: 10px 0 12px;
+    font-size: clamp(26px, 3vw, 34px);
+    line-height: 1.25;
+    font-weight: 750;
+    letter-spacing: -0.9px;
+    color: #142b3c;
+}
+
+.auth-recovery-page .login-heading h2 span {
+    color: #b38d50;
+}
+
+.auth-recovery-page .login-heading p {
+    margin: 0;
+    color: #75818c;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+/* Information Message */
+
+.auth-recovery-page .auth-information-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    padding: 15px 16px;
+    margin-bottom: 25px;
+
+    background: rgba(49, 93, 120, 0.06);
+    border: 1px solid rgba(49, 93, 120, 0.12);
+    border-radius: 13px;
+}
+
+.auth-recovery-page .auth-information-message > svg {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    margin-top: 2px;
+    color: #315d78;
+}
+
+.auth-recovery-page .auth-information-message p {
+    margin: 0;
+    color: #607080;
+    font-size: 12.5px;
+    line-height: 1.7;
+}
+
+/* Form */
+
+.auth-recovery-page .auth-recovery-form {
+    width: 100%;
+}
+
+.auth-recovery-page .login-field {
+    margin-bottom: 21px;
+}
+
+.auth-recovery-page .login-field label {
+    display: block;
+    margin-bottom: 9px;
+    color: #263b4b;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.auth-recovery-page .login-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.auth-recovery-page .login-input-wrapper > svg {
+    position: absolute;
+    left: 17px;
+    z-index: 2;
+
+    width: 19px;
+    height: 19px;
+
+    color: #8998a5;
+    pointer-events: none;
+    transition: color 0.25s ease;
+}
+
+.auth-recovery-page .login-input-wrapper input {
+    width: 100%;
+    height: 54px;
+
+    padding: 0 17px 0 49px;
+
+    color: #253b4b;
+    background: #f8fafc;
+
+    border: 1px solid #e1e8ee;
+    border-radius: 12px;
+    outline: none;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.auth-recovery-page .login-input-wrapper input::placeholder {
+    color: #a6b0ba;
+}
+
+.auth-recovery-page .login-input-wrapper input:hover {
+    border-color: #c5d1dc;
+}
+
+.auth-recovery-page .login-input-wrapper input:focus {
+    background: #ffffff;
+    border-color: #315d78;
+    box-shadow: 0 0 0 4px rgba(49, 93, 120, 0.1);
+}
+
+.auth-recovery-page .login-input-wrapper:focus-within > svg {
+    color: #b38d50;
+}
+
+/* Validation */
+
+.auth-recovery-page .login-error-message {
+    margin-top: 8px;
+    color: #d84c4c;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Status Notification */
+
+.auth-recovery-page .auth-status-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    padding: 13px 15px;
+    margin-bottom: 22px;
+
+    border-radius: 11px;
+    font-size: 12.5px;
+    line-height: 1.6;
+}
+
+.auth-recovery-page .auth-status-message svg {
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+    margin-top: 1px;
+}
+
+/* Submit Button */
+
+.auth-recovery-page .premium-login-btn {
+    width: 100%;
+    min-height: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 8px;
+    padding: 14px 22px;
+
+    color: #ffffff;
+    background: linear-gradient(115deg, #142b3c, #315d78);
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 650;
+    letter-spacing: 0.2px;
+
+    cursor: pointer;
+
+    box-shadow: 0 9px 22px rgba(20, 43, 60, 0.17);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+.auth-recovery-page .premium-login-btn svg {
+    width: 19px;
+    height: 19px;
+    transition: transform 0.25s ease;
+}
+
+.auth-recovery-page .premium-login-btn:hover {
+    color: #ffffff;
+    background: linear-gradient(115deg, #0c1e2c, #244b65);
+    transform: translateY(-2px);
+    box-shadow: 0 13px 27px rgba(20, 43, 60, 0.23);
+}
+
+.auth-recovery-page .premium-login-btn:hover svg {
+    transform: translateX(4px);
+}
+
+.auth-recovery-page .premium-login-btn:active {
+    transform: translateY(0);
+}
+
+/* Back Link */
+
+.auth-recovery-page .auth-back-link-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.auth-recovery-page .forgot-password-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    color: #526b7d;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.auth-recovery-page .forgot-password-link svg {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.25s ease;
+}
+
+.auth-recovery-page .forgot-password-link:hover {
+    color: #b38d50;
+}
+
+.auth-recovery-page .forgot-password-link:hover svg {
+    transform: translateX(-4px);
+}
+
+/* Security Footer */
+
+.auth-recovery-page .auth-security-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 30px;
+    padding-top: 19px;
+
+    border-top: 1px solid rgba(20, 43, 60, 0.09);
+
+    color: #8996a1;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.auth-recovery-page .auth-security-note svg {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    color: #b38d50;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+    .auth-recovery-page .auth-recovery-panel {
+        padding: 35px 25px;
+    }
+
+    .auth-recovery-page .login-panel-inner {
+        max-width: 100%;
+    }
+
+    .auth-recovery-page .auth-form-icon {
+        width: 54px;
+        height: 54px;
+        margin-bottom: 20px;
+        border-radius: 16px;
+    }
+
+    .auth-recovery-page .login-heading {
+        margin-bottom: 23px;
+    }
+
+    .auth-recovery-page .login-heading h2 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 420px) {
+    .auth-recovery-page .auth-recovery-panel {
+        padding: 28px 19px;
+    }
+
+    .auth-recovery-page .login-heading h2 {
+        font-size: 25px;
+    }
+
+    .auth-recovery-page .login-input-wrapper input {
+        height: 51px;
+    }
+
+    .auth-recovery-page .premium-login-btn {
+        min-height: 51px;
+    }
+}

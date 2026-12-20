@@ -140,7 +140,7 @@
 
         <button type="button" class="about-more-btn" onclick="toggleAbout(false)">
             <i data-lucide="arrow-left"></i>
-            Back to Introduction
+            View Less Introduction
         </button>
 
     </div>

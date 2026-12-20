@@ -81,16 +81,19 @@
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_layout.css') }}">
     {{-- Login Components Part --}}
     {{-- Brand Part --}}
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/brand_part/login_brand.css') }}">
+    <link rel="stylesheet"
+        href="{{ asset('css/backend/auth_page/login_page/components_part/brand_part/login_brand.css') }}">
     {{-- Login Panel Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_layout.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_services.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_form.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panels.css') }}">
     {{-- Footer Part --}}
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/footer_part/login_footer.css') }}">
+    <link rel="stylesheet"
+        href="{{ asset('css/backend/auth_page/login_page/components_part/footer_part/login_footer.css') }}">
     {{-- Login panel switcher --}}
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_switcher_part/login_switcher.css') }}">
+    <link rel="stylesheet"
+        href="{{ asset('css/backend/auth_page/login_page/login_switcher_part/login_switcher.css') }}">
     {{-- Problem Modal CSS Start --}}
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_form.css') }}">
@@ -101,10 +104,14 @@
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/form_part/login_forms.css') }}">
         {{-- Responsive styles --}}
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_tablet.css') }}">
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_mobile.css') }}">
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_small.css') }}">
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_tiny.css') }}">
+        <link rel="stylesheet"
+            href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_tablet.css') }}">
+        <link rel="stylesheet"
+            href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_mobile.css') }}">
+        <link rel="stylesheet"
+            href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_small.css') }}">
+        <link rel="stylesheet"
+            href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_tiny.css') }}">
     @endif
     {{-- Login Page CSS End --}}
     {{-- Register Page CSS Start --}}
@@ -120,7 +127,6 @@
     <div id="app">
         <!-- Scroll Progress -->
         <div id="scrollProgress"></div>
-
         <!-- Google Translate -->
         @if (!request()->routeIs(['login', 'register', 'password.*']))
             <div id="google_translate_element"></div>
@@ -162,10 +168,10 @@
         <i class="bi bi-arrow-up"></i>
     </button>
 
-        <!-- External JS only -->
-        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-        <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- External JS only -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
     <!-- Global JS Data -->
     <script>
         window.appData = {

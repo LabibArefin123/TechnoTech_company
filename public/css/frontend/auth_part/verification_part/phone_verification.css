@@ -1,0 +1,162 @@
+
+/* =========================================
+   PHONE VERIFICATION
+========================================= */
+
+.auth-phone-verification-page .auth-recovery-panel {
+    min-height: 600px;
+}
+
+.auth-phone-verification-page .auth-form-icon {
+    background: rgba(49, 93, 120, 0.09);
+    border-color: rgba(49, 93, 120, 0.20);
+}
+
+.auth-phone-verification-page .login-heading {
+    margin-bottom: 22px;
+}
+
+/* Illustration */
+
+.auth-phone-verification-page .verification-illustration {
+    position: relative;
+    width: 95px;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 24px;
+}
+
+.auth-phone-verification-page .verification-mail-icon {
+    width: 68px;
+    height: 68px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #315d78;
+    background: rgba(49, 93, 120, 0.09);
+
+    border: 1px solid rgba(49, 93, 120, 0.16);
+    border-radius: 22px;
+
+    transform: rotate(7deg);
+}
+
+.auth-phone-verification-page .verification-mail-icon svg {
+    width: 34px;
+    height: 34px;
+    stroke-width: 1.6;
+}
+
+.auth-phone-verification-page .verification-check-icon {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    background: #b38d50;
+
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+}
+
+.auth-phone-verification-page .verification-check-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Information */
+
+.auth-phone-verification-page .auth-information-message {
+    margin-bottom: 24px;
+}
+
+/* Session Message */
+
+.auth-phone-verification-page .verification-info-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+
+    padding: 13px 15px;
+    margin-bottom: 23px;
+
+    color: #315d78;
+    background: rgba(49, 93, 120, 0.07);
+
+    border: 1px solid rgba(49, 93, 120, 0.15);
+    border-radius: 11px;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.auth-phone-verification-page .verification-info-message svg {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+}
+
+/* Verification Code */
+
+.auth-phone-verification-page .verification-code-wrapper input {
+    height: 62px;
+
+    padding-left: 49px;
+
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 10px;
+    font-variant-numeric: tabular-nums;
+}
+
+.auth-phone-verification-page .verification-code-wrapper input::placeholder {
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: 9px;
+    color: #c3cbd2;
+}
+
+.auth-phone-verification-page .verification-code-wrapper input:focus {
+    letter-spacing: 10px;
+}
+
+.auth-phone-verification-page .verification-form {
+    margin-top: 25px;
+}
+
+.auth-phone-verification-page .login-field {
+    margin-bottom: 28px;
+}
+
+.auth-phone-verification-page .premium-login-btn {
+    margin-top: 10px;
+}
+
+.auth-phone-verification-page .auth-security-note {
+    margin-top: 30px;
+}
+
+@media (max-width: 767px) {
+
+    .auth-phone-verification-page .auth-recovery-panel {
+        min-height: auto;
+    }
+
+    .auth-phone-verification-page .verification-code-wrapper input {
+        height: 57px;
+    }
+
+}
