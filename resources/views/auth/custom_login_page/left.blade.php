@@ -61,7 +61,7 @@
         </div>
 
         <button type="button" class="about-more-btn" onclick="toggleAbout(true)">
-            Explore Our Company
+            View More Information
             <i data-lucide="arrow-up-right"></i>
         </button>
 
