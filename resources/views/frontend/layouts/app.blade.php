@@ -162,10 +162,10 @@
         <i class="bi bi-arrow-up"></i>
     </button>
 
-    <!-- External JS only -->
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+        <!-- External JS only -->
+        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="https://unpkg.com/lucide@latest"></script>
     <!-- Global JS Data -->
     <script>
         window.appData = {

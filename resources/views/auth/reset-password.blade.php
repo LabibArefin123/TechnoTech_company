@@ -8,7 +8,7 @@
             @include('auth.custom_login_page.left')
 
             {{-- RIGHT : RESET PASSWORD --}}
-            <div class="login-panel">
+            <div class="login-panel auth-layout-card">
                 <div class="text-center mb-4">
                     <h4 class="fw-bold">Reset Password</h4>
                     <p class="text-muted">Create a new secure password</p>

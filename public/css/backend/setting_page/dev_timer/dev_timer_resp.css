@@ -1,0 +1,132 @@
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+    .dev-timer-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dev-timer-security-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 25px;
+    }
+
+    .dev-timer-security-item:nth-last-child(2) {
+        border-bottom: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .dev-timer-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 21px;
+    }
+
+    .dev-timer-header-content {
+        align-items: flex-start;
+        gap: 13px;
+    }
+
+    .dev-timer-header-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 19px;
+    }
+
+    .dev-timer-header h3 {
+        font-size: 19px;
+    }
+
+    .dev-timer-header p {
+        font-size: 11px;
+    }
+
+    .dev-timer-back-btn {
+        width: 100%;
+    }
+
+    .dev-timer-intro-card {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .dev-timer-intro-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .dev-timer-intro-content h4 {
+        font-size: 16px;
+    }
+
+    .dev-timer-intro-content p {
+        font-size: 11px;
+    }
+
+    .dev-timer-intro-decoration {
+        right: 10px;
+        font-size: 65px;
+    }
+
+    .dev-timer-card-body {
+        padding: 18px;
+    }
+
+    .dev-timer-security-list {
+        display: block;
+        padding: 7px 18px 15px;
+    }
+
+    .dev-timer-security-item:nth-last-child(2) {
+        border-bottom: 1px solid #edf0f3;
+    }
+}
+
+@media (max-width: 480px) {
+    .dev-timer-header {
+        padding: 17px;
+    }
+
+    .dev-timer-header-content {
+        flex-direction: column;
+    }
+
+    .dev-timer-intro-card {
+        gap: 12px;
+        padding: 17px;
+    }
+
+    .dev-timer-intro-decoration {
+        display: none;
+    }
+
+    .dev-timer-card-header {
+        padding: 16px;
+    }
+
+    .dev-timer-card-header h4 {
+        font-size: 13px;
+    }
+
+    .dev-timer-current {
+        padding: 15px;
+    }
+
+    .dev-timer-current h3 {
+        font-size: 19px;
+    }
+
+    .dev-timer-actions {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+
+    .dev-timer-cancel-btn,
+    .dev-timer-save-btn {
+        width: 100%;
+    }
+}

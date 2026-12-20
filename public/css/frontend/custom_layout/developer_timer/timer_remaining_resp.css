@@ -1,0 +1,38 @@
+/* =========================================================
+   DEVELOPER TIMER - RESPONSIVE
+========================================================= */
+
+@media (max-width: 575px) {
+    .swal2-container.swal2-top-start {
+        padding: 10px !important;
+    }
+
+    .swal2-popup.dev-timer-toast {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        border-radius: 13px !important;
+    }
+
+    .dev-timer-toast-content {
+        padding: 16px;
+    }
+
+    .dev-timer-countdown {
+        padding: 13px;
+    }
+
+    .dev-timer-countdown-value {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .swal2-popup.dev-timer-toast.swal2-show {
+        animation: none !important;
+    }
+
+    .dev-timer-progress-fill {
+        transition: none !important;
+    }
+}

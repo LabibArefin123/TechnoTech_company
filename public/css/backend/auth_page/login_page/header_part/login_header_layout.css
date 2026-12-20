@@ -5,7 +5,6 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 55px 25px 65px;
     overflow: hidden;
     isolation: isolate;
     background: var(--arch-deep);
@@ -30,12 +29,4 @@
     width: 100%;
     max-width: 390px;
     margin: 0 auto;
-}
-
-.login-security-label {
-    margin-bottom: 27px;
-}
-
-.login-heading p {
-    margin-bottom: 23px;
 }

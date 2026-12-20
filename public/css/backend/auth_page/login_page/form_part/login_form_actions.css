@@ -32,21 +32,3 @@
 .premium-login-btn:hover svg {
     transform: translateX(5px);
 }
-
-.login-security-note {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    margin-top: 18px;
-    color: #96a1a8;
-    font-size: 9px;
-    line-height: 1.6;
-}
-
-.login-security-note svg {
-    width: 15px;
-    height: 15px;
-    color: #4b9b78;
-    flex-shrink: 0;
-}

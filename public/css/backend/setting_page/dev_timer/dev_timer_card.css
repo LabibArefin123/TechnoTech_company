@@ -1,0 +1,148 @@
+/* =========================================
+   SETTINGS CARDS
+========================================= */
+
+.dev-timer-card {
+    overflow: hidden;
+    border: 1px solid #e7ebef;
+    border-radius: 13px;
+    background: #ffffff;
+    box-shadow: 0 5px 22px rgba(25, 45, 65, 0.055);
+    transition: box-shadow 0.25s ease;
+}
+
+.dev-timer-card:hover {
+    box-shadow: 0 9px 28px rgba(25, 45, 65, 0.085);
+}
+
+.dev-timer-card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 23px;
+    border-bottom: 1px solid #edf0f3;
+    background: #ffffff;
+}
+
+.dev-timer-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    background: #edf3f7;
+    color: #315d78;
+    font-size: 18px;
+}
+
+.dev-timer-card-icon.security {
+    background: #f7f1e7;
+    color: #b18a4d;
+}
+
+.dev-timer-card-header h4 {
+    margin: 0 0 5px;
+    color: #1d3448;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.dev-timer-card-header p {
+    margin: 0;
+    color: #8a96a1;
+    font-size: 11px;
+}
+
+.dev-timer-card-body {
+    padding: 24px;
+}
+
+/* Current Duration */
+
+.dev-timer-current {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 19px 21px;
+    margin-bottom: 25px;
+    border: 1px solid #e5edf3;
+    border-radius: 11px;
+    background: linear-gradient(120deg, #f3f7fa, #fafcfd);
+}
+
+.dev-timer-current span {
+    display: block;
+    margin-bottom: 6px;
+    color: #7c8995;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.dev-timer-current h3 {
+    margin: 0;
+    color: #173b55;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.dev-timer-current-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #315d78;
+    box-shadow: 0 3px 10px rgba(30, 55, 75, 0.08);
+    font-size: 19px;
+}
+
+/* Security Information */
+
+.dev-timer-security-list {
+    padding: 7px 22px 15px;
+}
+
+.dev-timer-security-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.dev-timer-security-item:last-child {
+    border-bottom: 0;
+}
+
+.security-item-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+    background: #f2f5f7;
+    color: #315d78;
+    font-size: 13px;
+}
+
+.dev-timer-security-item strong {
+    display: block;
+    margin: 1px 0 5px;
+    color: #304254;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.dev-timer-security-item p {
+    margin: 0;
+    color: #85919c;
+    font-size: 11px;
+    line-height: 1.7;
+}

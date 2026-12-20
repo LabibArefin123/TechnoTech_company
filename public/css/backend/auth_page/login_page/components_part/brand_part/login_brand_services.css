@@ -7,41 +7,6 @@
     margin-bottom: 22px;
 }
 
-.service-item {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    min-height: 42px;
-    padding: 9px 10px;
-    border: 1px solid rgba(255, 255, 255, 0.11);
-    border-radius: 8px;
-    background: rgba(255, 255, 255, 0.055);
-    transition:
-        background 0.3s ease,
-        border-color 0.3s ease,
-        transform 0.3s ease;
-}
-
-.service-item:hover {
-    transform: translateY(-2px);
-    border-color: rgba(200, 166, 106, 0.4);
-    background: rgba(255, 255, 255, 0.1);
-}
-
-.service-item i,
-.service-item svg {
-    flex: 0 0 17px;
-    width: 17px;
-    height: 17px;
-    color: var(--arch-gold);
-}
-
-.service-item span {
-    color: rgba(255, 255, 255, 0.85);
-    font-size: 10px;
-    font-weight: 600;
-}
-
 /* Explore button */
 
 .about-more-btn {

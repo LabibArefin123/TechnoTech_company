@@ -22,6 +22,8 @@
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/image_modal/image_modal_animation.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/image_modal/image_modal_toolbar.css') }}">
 {{-- End of Image Modal CSS --}}
+<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remaining.css') }}">
+<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remaining_responsive.css') }}">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
@@ -73,6 +75,7 @@
 
         {{-- Footer --}}
         @include('frontend.layouts.footer')
+        @include('frontend.components.timer_remaining_modal')
         @include('backend.global_modal.image_modal')
         @hasSection('footer')
             @yield('footer')
@@ -111,9 +114,8 @@
     <script src="{{ asset('js/backend/global_functions/image_modal/image_modal.js') }}"></script>
     <script src="{{ asset('js/backend/global_functions/image_modal/image_modal_info.js') }}"></script>
     <script src="{{ asset('js/backend/global_functions/image_modal/image_modal_load.js') }}"></script>
-    <!-- start of data table format table -->
-    <!-- end of data table format table -->
 
+    <script src="{{ asset('js/backend/developer_timer/timer_remaining.js') }}"></script>
     <!-- start of jquery and bootstrap table -->
     <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
     <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>

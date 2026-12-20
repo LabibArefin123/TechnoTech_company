@@ -578,4 +578,82 @@ class SettingController extends Controller
 
         return redirect()->back()->with('success', 'Debugbar setting updated successfully!');
     }
+
+    public function devTimer()
+    {
+        $user = Auth::user();
+
+        return view('backend.setting_management.setting_menu.security_setting.dev_timer', [
+            'timerLimit' => $user->timer_limit ?? 60,
+        ]);
+    }
+
+    public function updateDevTimer(Request $request)
+    {
+        $validated = $request->validate([
+            'timer_limit' => [
+                'required',
+                'integer',
+                'min:15',
+                'max:480',
+            ],
+        ]);
+
+        Auth::user()->update([
+            'timer_limit' => $validated['timer_limit'],
+        ]);
+
+        return redirect()
+            ->route('settings.dev_timer')
+            ->with('success', 'Developer mode timer settings updated successfully.');
+    }
+
+    public function developerUnlock(Request $request)
+    {
+        $request->validate([
+            'unlock_key' => ['required', 'string', 'max:255'],
+        ]);
+
+        $configuredKey = (string) config('services.developer_mode.unlock_key');
+
+        if (
+            empty($configuredKey) ||
+            !hash_equals($configuredKey, $request->input('unlock_key'))
+        ) {
+            return response()->json([
+                'status' => 'error',
+                'message' => 'Invalid developer access key.',
+            ], 403);
+        }
+
+        $accountEmail = config('services.developer_mode.account_email');
+
+        $developer = User::where('email', $accountEmail)->first();
+
+        if (!$developer) {
+            return response()->json([
+                'status' => 'error',
+                'message' => 'Developer account configuration is invalid.',
+            ], 500);
+        }
+        $timerLimit = max(15, min(480, (int) $developer->timer_limit));
+
+        $startedAt = now();
+        $expiresAt = $startedAt->copy()->addMinutes($timerLimit);
+
+        $request->session()->regenerate();
+
+
+        $request->session()->put([
+            'developer_mode' => true,
+            'developer_mode_started_at' => $startedAt->toIso8601String(),
+            'developer_mode_expires_at' => $expiresAt->toIso8601String(),
+        ]);
+
+        return response()->json([
+            'status' => 'ok',
+            'message' => 'Developer mode activated.',
+            'expires_in' => $timerLimit,
+        ]);
+    }
 }

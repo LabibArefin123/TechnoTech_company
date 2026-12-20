@@ -1,5 +1,3 @@
-{{-- resources/views/setting_management/setting/timeout.blade.php --}}
-
 @extends('adminlte::page')
 
 @section('title', 'Session Timeout / Auto Logout')

@@ -75,6 +75,22 @@
                         </span>
                     </a>
                 </li>
+                
+                <li class="list-group-item">
+                    <a href="{{ route('settings.dev_timer') }}"
+                        class="text-decoration-none text-dark d-flex justify-content-between align-items-center">
+
+                        <div>
+                            <strong>Developer Mode Timer</strong><br>
+                            <small class="text-muted">
+                                Configure developer access duration and expiration.
+                            </small>
+                        </div>
+
+                        <i class="fas fa-chevron-right text-muted"></i>
+
+                    </a>
+                </li>
 
                 <li class="list-group-item setting-info-item">
                     <span class="setting-item-icon security-icon">

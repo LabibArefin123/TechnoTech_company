@@ -21,6 +21,7 @@ class User extends Authenticatable
         'email',
         'username',
         'password',
+        'timer_limit',
         'phone',
         'phone_2',
         'profile_picture',

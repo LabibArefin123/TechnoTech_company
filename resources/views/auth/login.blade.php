@@ -17,11 +17,9 @@
         {{-- Main Login Container --}}
         <main class="login-wrapper">
             <div class="login-glass auth-layout-card" id="sliderContainer">
-
                 @include('auth.custom_login_page.left')
                 @include('auth.custom_login_page.right')
                 @include('auth.custom_login_page.switch')
-
             </div>
         </main>
 

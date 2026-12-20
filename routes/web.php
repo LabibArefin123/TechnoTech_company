@@ -35,8 +35,8 @@ use App\Http\Controllers\SecurityController;
 use App\Http\Controllers\Auth\LoginController;
 use Illuminate\Support\Facades\Auth;
 
-
 /*Public Website Routes*/
+
 Route::get('/', [FrontendController::class, 'index'])->name('welcome');
 Route::get('/contact-us', [FrontendController::class, 'contact'])->name('contact');
 Route::get('/our-project', [FrontendController::class, 'projects'])->name('project');
@@ -118,7 +118,7 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack', '
     Route::resource('roles', RoleController::class);
     Route::resource('permissions', PermissionController::class);
 
-    Route::post('/permissions/delete-selected',[PermissionController::class, 'deleteSelected'])->name('permissions.deleteSelected');
+    Route::post('/permissions/delete-selected', [PermissionController::class, 'deleteSelected'])->name('permissions.deleteSelected');
 
     /* System Users */
     Route::resource('system_users', SystemUserController::class);
@@ -166,4 +166,7 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack', '
     Route::post('/settings/theme/update', [SettingController::class, 'updateTheme'])->name('settings.theme.update');
     Route::get('/settings/debugbar', [SettingController::class, 'debugbar'])->name('settings.debugbar');
     Route::post('/settings/debugbar/update', [SettingController::class, 'updateDebugbar'])->name('settings.debugbar.update');
+    Route::get('/settings/developer-timer', [SettingController::class, 'devTimer'])->name('settings.dev_timer');
+    Route::put('/settings/developer-timer', [SettingController::class, 'updateDevTimer'])->name('settings.dev_timer.update');
+    Route::post('/developer-unlock', [ SettingController::class,  'developerUnlock'])->name('developer.unlock');
 });

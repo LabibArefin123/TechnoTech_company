@@ -1,40 +1,14 @@
 <div class="login-panel">
-
     <div class="login-panel-inner">
-
-        {{-- Login Top Label --}}
-        <div class="login-security-label">
-            <div class="security-indicator">
-                <i data-lucide="lock-keyhole"></i>
-            </div>
-
-            <span>SECURE ACCESS PORTAL</span>
-
-            <div class="security-status">
-                <span></span>
-                Protected
-            </div>
-        </div>
-
         {{-- Heading --}}
         <div class="login-heading">
-
             <span class="login-overline">WELCOME BACK</span>
-
             <h2>Sign in to your <span>workspace.</span></h2>
-
-            <p>
-                Access your engineering management platform
-                with your account credentials.
-            </p>
-
         </div>
 
         {{-- Authentication Form --}}
         <form method="POST" action="{{ route('login') }}" class="premium-login-form">
-
             @csrf
-
             {{-- Username / Email --}}
             <div class="login-field">
 
@@ -110,24 +84,9 @@
 
             {{-- Login Button --}}
             <button type="submit" class="premium-login-btn">
-
                 <span>Sign In to Dashboard</span>
-
                 <i data-lucide="arrow-right"></i>
-
             </button>
-
-            {{-- Security Information --}}
-            <div class="login-security-note">
-
-                <i data-lucide="shield-check"></i>
-
-                <span>
-                    Your credentials are encrypted and securely protected.
-                </span>
-
-            </div>
-
         </form>
 
         {{-- System Problem --}}

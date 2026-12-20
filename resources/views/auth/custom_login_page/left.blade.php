@@ -144,19 +144,4 @@
         </button>
 
     </div>
-
-    {{-- Bottom Trust Information --}}
-    <div class="about-bottom">
-
-        <div class="about-bottom-icon">
-            <i data-lucide="shield-check"></i>
-        </div>
-
-        <div>
-            <strong>Experience You Can Trust</strong>
-            <span>Delivering engineering excellence since 1995.</span>
-        </div>
-
-    </div>
-
 </div>

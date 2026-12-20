@@ -1,0 +1,83 @@
+/* =========================================
+   PAGE LAYOUT
+========================================= */
+
+.dev-timer-content {
+    width: 100%;
+}
+
+.dev-timer-intro-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 150px;
+    padding: 25px 28px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    border: 1px solid #e7edf2;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #ffffff, #f5f8fb);
+    box-shadow: 0 5px 20px rgba(25, 45, 65, 0.045);
+}
+
+.dev-timer-intro-icon {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 58px;
+    height: 58px;
+    border-radius: 15px;
+    background: #eaf1f6;
+    color: #315d78;
+    font-size: 25px;
+}
+
+.dev-timer-intro-content {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+}
+
+.dev-timer-intro-content > span {
+    display: block;
+    margin-bottom: 7px;
+    color: #b18a4d;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.dev-timer-intro-content h4 {
+    margin: 0 0 8px;
+    color: #142b3c;
+    font-size: 19px;
+    font-weight: 750;
+}
+
+.dev-timer-intro-content p {
+    max-width: 600px;
+    margin: 0;
+    color: #73808d;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.dev-timer-intro-decoration {
+    position: absolute;
+    top: 50%;
+    right: 35px;
+    color: rgba(49, 93, 120, 0.055);
+    font-size: 105px;
+    transform: translateY(-50%) rotate(-12deg);
+}
+
+.dev-timer-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
+    align-items: start;
+    gap: 22px;
+}

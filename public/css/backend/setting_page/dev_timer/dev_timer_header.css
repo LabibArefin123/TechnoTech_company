@@ -1,0 +1,88 @@
+/* =========================================
+   DEVELOPER TIMER HEADER
+========================================= */
+
+.dev-timer-page {
+    width: 100%;
+    padding-bottom: 30px;
+    color: #29374a;
+}
+
+.dev-timer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 28px;
+    margin-bottom: 24px;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #142b3c, #315d78);
+    box-shadow: 0 12px 30px rgba(20, 43, 60, 0.15);
+}
+
+.dev-timer-header-content {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.dev-timer-header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #e8c88e;
+    font-size: 23px;
+}
+
+.dev-timer-eyebrow {
+    display: block;
+    margin-bottom: 5px;
+    color: #e1c58f;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.dev-timer-header h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 750;
+}
+
+.dev-timer-header p {
+    margin: 7px 0 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.dev-timer-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    flex-shrink: 0;
+    padding: 11px 17px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff !important;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration: none !important;
+    transition: all 0.25s ease;
+}
+
+.dev-timer-back-btn:hover {
+    border-color: #e1c58f;
+    background: #e1c58f;
+    color: #142b3c !important;
+    transform: translateY(-2px);
+}
