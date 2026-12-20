@@ -10,7 +10,9 @@ Alpine.start();
 // 🔥 IMPORT ALL YOUR CUSTOM JS (NO <script> TAGS)
 
 import "../js/custom_frontend/sweet_alert.js";
-import "../js/custom_frontend/custom_top_bar.js";
+import "./custom_frontend/custom_top_bar/top_bar_1.js";
+import "./custom_frontend/custom_top_bar/top_bar_2.js";
+import "./custom_frontend/custom_top_bar/top_bar_3.js";
 import "../js/custom_frontend/custom_top_map.js";
 import "../js/custom_frontend/custom_top_map_button.js";
 import "../js/custom_frontend/custom_banner.js";
@@ -25,11 +27,11 @@ import "../js/custom_frontend/developer_mode.js";
 // 🔥 SETTINGS MODULE (ES MODULE)
 import "../js/custom_frontend/setting_modal/init.js";
 
-// 🔥 LOGIN PAGE PART 
+// 🔥 LOGIN PAGE PART
 import "../js/custom_frontend/login_page/about.js";
-import "../js/custom_frontend/login_page/problem.js";
+import "./custom_frontend/problem_part/problem.js";
 
-// 🔥 CONTACT PAGE PART 
-import "../js/custom_frontend/contact_page/custom_contact.js"
+// 🔥 CONTACT PAGE PART
+import "../js/custom_frontend/contact_page/custom_contact.js";
 
 console.log("✅ App.js loaded successfully");

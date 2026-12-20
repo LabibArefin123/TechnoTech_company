@@ -1,0 +1,41 @@
+/* =========================================
+   SWITCHER VIEW STATES
+========================================= */
+
+/* Initial state: RIGHT arrow */
+
+.auth-panel-switch .switch-arrow-right {
+    display: block;
+}
+
+.auth-panel-switch .switch-arrow-left {
+    display: none;
+}
+
+/* Company expanded: LEFT arrow */
+
+.auth-layout-card.company-view .auth-panel-switch {
+    left: 50%;
+}
+
+.auth-layout-card.company-view .switch-arrow-right {
+    display: none;
+}
+
+.auth-layout-card.company-view .switch-arrow-left {
+    display: block;
+}
+
+/* Form expanded: RIGHT arrow */
+
+.auth-layout-card.form-view .auth-panel-switch {
+    left: 50%;
+}
+
+.auth-layout-card.form-view .switch-arrow-left {
+    display: none;
+}
+
+.auth-layout-card.form-view .switch-arrow-right {
+    display: block;
+}

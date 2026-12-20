@@ -1,0 +1,69 @@
+/* =========================================
+   AUTH PANEL EXPANSION
+========================================= */
+
+/* Login compatibility */
+
+.login-glass.form-view .login-panel,
+.login-glass.login-view .login-panel {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.login-glass.form-view .about-slider,
+.login-glass.login-view .about-slider {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-35px);
+}
+
+/* Company expanded */
+
+.auth-layout-card.company-view .about-slider {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 42px 55px 32px;
+    opacity: 1;
+}
+
+.auth-layout-card.company-view .login-panel,
+.auth-layout-card.company-view .register-panel {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transform: translateX(35px);
+}
+
+/* Register form expanded */
+
+.register-glass.form-view .about-slider {
+    width: 0;
+    flex: 0 0 0;
+    max-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.register-glass.form-view .register-panel {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    opacity: 1;
+}

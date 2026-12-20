@@ -72,15 +72,14 @@
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_variables.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_layout.css') }}">
     {{-- Login Components Part --}}
+    {{-- Brand Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_brand.css') }}">
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/auth_page/login_page/components_part/login_panel_layout.css') }}">
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/auth_page/login_page/components_part/login_panel_about.css') }}">
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/auth_page/login_page/components_part/login_panel_services.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_panel_form.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_panels.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_layout.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_about.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_services.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_form.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panels.css') }}">
+    {{-- Footer Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_footer.css') }}">
     {{-- Login panel switcher --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_switcher.css') }}">
@@ -89,10 +88,10 @@
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_forms.css') }}">
         {{-- Responsive styles --}}
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_responsive_tablet.css') }}">
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_responsive_mobile.css') }}">
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_responsive_small.css') }}">
-        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_responsive_tiny.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_tablet.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_mobile.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_small.css') }}">
+        <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/resp_part/login_responsive_tiny.css') }}">
     @endif
     {{-- Login Page CSS End --}}
     {{-- Register Page CSS Start --}}

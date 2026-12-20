@@ -1,0 +1,65 @@
+/* =========================================
+   AUTH SWITCHER BASE
+========================================= */
+
+.auth-layout-card {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Switch button */
+
+.auth-panel-switch,
+.login-switch-control {
+    position: absolute;
+    top: 50%;
+    left: 43%;
+    z-index: 30;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+    padding: 0;
+
+    color: var(--arch-deep);
+    background: var(--arch-gold);
+
+    border: 5px solid #fff;
+    border-radius: 50%;
+
+    box-shadow: 0 5px 22px rgba(9, 25, 39, 0.2);
+
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+
+    transition:
+        left 0.75s var(--login-transition),
+        top 0.75s var(--login-transition),
+        background 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.auth-panel-switch:hover {
+    color: #fff;
+    background: var(--arch-blue);
+    box-shadow: 0 8px 26px rgba(9, 25, 39, 0.3);
+    transform: translate(-50%, -50%) scale(1.08);
+}
+
+.auth-panel-switch svg {
+    width: 17px;
+    height: 17px;
+    stroke-width: 2.7;
+}
+
+/* Keyboard accessibility */
+
+.auth-panel-switch:focus-visible {
+    outline: 3px solid rgba(200, 166, 106, 0.5);
+    outline-offset: 4px;
+}
