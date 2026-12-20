@@ -1,0 +1,68 @@
+/* =========================================
+   FOOTER ELEMENTS
+========================================= */
+
+/* Copyright */
+
+.login-footer-copy {
+    color: rgba(235, 242, 247, 0.72);
+}
+
+/* Tagline */
+
+.login-footer-tagline {
+    color: rgba(235, 242, 247, 0.48);
+}
+
+/* Footer Divider */
+
+.footer-divider {
+    flex: 0 0 4px;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: var(--arch-gold);
+
+    box-shadow: 0 0 8px rgba(200, 166, 106, 0.55);
+}
+
+/* =========================================
+   DEVELOPER CREDIT
+========================================= */
+
+.login-footer-credit {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+
+    color: rgba(235, 242, 247, 0.62);
+
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.login-footer-credit strong {
+    color: #e2c58f;
+
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.login-footer-credit:hover,
+.login-footer-credit:focus-visible {
+    color: #ffffff;
+    text-decoration: none;
+    outline: none;
+}
+
+.login-footer-credit:hover strong,
+.login-footer-credit:focus-visible strong {
+    color: #f2d9a9;
+
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

@@ -2,7 +2,7 @@
 
 .about-content.full {
     display: none;
-    max-height: 440px;
+    max-height: 700px;
     padding-right: 8px;
     overflow-y: auto;
     scrollbar-width: thin;

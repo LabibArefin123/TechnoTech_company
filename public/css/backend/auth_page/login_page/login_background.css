@@ -1,11 +1,3 @@
-.architecture-background {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    z-index: -1;
-    pointer-events: none;
-    background: linear-gradient(135deg, #0c1e2c 0%, #18354a 50%, #102737 100%);
-}
 
 .architecture-grid {
     position: absolute;
@@ -22,34 +14,6 @@
         #000 75%,
         transparent
     );
-}
-
-.architecture-glow {
-    position: absolute;
-    width: 550px;
-    height: 550px;
-    border-radius: 50%;
-    filter: blur(100px);
-    opacity: 0.16;
-}
-
-.architecture-glow-one {
-    top: -250px;
-    right: -100px;
-    background: #4f87a7;
-}
-
-.architecture-glow-two {
-    bottom: -300px;
-    left: -100px;
-    background: #c8a66a;
-    opacity: 0.12;
-}
-
-.architecture-icon-layer {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
 }
 
 .floating-architecture-icon {

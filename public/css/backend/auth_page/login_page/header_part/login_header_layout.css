@@ -39,12 +39,3 @@
 .login-heading p {
     margin-bottom: 23px;
 }
-
-.about-content.full {
-    max-height: 390px;
-    scrollbar-width: none;
-}
-
-.about-content.full::-webkit-scrollbar {
-    display: none;
-}

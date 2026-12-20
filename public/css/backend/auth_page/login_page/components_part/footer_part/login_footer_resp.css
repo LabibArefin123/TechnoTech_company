@@ -1,0 +1,21 @@
+/* =========================================
+   RESPONSIVE APPLICATION FOOTER
+========================================= */
+
+@media (max-width: 600px) {
+    .login-footer {
+        right: 12px;
+        bottom: 12px;
+        left: 12px;
+
+        gap: 5px 9px;
+        padding: 9px 12px;
+
+        border-radius: 14px;
+        font-size: 9px;
+    }
+
+    .login-footer-tagline {
+        display: none;
+    }
+}

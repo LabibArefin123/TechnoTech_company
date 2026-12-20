@@ -81,20 +81,18 @@
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/foundation_part/login_layout.css') }}">
     {{-- Login Components Part --}}
     {{-- Brand Part --}}
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_brand.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/brand_part/login_brand.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/brand_part/login_brand.css') }}">
     {{-- Login Panel Part --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_layout.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_about.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_services.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panel_form.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/panel_part/login_panels.css') }}">
     {{-- Footer Part --}}
-    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/login_footer.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/components_part/footer_part/login_footer.css') }}">
     {{-- Login panel switcher --}}
     <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_switcher_part/login_switcher.css') }}">
     {{-- Problem Modal CSS Start --}}
-    <link rel="stylesheet" href="{{ asset('css/frontend/login/header_part/problem_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_form.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_preview.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_resp.css') }}">

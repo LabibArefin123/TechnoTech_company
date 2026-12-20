@@ -59,14 +59,6 @@
 
 /* Company information content */
 
-.about-content.full {
-    max-height: 390px;
-    scrollbar-width: none;
-}
-
-.about-content.full::-webkit-scrollbar {
-    display: none;
-}
 
 /* Short desktop screens */
 

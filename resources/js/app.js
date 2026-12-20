@@ -34,6 +34,4 @@ import "./custom_frontend/problem_part/problem.js";
 // 🔥 CONTACT PAGE PART
 import "../js/custom_frontend/contact_page/custom_contact.js";
 
-import "../js/custom_frontend/switcher_part/login_switcher.js";
-
 console.log("✅ App.js loaded successfully");
