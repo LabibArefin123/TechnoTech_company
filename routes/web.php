@@ -168,5 +168,5 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack', '
     Route::post('/settings/debugbar/update', [SettingController::class, 'updateDebugbar'])->name('settings.debugbar.update');
     Route::get('/settings/developer-timer', [SettingController::class, 'devTimer'])->name('settings.dev_timer');
     Route::put('/settings/developer-timer', [SettingController::class, 'updateDevTimer'])->name('settings.dev_timer.update');
-    Route::post('/developer-unlock', [ SettingController::class,  'developerUnlock'])->name('developer.unlock');
+    Route::post('/developer-unlock', [SettingController::class,  'developerUnlock'])->name('developer.unlock');
 });

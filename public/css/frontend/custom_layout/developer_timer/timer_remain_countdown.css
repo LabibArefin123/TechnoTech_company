@@ -1,0 +1,81 @@
+
+/* =========================================================
+   DEVELOPER TIMER - COUNTDOWN & PROGRESS
+========================================================= */
+
+/* Countdown container */
+
+.dev-timer-countdown {
+    margin-bottom: 15px;
+    padding: 15px 14px;
+    border: 1px solid #e8f0eb;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f6fbf7, #ffffff);
+}
+
+/* Countdown label */
+
+.dev-timer-countdown-label {
+    display: block;
+    margin-bottom: 7px;
+    color: #77858f;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Remaining time */
+
+.dev-timer-countdown-value {
+    display: block;
+    color: #198754;
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Countdown message */
+
+.dev-timer-countdown-message {
+    display: block;
+    margin-top: 6px;
+    color: #78858f;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* Progress header */
+
+.dev-timer-progress-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.dev-timer-progress-header span {
+    color: #71808b;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* Progress track */
+
+.dev-timer-progress-track {
+    width: 100%;
+    height: 6px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e9eeeb;
+}
+
+/* Progress fill */
+
+.dev-timer-progress-fill {
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #198754, #43b77c);
+    transition: width 0.8s linear;
+}

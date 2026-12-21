@@ -1,0 +1,60 @@
+/* =========================================================
+   DEVELOPER TIMER - BASE TOAST
+========================================================= */
+
+.swal2-popup.dev-timer-toast {
+    width: 365px !important;
+    max-width: calc(100vw - 30px) !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(25, 135, 84, 0.18) !important;
+    border-radius: 16px !important;
+    background: #ffffff !important;
+    box-shadow:
+        0 12px 35px rgba(15, 35, 50, 0.16),
+        0 3px 10px rgba(15, 35, 50, 0.06) !important;
+    text-align: left !important;
+}
+
+.swal2-popup.dev-timer-toast.swal2-show {
+    animation: developerTimerSlideIn 0.4s ease-out;
+}
+
+.dev-timer-toast-content {
+    width: 100%;
+    padding: 19px 20px 17px;
+    color: #263746;
+    font-family: inherit;
+}
+
+/* Close button */
+
+.swal2-popup.dev-timer-toast .swal2-close {
+    position: absolute !important;
+    top: 9px !important;
+    right: 9px !important;
+    width: 25px !important;
+    height: 25px !important;
+    color: #9aa5ad !important;
+    font-size: 21px !important;
+    transition: all 0.2s ease;
+}
+
+.swal2-popup.dev-timer-toast .swal2-close:hover {
+    color: #263746 !important;
+    transform: rotate(90deg);
+}
+
+/* Animation */
+
+@keyframes developerTimerSlideIn {
+    from {
+        opacity: 0;
+        transform: translate(-18px, -8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+}

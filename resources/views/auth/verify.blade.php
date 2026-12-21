@@ -6,28 +6,21 @@
 @section('auth-page-class', 'architect-login-page auth-recovery-page auth-verification-page auth-email-verification-page')
 
 @section('auth-right-panel')
-
     <section class="login-panel auth-recovery-panel">
-
         <div class="login-panel-inner">
-
             <div class="auth-form-icon">
                 <i data-lucide="mail-check"></i>
             </div>
 
             <div class="login-heading">
-
                 <span class="login-overline">EMAIL VERIFICATION</span>
-
                 <h2>
                     Verify your <span>email.</span>
                 </h2>
 
                 <p>
-                    One final step to activate your account and get started
-                    with TechnoTech Engineering Ltd.
+                    One final step to activate your account and get started with TechnoTech Engineering Ltd.
                 </p>
-
             </div>
 
             <div class="verification-illustration">
