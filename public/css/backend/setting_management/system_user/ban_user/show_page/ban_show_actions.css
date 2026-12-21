@@ -1,0 +1,15 @@
+
+/* =========================================
+   BAN USER - SHOW ACTIONS
+========================================= */
+
+.ban-show-footer-actions a {
+    cursor: pointer;
+}
+
+.ban-show-back-btn:focus,
+.ban-show-secondary-btn:focus,
+.ban-show-edit-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .12);
+}

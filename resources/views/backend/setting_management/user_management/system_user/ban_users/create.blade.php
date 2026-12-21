@@ -2,17 +2,12 @@
 
 @section('title', 'Ban User')
 
-@section('css')
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_base.css') }}">
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_header.css') }}">
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_fields.css') }}">
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_actions.css') }}">
-    <link rel="stylesheet"
-        href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_resp.css') }}">
+@section('adminlte_css')
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_base.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_fields.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_actions.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_management/system_user/ban_user/form_part/ban_form_resp.css') }}">
 @stop
 
 @section('content_header')

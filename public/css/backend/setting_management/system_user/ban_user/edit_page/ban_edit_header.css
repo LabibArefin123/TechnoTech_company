@@ -1,0 +1,150 @@
+
+/* =========================================
+   BAN USER - EDIT HEADER
+========================================= */
+
+.ban-edit-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 18px;
+    padding: 22px 24px;
+    border: 1px solid #e6edf7;
+    border-radius: 13px;
+    background:
+        radial-gradient(circle at 88% 15%, rgba(59, 130, 246, .09), transparent 28%),
+        linear-gradient(115deg, #fff 0%, #f8fbff 100%);
+    box-shadow: 0 5px 22px rgba(24, 39, 75, .04);
+}
+
+.ban-edit-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    color: #8793a6;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.ban-edit-breadcrumb i {
+    color: #b5c0cf;
+    font-size: 9px;
+}
+
+.ban-edit-breadcrumb a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.ban-edit-breadcrumb a:hover,
+.ban-edit-breadcrumb strong {
+    color: #2563eb;
+}
+
+.ban-edit-eyebrow {
+    display: block;
+    margin-bottom: 6px;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .8px;
+}
+
+.ban-edit-eyebrow i {
+    margin-right: 5px;
+    color: #2563eb;
+}
+
+.ban-edit-header h1 {
+    margin: 0;
+    color: #172033;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -.6px;
+}
+
+.ban-edit-header p {
+    margin: 5px 0 0;
+    color: #7b8799;
+    font-size: 12px;
+}
+
+.ban-edit-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid #dce5f1;
+    border-radius: 7px;
+    background: #fff;
+    color: #52627a !important;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: all .2s ease;
+}
+
+.ban-edit-back-btn:hover {
+    border-color: #bfd4f5;
+    background: #eff6ff;
+    color: #2563eb !important;
+    transform: translateY(-1px);
+}
+
+.ban-edit-user-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+    padding: 17px 21px;
+    border: 1px solid #e3eaf5;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #fff 0%, #f8fbff 100%);
+    box-shadow: 0 4px 18px rgba(24, 39, 75, .035);
+}
+
+.ban-edit-user-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border: 1px solid #dbeafe;
+    border-radius: 11px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 19px;
+}
+
+.ban-edit-user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.ban-edit-user-info > span {
+    color: #8b97a9;
+    font-size: 10px;
+    font-weight: 750;
+    text-transform: uppercase;
+}
+
+.ban-edit-user-info h3 {
+    margin: 3px 0;
+    color: #253148;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.ban-edit-user-info small {
+    color: #7b8799;
+    font-size: 11px;
+}
+
+.ban-edit-user-status {
+    display: flex;
+    justify-content: flex-end;
+}

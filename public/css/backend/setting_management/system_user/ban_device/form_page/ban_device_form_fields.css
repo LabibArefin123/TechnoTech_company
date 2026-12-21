@@ -1,0 +1,135 @@
+
+.bdf-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.bdf-form-group {
+    margin-bottom: 18px;
+}
+
+.bdf-form-group:last-child {
+    margin-bottom: 0;
+}
+
+.bdf-form-group label {
+    display: block;
+    margin-bottom: 7px;
+    color: #46566d;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.bdf-form-group label .required {
+    color: #dc4b58;
+}
+
+.bdf-form-control {
+    width: 100%;
+    min-height: 38px;
+    padding: 8px 11px;
+    color: #34445a;
+    background: #fff;
+    border: 1px solid #dfe5ed;
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.bdf-form-control:focus {
+    border-color: #77a7e7;
+    box-shadow: 0 0 0 3px rgba(52, 120, 212, .09);
+}
+
+.bdf-form-control::placeholder {
+    color: #aab3c0;
+}
+
+textarea.bdf-form-control {
+    min-height: 82px;
+    resize: vertical;
+}
+
+.bdf-form-hint {
+    display: block;
+    margin-top: 5px;
+    color: #9aa4b2;
+    font-size: 10px;
+}
+
+.bdf-form-error {
+    display: block;
+    margin-top: 5px;
+    color: #d94350;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.bdf-form-control.is-invalid {
+    border-color: #dc4b58;
+}
+
+.bdf-select2 + .select2-container {
+    width: 100% !important;
+}
+
+.bdf-page .select2-container--default .select2-selection--single {
+    height: 38px;
+    border: 1px solid #dfe5ed;
+    border-radius: 7px;
+}
+
+.bdf-page .select2-container--default .select2-selection--single .select2-selection__rendered {
+    padding-left: 11px;
+    color: #34445a;
+    font-size: 12px;
+    line-height: 36px;
+}
+
+.bdf-page .select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 36px;
+    right: 5px;
+}
+
+.bdf-page .select2-container--default.select2-container--focus .select2-selection--single,
+.bdf-page .select2-container--default.select2-container--open .select2-selection--single {
+    border-color: #77a7e7;
+    box-shadow: 0 0 0 3px rgba(52, 120, 212, .09);
+}
+
+.bdf-page .select2-dropdown {
+    border-color: #dfe5ed;
+    border-radius: 7px;
+    overflow: hidden;
+    font-size: 12px;
+}
+
+.bdf-page .select2-results__option {
+    padding: 8px 11px;
+}
+
+.bdf-page .select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background: #3478d4;
+}
+
+.bdf-alert {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    color: #8b641c;
+    background: #fff9eb;
+    border: 1px solid #f5e8c8;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.bdf-alert i {
+    margin-top: 2px;
+    font-size: 13px;
+}

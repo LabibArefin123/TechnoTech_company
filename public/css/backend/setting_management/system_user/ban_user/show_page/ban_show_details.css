@@ -1,0 +1,169 @@
+
+/* =========================================
+   BAN USER - SHOW DETAILS
+========================================= */
+
+.ban-show-overview {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+    padding: 19px 22px;
+    border: 1px solid #e3eaf5;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #fff 0%, #f8fbff 100%);
+    box-shadow: 0 4px 18px rgba(24, 39, 75, .035);
+}
+
+.ban-show-user-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 51px;
+    height: 51px;
+    flex: 0 0 51px;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 20px;
+}
+
+.ban-show-user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.ban-show-user-info > span {
+    display: block;
+    margin-bottom: 4px;
+    color: #8b97a9;
+    font-size: 10px;
+    font-weight: 750;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.ban-show-user-info h3 {
+    margin: 0;
+    color: #253148;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.ban-show-user-info small {
+    display: block;
+    margin-top: 5px;
+    color: #7b8799;
+    font-size: 11px;
+}
+
+.ban-show-user-info small i {
+    margin-right: 4px;
+}
+
+.ban-show-overview-status {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.ban-show-field {
+    height: 100%;
+    margin-bottom: 17px;
+}
+
+.ban-show-field label {
+    display: block;
+    margin-bottom: 7px;
+    color: #8490a2;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: .4px;
+    text-transform: uppercase;
+}
+
+.ban-show-value {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 41px;
+    padding: 10px 12px;
+    border: 1px solid #e8edf4;
+    border-radius: 7px;
+    background: #fafbfd;
+    color: #344054;
+    font-size: 12px;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+.ban-show-value > i {
+    flex: 0 0 auto;
+    color: #93a1b5;
+}
+
+.ban-show-status-value {
+    background: #fff;
+}
+
+.ban-show-reason {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    min-height: 75px;
+    padding: 14px;
+    border: 1px solid #e4eaf2;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #5c6b80;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.ban-show-reason > i {
+    padding-top: 3px;
+    color: #5278b8;
+}
+
+.ban-show-secondary-btn,
+.ban-show-edit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 32px;
+    padding: 8px 12px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 750;
+    text-decoration: none !important;
+    transition: all .2s ease;
+}
+
+.ban-show-secondary-btn {
+    border-color: #dce5f1;
+    background: #fff;
+    color: #64748b !important;
+}
+
+.ban-show-secondary-btn:hover {
+    background: #f1f5f9;
+    color: #344054 !important;
+}
+
+.ban-show-edit-btn {
+    border-color: #dbeafe;
+    background: #eff6ff;
+    color: #2563eb !important;
+}
+
+.ban-show-edit-btn:hover {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #fff !important;
+    transform: translateY(-1px);
+}

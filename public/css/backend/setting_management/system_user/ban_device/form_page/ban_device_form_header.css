@@ -1,0 +1,83 @@
+
+.bdf-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 8px 2px 22px;
+    font-family: 'Nunito', sans-serif;
+}
+
+.bdf-header-content {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.bdf-header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    color: #d34b57;
+    background: #fff0f1;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+.bdf-page-header h1 {
+    margin: 0;
+    color: #25354b;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.bdf-page-header p {
+    margin: 4px 0 0;
+    color: #929dad;
+    font-size: 11px;
+}
+
+.bdf-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 5px;
+    color: #98a2b2;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.bdf-breadcrumb i {
+    color: #c0c8d2;
+    font-size: 8px;
+}
+
+.bdf-breadcrumb strong {
+    color: #59677b;
+}
+
+.bdf-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 13px;
+    color: #59677b !important;
+    background: #fff;
+    border: 1px solid #dfe5ed;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none !important;
+    transition: .2s ease;
+}
+
+.bdf-back-btn:hover {
+    color: #2768c7 !important;
+    background: #f5f8fd;
+    border-color: #c9d9ef;
+}

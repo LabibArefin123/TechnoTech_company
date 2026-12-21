@@ -1,0 +1,94 @@
+
+.bd-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.bd-status > span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.bd-status-banned {
+    color: #c83e4b;
+    background: #fff0f1;
+}
+
+.bd-status-banned > span {
+    background: #dc4b58;
+}
+
+.bd-status-allowed {
+    color: #16865e;
+    background: #eaf8f1;
+}
+
+.bd-status-allowed > span {
+    background: #21a574;
+}
+
+.bd-action-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bd-action-group form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.bd-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-size: 11px;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: .18s ease;
+}
+
+.bd-view-btn {
+    color: #3478d4;
+    background: #edf4ff;
+    border-color: #e2edff;
+}
+
+.bd-view-btn:hover {
+    color: #fff;
+    background: #3478d4;
+}
+
+.bd-edit-btn {
+    color: #b77a18;
+    background: #fff7e8;
+    border-color: #f9edcf;
+}
+
+.bd-edit-btn:hover {
+    color: #fff;
+    background: #d99a2b;
+}
+
+.bd-delete-btn {
+    color: #d34b57;
+    background: #fff0f1;
+    border-color: #ffe3e5;
+}
+
+.bd-delete-btn:hover {
+    color: #fff;
+    background: #d94d59;
+}

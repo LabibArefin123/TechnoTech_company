@@ -1,0 +1,48 @@
+
+@media (max-width: 767.98px) {
+    .bdf-form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .bdf-card-body {
+        padding: 16px;
+    }
+
+    .bdf-page-header {
+        align-items: flex-start;
+    }
+
+    .bdf-header-content {
+        align-items: flex-start;
+    }
+
+    .bdf-page-header h1 {
+        font-size: 19px;
+    }
+
+    .bdf-back-btn {
+        width: 100%;
+    }
+
+    .bdf-form-footer {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .bdf-submit-btn,
+    .bdf-cancel-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .bdf-header-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .bdf-breadcrumb {
+        font-size: 9px;
+    }
+}

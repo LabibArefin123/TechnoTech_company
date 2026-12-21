@@ -1,0 +1,54 @@
+
+@media (max-width: 767.98px) {
+    .bd-summary-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .bd-summary-card {
+        padding: 14px 16px;
+    }
+
+    .bd-page-header {
+        align-items: flex-start;
+    }
+
+    .bd-header-content {
+        align-items: flex-start;
+    }
+
+    .bd-header-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+
+    .bd-page-header h1 {
+        font-size: 20px;
+    }
+
+    .bd-add-btn {
+        width: 100%;
+    }
+
+    .bd-table-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 16px;
+    }
+
+    .bd-record-count {
+        align-self: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .bd-breadcrumb {
+        font-size: 10px;
+    }
+
+    .bd-page-header p {
+        max-width: 240px;
+        line-height: 1.5;
+    }
+}

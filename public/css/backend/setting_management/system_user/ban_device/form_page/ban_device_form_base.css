@@ -1,0 +1,72 @@
+
+.bdf-page,
+.bdf-card {
+    font-family: 'Nunito', sans-serif;
+}
+
+.bdf-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    box-shadow: 0 4px 18px rgba(20, 35, 60, .045);
+}
+
+.bdf-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 19px;
+    background: #fbfcfe;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.bdf-card-header h5 {
+    margin: 0;
+    color: #2b3b51;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.bdf-card-header p {
+    margin: 3px 0 0;
+    color: #929dad;
+    font-size: 10px;
+}
+
+.bdf-card-body {
+    padding: 21px;
+}
+
+.bdf-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.bdf-device-icon {
+    color: #3478d4;
+    background: #edf4ff;
+}
+
+.bdf-settings-icon {
+    color: #d34b57;
+    background: #fff0f1;
+}
+
+.bdf-card-accent-device {
+    border-top: 3px solid #3478d4;
+}
+
+.bdf-card-accent-settings {
+    border-top: 3px solid #d34b57;
+}
+
+.bdf-card-accent-device .bdf-card-header {
+    border-top: 0;
+}

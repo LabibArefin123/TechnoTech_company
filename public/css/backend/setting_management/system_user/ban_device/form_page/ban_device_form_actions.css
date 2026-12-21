@@ -1,0 +1,66 @@
+
+.bdf-form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 9px;
+    padding: 16px 20px;
+    background: #fbfcfe;
+    border-top: 1px solid #edf0f4;
+}
+
+.bdf-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 125px;
+    padding: 10px 15px;
+    color: #fff !important;
+    background: #2768c7;
+    border: 1px solid #2768c7;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.bdf-submit-create {
+    background: #20966c;
+    border-color: #20966c;
+}
+
+.bdf-submit-create:hover {
+    background: #167c57;
+    border-color: #167c57;
+}
+
+.bdf-submit-edit {
+    background: #d99a2b;
+    border-color: #d99a2b;
+}
+
+.bdf-submit-edit:hover {
+    background: #bd811b;
+    border-color: #bd811b;
+}
+
+.bdf-cancel-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 14px;
+    color: #647187 !important;
+    background: #fff;
+    border: 1px solid #dfe5ed;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none !important;
+}
+
+.bdf-cancel-btn:hover {
+    background: #f2f4f7;
+}

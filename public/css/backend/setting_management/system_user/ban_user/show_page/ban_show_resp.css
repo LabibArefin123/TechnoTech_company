@@ -1,0 +1,73 @@
+/* =========================================
+   BAN USER - SHOW RESPONSIVE
+========================================= */
+
+@media (max-width: 767.98px) {
+    .ban-show-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .ban-show-heading h1 {
+        font-size: 20px;
+    }
+
+    .ban-show-overview {
+        padding: 16px;
+    }
+
+    .ban-show-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .ban-show-card-body {
+        padding: 18px;
+    }
+
+    .ban-show-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 14px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .ban-show-header {
+        padding: 15px;
+    }
+
+    .ban-show-breadcrumb {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .ban-show-overview {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .ban-show-user-icon {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
+    }
+
+    .ban-show-overview-status {
+        width: 100%;
+        justify-content: flex-start;
+        padding-left: 56px;
+    }
+
+    .ban-show-card-body {
+        padding: 15px;
+    }
+
+    .ban-show-footer-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}

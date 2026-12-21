@@ -118,10 +118,10 @@
     <script src="{{ asset('js/backend/global_functions/image_modal/image_modal_info.js') }}"></script>
     <script src="{{ asset('js/backend/global_functions/image_modal/image_modal_load.js') }}"></script>
 
-    <script src="{{ asset('js/backend/developer_timer/timer_remain_init.js') }}"></script>
     <script src="{{ asset('js/backend/developer_timer/timer_remain_format.js') }}"></script>
     <script src="{{ asset('js/backend/developer_timer/timer_remain_template.js') }}"></script>
     <script src="{{ asset('js/backend/developer_timer/timer_remain_countdown.js') }}"></script>
+    <script src="{{ asset('js/backend/developer_timer/timer_remain_init.js') }}"></script>
     <!-- start of jquery and bootstrap table -->
     <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
     <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>

@@ -150,6 +150,7 @@
         </main>
 
         <!-- MODALS -->
+        @include('frontend.components.timer_remaining_modal')
         @include('frontend.components.quote_modal')
         @include('frontend.components.location_modal_t')
         @include('frontend.components.phone_modal_t')
@@ -182,6 +183,12 @@
         window.appSettings = @json($settings ?? null);
     </script>
     <!-- Google Translate -->
+
+    {{-- Developer Timer --}}
+    <script src="{{ asset('js/backend/developer_timer/timer_remain_format.js') }}"></script>
+    <script src="{{ asset('js/backend/developer_timer/timer_remain_template.js') }}"></script>
+    <script src="{{ asset('js/backend/developer_timer/timer_remain_countdown.js') }}"></script>
+    <script src="{{ asset('js/backend/developer_timer/timer_remain_init.js') }}"></script>
 </body>
 
 </html>

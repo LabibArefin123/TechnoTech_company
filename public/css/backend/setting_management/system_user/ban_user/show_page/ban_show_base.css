@@ -1,0 +1,150 @@
+/* =========================================
+   BAN USER - SHOW BASE
+========================================= */
+
+.ban-show-container {
+    --ban-primary: #2563eb;
+    --ban-text: #172033;
+    --ban-muted: #8490a2;
+    --ban-border: #e8edf4;
+
+    padding: 5px 2px 20px;
+    color: var(--ban-text);
+}
+
+.ban-show-container,
+.ban-show-container * {
+    box-sizing: border-box;
+}
+
+.ban-show-card {
+    overflow: hidden;
+    border: 1px solid var(--ban-border);
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 5px 22px rgba(24, 39, 75, 0.045);
+}
+
+.ban-show-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 23px;
+    border-bottom: 1px solid var(--ban-border);
+}
+
+.ban-show-card-header h3 {
+    margin: 0;
+    color: #172033;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.ban-show-card-header h3 i {
+    margin-right: 7px;
+    color: var(--ban-primary);
+}
+
+.ban-show-card-header p {
+    margin: 5px 0 0;
+    color: var(--ban-muted);
+    font-size: 12px;
+}
+
+.ban-show-card-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 10px;
+    border: 1px solid #e2eaf7;
+    border-radius: 6px;
+    background: #f7faff;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.ban-show-card-tag i {
+    color: #2563eb;
+}
+
+.ban-show-card-body {
+    padding: 23px;
+}
+
+.ban-show-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 23px;
+    border-top: 1px solid #edf0f5;
+    background: #fafbfd;
+    color: #8995a7;
+    font-size: 11px;
+}
+
+.ban-show-card-footer > span i {
+    margin-right: 5px;
+}
+
+.ban-show-footer-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ban-show-section-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 17px;
+    color: #344054;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.ban-show-section-title > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border: 1px solid #dbeafe;
+    border-radius: 7px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 11px;
+}
+
+.ban-show-divider {
+    height: 1px;
+    margin: 23px 0;
+    background: #edf0f5;
+}
+
+.ban-status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 78px;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.ban-status-badge.banned {
+    border: 1px solid #f5d5d5;
+    background: #fff4f4;
+    color: #d14343;
+}
+
+.ban-status-badge.active {
+    border: 1px solid #ccebdc;
+    background: #effaf4;
+    color: #16845a;
+}

@@ -1,32 +1,100 @@
+/* =========================================
+   BAN USER - INDEX ACTIONS
+========================================= */
 
 .ban-unban-form {
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
     margin: 0;
 }
+
 .ban-unban-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 7px;
-    padding: 7px 11px;
+    min-height: 32px;
+    padding: 7px 12px;
     border: 1px solid #fee2e2;
-    border-radius: 8px;
+    border-radius: 7px;
     background: #fff5f5;
     color: #dc2626;
     font-size: 10px;
     font-weight: 800;
     white-space: nowrap;
-    transition: all .22s ease;
+    cursor: pointer;
+    transition: all 0.22s ease;
 }
+
 .ban-unban-btn:hover {
     border-color: #dc2626;
     background: #dc2626;
     color: #fff;
     transform: translateY(-1px);
-    box-shadow: 0 4px 10px rgba(220, 38, 38, .16);
+    box-shadow: 0 4px 10px rgba(220, 38, 38, 0.16);
 }
+
+.ban-unban-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
 .ban-no-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 10px;
+    border: 1px solid #e8edf4;
+    border-radius: 6px;
+    background: #f8fafc;
     color: #a0aabb;
     font-size: 10px;
-    font-weight: 600;
+    font-weight: 650;
+}
+
+/* Optional View / Edit Actions */
+
+.ban-view-btn,
+.ban-edit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 32px;
+    padding: 7px 11px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ban-view-btn {
+    border-color: #dbeafe;
+    background: #eff6ff;
+    color: #2563eb !important;
+}
+
+.ban-view-btn:hover {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #fff !important;
+    transform: translateY(-1px);
+}
+
+.ban-edit-btn {
+    border-color: #d1fae5;
+    background: #ecfdf5;
+    color: #059669 !important;
+}
+
+.ban-edit-btn:hover {
+    border-color: #059669;
+    background: #059669;
+    color: #fff !important;
+    transform: translateY(-1px);
 }

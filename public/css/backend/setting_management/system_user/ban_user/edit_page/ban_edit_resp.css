@@ -1,0 +1,73 @@
+
+/* =========================================
+   BAN USER - EDIT RESPONSIVE
+========================================= */
+
+@media (max-width: 767.98px) {
+    .ban-edit-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .ban-edit-header h1 {
+        font-size: 20px;
+    }
+
+    .ban-edit-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .ban-edit-card-body {
+        padding: 18px;
+    }
+
+    .ban-edit-card-footer {
+        padding: 14px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .ban-edit-header {
+        padding: 15px;
+    }
+
+    .ban-edit-breadcrumb {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .ban-edit-user-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .ban-edit-user-icon {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px;
+    }
+
+    .ban-edit-user-status {
+        width: 100%;
+        justify-content: flex-start;
+        padding-left: 56px;
+    }
+
+    .ban-edit-card-body {
+        padding: 15px;
+    }
+
+    .ban-edit-card-footer {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+
+    .ban-edit-cancel-btn,
+    .ban-edit-submit-btn {
+        width: 100%;
+    }
+}
