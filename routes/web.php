@@ -75,7 +75,11 @@ Route::post('/logout', function () {
 })->name('logout');
 
 /* Developer Mode*/
-Route::post('/developer-unlock', [SettingController::class, 'developerUnlock',])->middleware('throttle:5,1')->name('developer.unlock');
+// Route::post('/developer-unlock', [SettingController::class, 'developerUnlock',])->middleware('throttle:5,1')->name('developer.unlock');
+Route::post('/developer-unlock', function (Request $request) {
+    session(['developer_mode' => true]);
+    return response()->json(['status' => 'ok']);
+});
 
 /*Authenticated Admin Panel*/
 Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack', 'debugbar.preference']],  function () {

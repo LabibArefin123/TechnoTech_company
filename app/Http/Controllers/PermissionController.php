@@ -23,8 +23,21 @@ class PermissionController extends Controller
         );
     }
 
+
     public function store(Request $request)
     {
+        $request->merge([
+            'permissions' => collect($request->input('permissions', []))
+                ->map(
+                    fn($permission) => is_string($permission)
+                        ? trim($permission)
+                        : $permission
+                )
+                ->filter(fn($permission) => is_string($permission) && $permission !== '')
+                ->values()
+                ->all(),
+        ]);
+
         $validated = $request->validate([
             'permissions' => ['required', 'array', 'min:1'],
             'permissions.*' => ['required', 'string', 'max:255', 'distinct'],
@@ -40,12 +53,6 @@ class PermissionController extends Controller
                 &$existingPermissions
             ) {
                 foreach ($validated['permissions'] as $permissionName) {
-                    $permissionName = trim($permissionName);
-
-                    if ($permissionName === '') {
-                        continue;
-                    }
-
                     $permission = Permission::firstOrCreate([
                         'name' => $permissionName,
                         'guard_name' => 'web',
@@ -77,6 +84,7 @@ class PermissionController extends Controller
             ], 500);
         }
     }
+
 
     public function assignPermissionToRole(Request $request)
     {
