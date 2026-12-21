@@ -1,0 +1,55 @@
+
+.bds-page {
+    font-family: 'Nunito', sans-serif;
+}
+
+.bds-overview-card,
+.bds-detail-card,
+.bds-security-notice {
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(20, 35, 60, .035);
+}
+
+.bds-overview-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 23px;
+    margin-bottom: 20px;
+}
+
+.bds-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.bds-detail-card {
+    overflow: hidden;
+}
+
+.bds-card-body {
+    padding: 5px 20px 15px;
+}
+
+.bds-security-notice {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 18px;
+    margin-top: 18px;
+}
+
+.bds-notice-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    font-size: 16px;
+}

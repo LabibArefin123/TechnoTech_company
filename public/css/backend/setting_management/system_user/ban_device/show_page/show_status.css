@@ -1,0 +1,69 @@
+
+.bds-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.bds-status-badge > span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.bds-status-banned {
+    color: #c83e4b;
+    background: #fff0f1;
+}
+
+.bds-status-banned > span {
+    background: #dc4b58;
+}
+
+.bds-status-allowed {
+    color: #16865e;
+    background: #eaf8f1;
+}
+
+.bds-status-allowed > span {
+    background: #21a574;
+}
+
+.bds-inline-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bds-text-banned {
+    color: #d34b57 !important;
+}
+
+.bds-text-allowed {
+    color: #20966c !important;
+}
+
+.bds-notice-banned {
+    background: #fffafb;
+    border-color: #f5dfe2;
+}
+
+.bds-notice-banned .bds-notice-icon {
+    color: #d34b57;
+    background: #fff0f1;
+}
+
+.bds-notice-allowed {
+    background: #fbfefc;
+    border-color: #dcefe5;
+}
+
+.bds-notice-allowed .bds-notice-icon {
+    color: #20966c;
+    background: #eaf8f1;
+}

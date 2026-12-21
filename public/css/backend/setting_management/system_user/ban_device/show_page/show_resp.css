@@ -1,0 +1,76 @@
+@media (max-width: 767.98px) {
+    .bds-page-header {
+        align-items: flex-start;
+    }
+
+    .bds-header-content {
+        align-items: flex-start;
+    }
+
+    .bds-page-header h1 {
+        font-size: 19px;
+    }
+
+    .bds-header-actions {
+        width: 100%;
+    }
+
+    .bds-header-actions a {
+        flex: 1;
+    }
+
+    .bds-overview-card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .bds-overview-status {
+        align-items: flex-start;
+    }
+
+    .bds-details-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bds-device-avatar {
+        width: 49px;
+        height: 49px;
+        font-size: 20px;
+    }
+
+    .bds-overview-info h2 {
+        font-size: 16px;
+    }
+
+    .bds-overview-meta {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .bds-card-header {
+        padding: 14px;
+    }
+
+    .bds-card-body {
+        padding: 5px 14px 12px;
+    }
+
+    .bds-detail-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .bds-detail-item > strong {
+        text-align: left;
+    }
+
+    .bds-security-notice {
+        align-items: flex-start;
+        padding: 13px;
+    }
+}
