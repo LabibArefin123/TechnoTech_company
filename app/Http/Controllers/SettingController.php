@@ -581,11 +581,18 @@ class SettingController extends Controller
 
     public function devTimer()
     {
-        $user = Auth::user();
+        $timerLimit = Auth::user()->timer_limit ?? 60;
 
-        return view('backend.setting_management.setting_menu.security_setting.dev_timer', [
-            'timerLimit' => $user->timer_limit ?? 60,
-        ]);
+        return view(
+            'backend.setting_management.setting_menu.security_setting.dev_timer',
+            [
+                'timerLimit' => $timerLimit,
+                'timerSettingsUnlocked' => session(
+                    'developer_timer_settings_unlocked',
+                    false
+                ),
+            ]
+        );
     }
 
     public function updateDevTimer(Request $request)
@@ -608,17 +615,17 @@ class SettingController extends Controller
             ->with('success', 'Developer mode timer settings updated successfully.');
     }
 
-    public function developerUnlock(Request $request)
+    public function verifyDeveloperTimerKey(Request $request)
     {
-        $request->validate([
-            'unlock_key' => ['required', 'string', 'max:255'],
+        $validated = $request->validate([
+            'unlock_key' => ['required', 'string'],
         ]);
 
-        $configuredKey = (string) config('services.developer_mode.unlock_key');
+        $configuredKey = config('services.developer_mode.unlock_key');
 
         if (
-            empty($configuredKey) ||
-            !hash_equals($configuredKey, $request->input('unlock_key'))
+            !$configuredKey ||
+            !hash_equals($configuredKey, $validated['unlock_key'])
         ) {
             return response()->json([
                 'status' => 'error',
@@ -626,23 +633,38 @@ class SettingController extends Controller
             ], 403);
         }
 
-        $accountEmail = config('services.developer_mode.account_email');
+        $request->session()->put('developer_timer_settings_unlocked', true);
 
-        $developer = User::where('email', $accountEmail)->first();
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Developer timer settings unlocked.',
+        ]);
+    }
 
-        if (!$developer) {
+    public function developerUnlock(Request $request)
+    {
+        $validated = $request->validate([
+            'unlock_key' => ['required', 'string'],
+        ]);
+
+        $configuredKey = config('services.developer_mode.unlock_key');
+
+        if (
+            !$configuredKey ||
+            !hash_equals($configuredKey, $validated['unlock_key'])
+        ) {
             return response()->json([
                 'status' => 'error',
-                'message' => 'Developer account configuration is invalid.',
-            ], 500);
+                'message' => 'Invalid developer access key.',
+            ], 403);
         }
-        $timerLimit = max(15, min(480, (int) $developer->timer_limit));
 
         $startedAt = now();
+        $timerLimit = (int) config('services.developer_mode.default_timer', 60);
+
         $expiresAt = $startedAt->copy()->addMinutes($timerLimit);
 
         $request->session()->regenerate();
-
 
         $request->session()->put([
             'developer_mode' => true,
@@ -651,9 +673,32 @@ class SettingController extends Controller
         ]);
 
         return response()->json([
-            'status' => 'ok',
+            'status' => 'success',
             'message' => 'Developer mode activated.',
-            'expires_in' => $timerLimit,
+            'redirect' => route('login'),
+            'expires_in' => $timerLimit * 60,
+        ]);
+    }
+
+
+    public function disableDeveloperMode(Request $request)
+    {
+        // Only administrators can turn off Developer Mode.
+        abort_unless(
+            $request->user() && $request->user()->hasRole('admin'),
+            403,
+            'You are not authorized to disable Developer Mode.'
+        );
+
+        $request->session()->forget([
+            'developer_mode',
+            'developer_mode_started_at',
+            'developer_mode_expires_at',
+        ]);
+
+        return response()->json([
+            'success' => true,
+            'message' => 'Developer Mode has been turned off successfully.',
         ]);
     }
 }

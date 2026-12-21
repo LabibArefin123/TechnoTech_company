@@ -5,111 +5,100 @@
 (function () {
     "use strict";
 
+    let countdownInterval = null;
+    let expirationTimeout = null;
+    let expirationHandled = false;
+
     window.DeveloperTimerCountdown = {
-        start({ expiresAt, totalDuration }) {
-            let countdownInterval = null;
-            let expirationHandled = false;
+        start({ expiresAt, totalDuration, popup } = {}) {
+            // Prevent duplicate countdown intervals.
+            this.stop();
 
-            Swal.fire({
-                toast: true,
-                position: "top-start",
-                html: window.DeveloperTimerTemplate.getHTML(),
-                width: 365,
-                padding: 0,
-                background: "#ffffff",
-                showConfirmButton: false,
-                showCloseButton: true,
-                allowOutsideClick: false,
-                allowEscapeKey: false,
-                timer: undefined,
+            if (!expiresAt || !popup) {
+                console.error(
+                    "Developer timer: Missing expiry timestamp or popup.",
+                );
+                return;
+            }
 
-                customClass: {
-                    popup: "dev-timer-toast",
-                },
+            expirationHandled = false;
 
-                didOpen: (popup) => {
-                    const countdown = popup.querySelector(
-                        "#developerTimerCountdown",
+            const countdown = popup.querySelector("#developerTimerCountdown");
+
+            const message = popup.querySelector("#developerTimerMessage");
+
+            const progress = popup.querySelector("#developerTimerProgress");
+
+            const percentage = popup.querySelector("#developerTimerPercentage");
+
+            if (!countdown || !message || !progress || !percentage) {
+                console.error("Developer timer: Countdown elements not found.");
+                return;
+            }
+
+            const updateCountdown = () => {
+                const remaining = expiresAt - Date.now();
+
+                if (remaining <= 0) {
+                    if (expirationHandled) return;
+
+                    expirationHandled = true;
+
+                    this.stop();
+
+                    countdown.textContent = "00:00";
+                    message.textContent = "Developer access has expired.";
+                    percentage.textContent = "Expired";
+                    progress.style.width = "0%";
+
+                    expirationTimeout = setTimeout(() => {
+                        Swal.close();
+                        window.location.reload();
+                    }, 1200);
+
+                    return;
+                }
+
+                const formattedTime =
+                    window.DeveloperTimerFormat.formatRemainingTime(remaining);
+
+                countdown.textContent = formattedTime;
+
+                message.textContent = `You have ${formattedTime} remaining.`;
+
+                if (totalDuration > 0) {
+                    const remainingPercentage = Math.max(
+                        0,
+                        Math.min(100, (remaining / totalDuration) * 100),
                     );
 
-                    const message = popup.querySelector(
-                        "#developerTimerMessage",
-                    );
+                    progress.style.width = `${remainingPercentage}%`;
 
-                    const progress = popup.querySelector(
-                        "#developerTimerProgress",
-                    );
+                    percentage.textContent = `${Math.ceil(remainingPercentage)}% remaining`;
+                } else {
+                    progress.style.width = "100%";
+                    percentage.textContent = "Active";
+                }
+            };
 
-                    const percentage = popup.querySelector(
-                        "#developerTimerPercentage",
-                    );
+            // Immediately display the correct remaining time.
+            updateCountdown();
 
-                    const updateCountdown = () => {
-                        const remaining = expiresAt - Date.now();
+            if (!expirationHandled) {
+                countdownInterval = setInterval(updateCountdown, 1000);
+            }
+        },
 
-                        if (remaining <= 0) {
-                            if (expirationHandled) {
-                                return;
-                            }
+        stop() {
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
 
-                            expirationHandled = true;
-
-                            clearInterval(countdownInterval);
-
-                            countdown.textContent = "00:00";
-
-                            message.textContent =
-                                "Developer access has expired.";
-
-                            percentage.textContent = "Expired";
-
-                            progress.style.width = "0%";
-
-                            setTimeout(() => {
-                                Swal.close();
-                                window.location.reload();
-                            }, 1200);
-
-                            return;
-                        }
-
-                        const formattedTime =
-                            window.DeveloperTimerFormat.formatRemainingTime(
-                                remaining,
-                            );
-
-                        countdown.textContent = formattedTime;
-
-                        message.textContent = `You have ${formattedTime} remaining.`;
-
-                        if (totalDuration) {
-                            const remainingPercentage = Math.max(
-                                0,
-                                Math.min(
-                                    100,
-                                    (remaining / totalDuration) * 100,
-                                ),
-                            );
-
-                            progress.style.width = `${remainingPercentage}%`;
-
-                            percentage.textContent = `${Math.ceil(remainingPercentage)}% remaining`;
-                        } else {
-                            progress.style.width = "100%";
-
-                            percentage.textContent = "Active";
-                        }
-                    };
-
-                    updateCountdown();
-
-                    countdownInterval = setInterval(updateCountdown, 1000);
-                },
-
-                willClose: () => {
-                    clearInterval(countdownInterval);
-                },
-            });
+            if (expirationTimeout) {
+                clearTimeout(expirationTimeout);
+                expirationTimeout = null;
+            }
         },
     };
 })();

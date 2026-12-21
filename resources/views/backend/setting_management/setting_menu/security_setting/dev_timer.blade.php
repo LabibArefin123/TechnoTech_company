@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/dev_timer/dev_timer_layout.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/dev_timer/dev_timer_card.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/dev_timer/dev_timer_controls.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/backend/setting_page/dev_timer/dev_timer_unlock.css') }}">
     <link rel="stylesheet" href="{{ asset('css/backend/setting_page/dev_timer/dev_timer_resp.css') }}">
 @stop
 
@@ -84,184 +85,221 @@
 
             </div>
 
-            <div class="dev-timer-grid">
+            {{-- Developer Access Verification --}}
+            @if (!$timerSettingsUnlocked)
+                <div class="dev-timer-unlock-card">
 
-                {{-- Main Settings --}}
-                <div class="dev-timer-card">
-
-                    <div class="dev-timer-card-header">
-                        <div class="dev-timer-card-icon">
-                            <i class="fas fa-hourglass-half"></i>
-                        </div>
-
-                        <div>
-                            <h4>Access Duration</h4>
-                            <p>Set the developer mode expiration time.</p>
-                        </div>
+                    <div class="dev-timer-unlock-icon">
+                        <i class="fas fa-lock"></i>
                     </div>
 
-                    <div class="dev-timer-card-body">
+                    <div class="dev-timer-unlock-content">
+                        <span class="dev-timer-unlock-label">RESTRICTED CONFIGURATION</span>
 
-                        <form action="{{ route('settings.dev_timer.update') }}" method="POST">
+                        <h4>Unlock Developer Settings</h4>
+
+                        <p>
+                            Enter your developer access key to manage the
+                            developer session duration.
+                        </p>
+
+                        <form id="developerTimerUnlockForm">
 
                             @csrf
-                            @method('PUT')
 
-                            <div class="dev-timer-current">
+                            <div class="dev-timer-unlock-input">
+                                <i class="fas fa-key"></i>
 
-                                <div>
-                                    <span>Current Duration</span>
+                                <input type="password" id="developerTimerUnlockKey" name="unlock_key"
+                                    placeholder="Enter developer access key" autocomplete="off" required>
 
-                                    <h3>
-                                        {{ $timerLimit >= 60 ? floor($timerLimit / 60) . ' hour(s)' : $timerLimit . ' minutes' }}
-                                    </h3>
-                                </div>
-
-                                <div class="dev-timer-current-icon">
-                                    <i class="fas fa-stopwatch"></i>
-                                </div>
-
-                            </div>
-
-                            <div class="dev-timer-form-group">
-
-                                <label for="timer_limit">
-                                    Developer Access Duration
-                                    <span>*</span>
-                                </label>
-
-                                <div class="dev-timer-input-wrapper">
-
-                                    <i class="fas fa-clock"></i>
-
-                                    <select name="timer_limit" id="timer_limit"
-                                        class="form-control @error('timer_limit') is-invalid @enderror" required>
-
-                                        @foreach ([15, 30, 60, 120, 180, 240, 360, 480] as $minutes)
-                                            <option value="{{ $minutes }}"
-                                                {{ (int) old('timer_limit', $timerLimit) === $minutes ? 'selected' : '' }}>
-                                                {{ $minutes < 60 ? $minutes . ' Minutes' : $minutes / 60 . ' Hours' }}
-                                            </option>
-                                        @endforeach
-
-                                    </select>
-
-                                </div>
-
-                                @error('timer_limit')
-                                    <small class="text-danger">{{ $message }}</small>
-                                @enderror
-
-                                <small class="dev-timer-help">
-                                    Choose between 15 minutes and 8 hours.
-                                </small>
-
-                            </div>
-
-                            <div class="dev-timer-notice">
-                                <i class="fas fa-info-circle"></i>
-
-                                <p>
-                                    The timer begins after a successful
-                                    developer unlock. Expired sessions will
-                                    no longer be able to access the protected
-                                    login page.
-                                </p>
-                            </div>
-
-                            <div class="dev-timer-actions">
-
-                                <a href="{{ route('settings.index') }}" class="dev-timer-cancel-btn">
-                                    Cancel
-                                </a>
-
-                                <button type="submit" class="dev-timer-save-btn">
-                                    <i class="fas fa-save"></i>
-                                    Save Configuration
+                                <button type="button" id="toggleDeveloperTimerKey">
+                                    <i class="fas fa-eye"></i>
                                 </button>
-
                             </div>
+
+                            <small id="developerTimerUnlockError"></small>
+
+                            <button type="submit" class="dev-timer-unlock-btn">
+                                <i class="fas fa-unlock-alt"></i>
+                                Verify & Unlock Settings
+                            </button>
 
                         </form>
-
                     </div>
 
                 </div>
+            @endif
 
-                {{-- Security Information --}}
-                <div class="dev-timer-card dev-timer-security-card">
+            @if ($timerSettingsUnlocked)
+                <div class="dev-timer-grid">
+                    {{-- Main Settings --}}
+                    <div class="dev-timer-card">
+                        <div class="dev-timer-card-header">
+                            <div class="dev-timer-card-icon">
+                                <i class="fas fa-hourglass-half"></i>
+                            </div>
 
-                    <div class="dev-timer-card-header">
-                        <div class="dev-timer-card-icon security">
-                            <i class="fas fa-lock"></i>
+                            <div>
+                                <h4>Access Duration</h4>
+                                <p>Set the developer mode expiration time.</p>
+                            </div>
                         </div>
 
-                        <div>
-                            <h4>Security Information</h4>
-                            <p>Developer access protection.</p>
+                        <div class="dev-timer-card-body">
+                            <form action="{{ route('settings.dev_timer.update') }}" method="POST">
+                                @csrf
+                                @method('PUT')
+                                <div class="dev-timer-current">
+                                    <div>
+                                        <span>Current Duration</span>
+
+                                        <h3>
+                                            {{ $timerLimit >= 60 ? floor($timerLimit / 60) . ' hour(s)' : $timerLimit . ' minutes' }}
+                                        </h3>
+                                    </div>
+
+                                    <div class="dev-timer-current-icon">
+                                        <i class="fas fa-stopwatch"></i>
+                                    </div>
+                                </div>
+
+                                <div class="dev-timer-form-group">
+                                    <label for="timer_limit">
+                                        Developer Access Duration
+                                        <span>*</span>
+                                    </label>
+
+                                    <div class="dev-timer-input-wrapper">
+                                        <i class="fas fa-clock"></i>
+                                        <select name="timer_limit" id="timer_limit"
+                                            class="form-control @error('timer_limit') is-invalid @enderror" required>
+
+                                            @foreach ([15, 30, 60, 120, 180, 240, 360, 480] as $minutes)
+                                                <option value="{{ $minutes }}"
+                                                    {{ (int) old('timer_limit', $timerLimit) === $minutes ? 'selected' : '' }}>
+                                                    {{ $minutes < 60 ? $minutes . ' Minutes' : $minutes / 60 . ' Hours' }}
+                                                </option>
+                                            @endforeach
+
+                                        </select>
+                                    </div>
+
+                                    @error('timer_limit')
+                                        <small class="text-danger">{{ $message }}</small>
+                                    @enderror
+
+                                    <small class="dev-timer-help">
+                                        Choose between 15 minutes and 8 hours.
+                                    </small>
+                                </div>
+
+                                <div class="dev-timer-notice">
+                                    <i class="fas fa-info-circle"></i>
+
+                                    <p>
+                                        The timer begins after a successful
+                                        developer unlock. Expired sessions will
+                                        no longer be able to access the protected
+                                        login page.
+                                    </p>
+                                </div>
+
+                                <div class="dev-timer-actions">
+                                    <a href="{{ route('settings.index') }}" class="dev-timer-cancel-btn">
+                                        Cancel
+                                    </a>
+
+                                    <button type="submit" class="dev-timer-save-btn">
+                                        <i class="fas fa-save"></i>
+                                        Save Configuration
+                                    </button>
+                                </div>
+                            </form>
                         </div>
                     </div>
 
-                    <div class="dev-timer-security-list">
-
-                        <div class="dev-timer-security-item">
-                            <div class="security-item-icon">
-                                <i class="fas fa-key"></i>
+                    {{-- Security Information --}}
+                    <div class="dev-timer-card dev-timer-security-card">
+                        <div class="dev-timer-card-header">
+                            <div class="dev-timer-card-icon security">
+                                <i class="fas fa-lock"></i>
                             </div>
 
                             <div>
-                                <strong>Secret Key Required</strong>
-                                <p>
-                                    Developer access requires the configured
-                                    secret key.
-                                </p>
+                                <h4>Security Information</h4>
+                                <p>Developer access protection.</p>
                             </div>
                         </div>
 
-                        <div class="dev-timer-security-item">
-                            <div class="security-item-icon">
-                                <i class="fas fa-shield-alt"></i>
+                        <div class="dev-timer-security-list">
+                            <div class="dev-timer-security-item">
+                                <div class="security-item-icon">
+                                    <i class="fas fa-key"></i>
+                                </div>
+
+                                <div>
+                                    <strong>Secret Key Required</strong>
+                                    <p>
+                                        Developer access requires the configured
+                                        secret key.
+                                    </p>
+                                </div>
                             </div>
 
-                            <div>
-                                <strong>Attempt Protection</strong>
-                                <p>
-                                    Unlock attempts are rate-limited to reduce
-                                    unauthorized access attempts.
-                                </p>
-                            </div>
-                        </div>
+                            <div class="dev-timer-security-item">
+                                <div class="security-item-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
 
-                        <div class="dev-timer-security-item">
-                            <div class="security-item-icon">
-                                <i class="fas fa-hourglass-end"></i>
-                            </div>
-
-                            <div>
-                                <strong>Automatic Expiration</strong>
-                                <p>
-                                    Developer access expires when the
-                                    configured duration is reached.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="dev-timer-security-item">
-                            <div class="security-item-icon">
-                                <i class="fas fa-user-shield"></i>
+                                <div>
+                                    <strong>Attempt Protection</strong>
+                                    <p>
+                                        Unlock attempts are rate-limited to reduce
+                                        unauthorized access attempts.
+                                    </p>
+                                </div>
                             </div>
 
-                            <div>
-                                <strong>Dedicated Developer Account</strong>
-                                <p>
-                                    The timer is managed through the configured
-                                    developer account.
-                                </p>
+                            <div class="dev-timer-security-item">
+                                <div class="security-item-icon">
+                                    <i class="fas fa-hourglass-end"></i>
+                                </div>
+
+                                <div>
+                                    <strong>Automatic Expiration</strong>
+                                    <p>
+                                        Developer access expires when the
+                                        configured duration is reached.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="dev-timer-security-item">
+                                <div class="security-item-icon">
+                                    <i class="fas fa-user-shield"></i>
+                                </div>
+
+                                <div>
+                                    <strong>Dedicated Developer Account</strong>
+                                    <p>
+                                        The timer is managed through the configured
+                                        developer account.
+                                    </p>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
+            @endif
         </div>
     </div>
 @stop
+@push('js')
+    <script>
+        window.developerTimerUnlockUrl =
+            @json(route('settings.dev_timer.verify'));
+    </script>
+
+    <script src="{{ asset('js/backend/developer_timer/dev_timer_unlock.js') }}"></script>
+@endpush

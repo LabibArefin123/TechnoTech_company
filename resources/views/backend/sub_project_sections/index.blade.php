@@ -215,7 +215,10 @@
                                         </a>
 
                                         <form action="{{ route('sub_project_sections.destroy', $group['id']) }}"
-                                            method="POST" class="d-inline delete-form">
+                                            method="POST" class="js-delete-confirm d-inline"
+                                            data-confirm-title="Delete Project?"
+                                            data-confirm-message="Are you sure you want to delete this project? This action cannot be undone."
+                                            data-confirm-button="Yes, Delete">
                                             @csrf
                                             @method('DELETE')
 

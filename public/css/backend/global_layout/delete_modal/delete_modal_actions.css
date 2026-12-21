@@ -1,0 +1,69 @@
+
+.dc-modal-footer {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 22px 23px;
+    border: 0;
+}
+
+.dc-btn {
+    min-width: 112px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 17px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.dc-btn-cancel {
+    border-color: #e2e8f0;
+    background: #ffffff;
+    color: #64748b;
+}
+
+.dc-btn-cancel:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+}
+
+.dc-btn-delete {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.dc-btn-delete:hover {
+    background: #b91c1c;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.2);
+}
+
+.dc-btn:focus-visible {
+    outline: 3px solid rgba(220, 38, 38, 0.2);
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    .dc-modal-header {
+        padding: 16px;
+    }
+
+    .dc-modal-body {
+        padding: 24px 18px;
+    }
+
+    .dc-modal-footer {
+        padding: 0 16px 20px;
+    }
+
+    .dc-btn {
+        min-width: 0;
+        flex: 1;
+    }
+}

@@ -39,5 +39,8 @@ return [
         'key' => env('OPENAI_API_KEY'),
     ],
 
-
+    'developer_mode' => [
+        'unlock_key' => env('DEVELOPER_MODE_UNLOCK_KEY'),
+        'default_timer' => (int) env('DEVELOPER_MODE_DEFAULT_TIMER', 60),
+    ],
 ];

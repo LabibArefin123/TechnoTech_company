@@ -180,8 +180,10 @@
                                     </a>
 
                                     <form action="{{ route('organizations.destroy', $organization->id) }}" method="POST"
-                                        class="organization-delete-form"
-                                        onsubmit="return confirm('Are you sure you want to delete this organization?');">
+                                        class="organization-delete-form js-delete-confirm d-inline"
+                                        data-confirm-title="Delete Organization?"
+                                        data-confirm-message="Are you sure you want to delete this organization? This action cannot be undone."
+                                        data-confirm-button="Yes, Delete">
 
                                         @csrf
                                         @method('DELETE')

@@ -1,0 +1,33 @@
+
+.dc-modal-body {
+    padding: 28px 25px 24px;
+    text-align: center;
+}
+
+.dc-warning-icon {
+    width: 66px;
+    height: 66px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 17px;
+    border-radius: 50%;
+    background: #fff1f1;
+    color: #dc2626;
+    font-size: 27px;
+}
+
+.dc-modal-body h5 {
+    margin: 0 0 9px;
+    color: #1e293b;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.dc-modal-body p {
+    max-width: 340px;
+    margin: 0 auto;
+    color: #788497;
+    font-size: 13px;
+    line-height: 1.7;
+}

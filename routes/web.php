@@ -75,10 +75,7 @@ Route::post('/logout', function () {
 })->name('logout');
 
 /* Developer Mode*/
-Route::post('/developer-unlock', function (Request $request) {
-    session(['developer_mode' => true]);
-    return response()->json(['status' => 'ok']);
-});
+Route::post('/developer-unlock', [SettingController::class, 'developerUnlock',])->middleware('throttle:5,1')->name('developer.unlock');
 
 /*Authenticated Admin Panel*/
 Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack', 'debugbar.preference']],  function () {
@@ -167,4 +164,6 @@ Route::group(['middleware' => ['auth', 'check_banned_device', 'detect.attack', '
     Route::post('/settings/debugbar/update', [SettingController::class, 'updateDebugbar'])->name('settings.debugbar.update');
     Route::get('/settings/developer-timer', [SettingController::class, 'devTimer'])->name('settings.dev_timer');
     Route::put('/settings/developer-timer', [SettingController::class, 'updateDevTimer'])->name('settings.dev_timer.update');
+    Route::post('/settings/developer-timer/verify', [SettingController::class, 'verifyDeveloperTimerKey'])->middleware('throttle:5,1')->name('settings.dev_timer.verify');
+    Route::post('/developer/disable', [SettingController::class,'disableDeveloperMode'])->middleware(['auth', 'role:admin'])->name('developer.disable');
 });

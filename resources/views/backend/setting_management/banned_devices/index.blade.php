@@ -163,7 +163,10 @@
                                     </a>
 
                                     <form action="{{ route('banned_devices.destroy', $device->id) }}" method="POST"
-                                        onsubmit="return confirm('Are you sure you want to delete this device?');">
+                                        class="js-delete-confirm d-inline"
+                                        data-confirm-title="Delete Banned Device?"
+                                        data-confirm-message="Are you sure you want to delete this device? This action cannot be undone."
+                                        data-confirm-button="Yes, Delete">
                                         @csrf
                                         @method('DELETE')
 

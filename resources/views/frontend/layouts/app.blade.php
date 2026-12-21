@@ -100,6 +100,13 @@
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_preview.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend/login/problem_resp.css') }}">
     {{-- Problem Modal CSS End --}}
+    {{-- Dev Timer CSS Start --}}
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_base.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_header.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_countdown.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_footer.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_responsive.css') }}">
+    {{-- Dev Timer CSS End --}}
     @if (request()->routeIs(['login']))
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/login_background.css') }}">
         <link rel="stylesheet" href="{{ asset('css/backend/auth_page/login_page/form_part/login_forms.css') }}">

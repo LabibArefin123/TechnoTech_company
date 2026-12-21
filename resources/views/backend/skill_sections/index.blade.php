@@ -176,7 +176,10 @@
                                                 <i class="fas fa-edit"></i>
                                             </a>
                                             <form action="{{ route('skill_sections.destroy', $skill->id) }}" method="POST"
-                                                class="skill-delete-form">
+                                                class="skill-delete-form js-delete-confirm d-inline"
+                                                data-confirm-title="Delete Skill?"
+                                                data-confirm-message="Are you sure you want to delete this skill? This action cannot be undone."
+                                                data-confirm-button="Yes, Delete">
                                                 @csrf
                                                 @method('DELETE')
 

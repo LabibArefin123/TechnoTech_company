@@ -75,7 +75,9 @@
                                     <div class="user-profile-cell">
                                         <img src="{{ asset($user->profile_picture ?: 'uploads/images/default.jpg') }}"
                                             alt="{{ $user->name }}" class="user-profile-image"
-                                            onerror="this.onerror=null;this.src='{{ asset('uploads/images/default.jpg') }}';">
+                                           
+                                            data-global-image="{{ asset($user->profile_picture) }}"
+                                            data-caption="{{ $user->name }}">
                                     </div>
                                 </td>
 
@@ -146,15 +148,13 @@
                                         @endif
                                         @if (auth()->user()->hasRole('admin'))
                                             <form action="{{ route('system_users.destroy', $user->id) }}" method="POST"
-                                                class="user-delete-form"
-                                                onsubmit="return confirm('Are you sure you want to delete {{ addslashes($user->name) }}? This action cannot be undone.');">
-
+                                                class="user-delete-form  js-delete-confirm d-inline"
+                                                data-confirm-title="Delete User?"
+                                                data-confirm-message="Are you sure you want to delete this user? This action cannot be undone."
+                                                data-confirm-button="Yes, Delete">
                                                 @csrf
                                                 @method('DELETE')
-
-                                                <button type="submit" class="user-action-btn user-delete-btn"
-                                                    title="Delete User">
-
+                                                <button type="submit" class="user-action-btn">
                                                     <i class="fas fa-trash-alt"></i>
                                                 </button>
                                             </form>

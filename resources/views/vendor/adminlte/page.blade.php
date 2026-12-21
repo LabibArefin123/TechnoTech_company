@@ -22,11 +22,16 @@
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/image_modal/image_modal_animation.css') }}">
 <link rel="stylesheet" href="{{ asset('css/backend/global_layout/image_modal/image_modal_toolbar.css') }}">
 {{-- End of Image Modal CSS --}}
-<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remaining_base.css') }}">
-<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remaining_header.css') }}">
-<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remaining_countdown.css') }}">
-<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remaining_footer.css') }}">
-<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remaining_responsive.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/delete_modal/delete_modal_base.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/delete_modal/delete_modal_header.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/delete_modal/delete_modal_body.css') }}">
+<link rel="stylesheet" href="{{ asset('css/backend/global_layout/delete_modal/delete_modal_actions.css') }}">
+
+<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_base.css') }}">
+<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_header.css') }}">
+<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_countdown.css') }}">
+<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_footer.css') }}">
+<link rel="stylesheet" href="{{ asset('css/frontend/custom_layout/developer_timer/timer_remain_responsive.css') }}">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
@@ -52,6 +57,7 @@
             @include('backend.skeleton.adminlte_skeleton')
         </div>
         @include('backend.global_modal.confirm')
+        @include('backend.global_modal.delete_confirm_modal')
         {{-- Preloader --}}
         @if ($preloaderHelper->isPreloaderEnabled())
             @include('adminlte::partials.common.preloader')
@@ -108,6 +114,7 @@
         };
     </script>
     <script src="{{ asset('js/backend/page/global_search.js') }}"></script>
+    <script src="{{ asset('js/backend/page/delete_confirm.js') }}"></script>
     <script src="{{ asset('js/backend/page/login_logout.js') }}"></script>
     <script src="{{ asset('js/backend/page/notification.js') }}"></script>
     <script src="{{ asset('js/backend/page/confirm_leave.js') }}"></script>

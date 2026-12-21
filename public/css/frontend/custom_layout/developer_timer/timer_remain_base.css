@@ -2,42 +2,87 @@
    DEVELOPER TIMER - BASE TOAST
 ========================================================= */
 
-.swal2-popup.dev-timer-toast {
+.swal2-container.swal2-top-end {
+    position: fixed !important;
+
+    top: 18px !important;
+    right: 18px !important;
+    bottom: auto !important;
+    left: auto !important;
+
+    display: block !important;
+
     width: 365px !important;
     max-width: calc(100vw - 30px) !important;
+
     padding: 0 !important;
+    overflow: visible !important;
+
+    pointer-events: none !important;
+    z-index: 99999 !important;
+}
+
+.swal2-popup.dev-timer-toast {
+    position: relative !important;
+
+    width: 365px !important;
+    max-width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
     overflow: hidden !important;
+
     border: 1px solid rgba(25, 135, 84, 0.18) !important;
     border-radius: 16px !important;
+
     background: #ffffff !important;
+
     box-shadow:
         0 12px 35px rgba(15, 35, 50, 0.16),
         0 3px 10px rgba(15, 35, 50, 0.06) !important;
+
     text-align: left !important;
+
+    transform-origin: right center;
+    will-change: transform, opacity;
+
+    pointer-events: auto !important;
 }
 
-.swal2-popup.dev-timer-toast.swal2-show {
-    animation: developerTimerSlideIn 0.4s ease-out;
-}
+/* =========================================================
+   TIMER CONTENT
+========================================================= */
 
 .dev-timer-toast-content {
     width: 100%;
     padding: 19px 20px 17px;
+
     color: #263746;
     font-family: inherit;
 }
 
-/* Close button */
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
 
 .swal2-popup.dev-timer-toast .swal2-close {
     position: absolute !important;
+
     top: 9px !important;
     right: 9px !important;
+
     width: 25px !important;
     height: 25px !important;
+
     color: #9aa5ad !important;
     font-size: 21px !important;
-    transition: all 0.2s ease;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease !important;
+
+    z-index: 5;
 }
 
 .swal2-popup.dev-timer-toast .swal2-close:hover {
@@ -45,16 +90,201 @@
     transform: rotate(90deg);
 }
 
-/* Animation */
+/* =========================================================
+   OPEN - SLIDE FROM RIGHT TO LEFT
+========================================================= */
 
-@keyframes developerTimerSlideIn {
+@keyframes devTimerSlideIn {
     from {
         opacity: 0;
-        transform: translate(-18px, -8px);
+        transform: translateX(110%);
     }
 
     to {
         opacity: 1;
-        transform: translate(0, 0);
+        transform: translateX(0);
+    }
+}
+
+.dev-timer-slide-in {
+    animation: devTimerSlideIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+}
+
+/* =========================================================
+   CLOSE - SLIDE FROM LEFT TO RIGHT
+========================================================= */
+
+@keyframes devTimerSlideOut {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(110%);
+    }
+}
+
+.dev-timer-slide-out {
+    animation: devTimerSlideOut 0.38s cubic-bezier(0.55, 0, 1, 0.45) both !important;
+}
+
+/* =========================================================
+   REOPEN BUTTON
+========================================================= */
+
+.dev-timer-reopen {
+    position: fixed;
+
+    top: 22px;
+    right: 0;
+
+    z-index: 99998;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 45px;
+    padding: 0 15px 0 13px;
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-right: 0;
+
+    border-radius: 12px 0 0 12px;
+
+    background: linear-gradient(135deg, #142b3c, #315d78);
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+
+    box-shadow: 0 5px 20px rgba(12, 30, 44, 0.22);
+
+    cursor: pointer;
+
+    animation: devTimerReopenIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+    transition:
+        padding 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.dev-timer-reopen:hover {
+    padding-right: 19px;
+
+    background: linear-gradient(135deg, #1d3c52, #3c708e);
+
+    box-shadow: 0 7px 24px rgba(12, 30, 44, 0.3);
+
+    color: #ffffff;
+}
+
+.dev-timer-reopen > i:first-child {
+    font-size: 15px;
+}
+
+.dev-timer-reopen-arrow {
+    margin-left: 3px;
+    font-size: 10px;
+    opacity: 0.75;
+}
+
+
+.dev-timer-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+    padding-top: 13px;
+    border-top: 1px solid #edf0f4;
+}
+
+.dev-timer-disable-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid #f1c7c7;
+    border-radius: 8px;
+    background: #fff5f5;
+    color: #c0392b;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.dev-timer-disable-btn:hover {
+    background: #c0392b;
+    border-color: #c0392b;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.dev-timer-disable-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
+    transform: none;
+}
+
+.dev-timer-error-message {
+    margin-top: 9px;
+    color: #c0392b;
+    font-size: 11px;
+    text-align: right;
+}
+
+@keyframes devTimerReopenIn {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 575px) {
+    .swal2-container.swal2-top-end {
+        top: 10px !important;
+        right: 10px !important;
+
+        width: calc(100vw - 20px) !important;
+        max-width: none !important;
+    }
+
+    .swal2-popup.dev-timer-toast {
+        width: 100% !important;
+        max-width: 365px !important;
+        margin-left: auto !important;
+    }
+
+    .dev-timer-reopen {
+        top: 12px;
+        min-height: 42px;
+        font-size: 11px;
+    }
+}
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .dev-timer-slide-in,
+    .dev-timer-slide-out,
+    .dev-timer-reopen {
+        animation-duration: 0.01ms !important;
     }
 }
