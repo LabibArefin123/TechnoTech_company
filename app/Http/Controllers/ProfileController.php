@@ -81,7 +81,6 @@ class ProfileController extends Controller
             $user->update(['profile_picture' => 'images/profile_pictures/' . $filename]);
         }
 
-        return redirect()->route('user_profile_show')->with('success', 'Profile updated successfully.');
+        return redirect()->route('system_users.user_profile_show')->with('success', 'Profile updated successfully.');
     }
-
 }

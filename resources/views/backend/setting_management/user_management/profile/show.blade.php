@@ -20,7 +20,7 @@
             <p>Manage your personal information and account details.</p>
         </div>
 
-        <a href="{{ route('user_profile_edit') }}" class="btn profile-edit-btn" id="editProfileBtn">
+        <a href="{{ route('system_users.user_profile_edit') }}" class="btn profile-edit-btn" id="editProfileBtn">
             <i class="fas fa-pen-to-square"></i>
             <span>Edit Profile</span>
         </a>
@@ -232,7 +232,7 @@
                             Your personal information is protected.
                         </span>
 
-                        <a href="{{ route('user_profile_edit') }}">
+                        <a href="{{ route('system_users.user_profile_edit') }}">
                             Update Information
                             <i class="fas fa-arrow-right"></i>
                         </a>
@@ -290,7 +290,7 @@
                         </div>
                     </div>
 
-                    <a href="{{ route('user_profile_edit') }}" class="completion-edit-btn">
+                    <a href="{{ route('system_users.user_profile_edit') }}" class="completion-edit-btn">
                         <i class="fas fa-edit"></i>
                         Complete Your Profile
                     </a>

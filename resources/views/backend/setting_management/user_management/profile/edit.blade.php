@@ -21,7 +21,7 @@
             <p>Update your personal information, profile picture, and account password.</p>
         </div>
 
-        <a href="{{ route('user_profile_show') }}" class="edit-back-btn">
+        <a href="{{ route('system_users.user_profile_show') }}" class="edit-back-btn">
             <i class="fas fa-arrow-left"></i>
             <span>Back to Profile</span>
         </a>
@@ -56,7 +56,7 @@
         @endif
 
 
-        <form action="{{ route('user_profile_update') }}" method="POST" enctype="multipart/form-data"
+        <form action="{{ route('system_users.user_profile_update') }}" method="POST" enctype="multipart/form-data"
             id="profileUpdateForm" novalidate>
 
             @csrf
@@ -369,7 +369,7 @@
                     {{-- Form Actions --}}
                     <div class="edit-form-actions">
 
-                        <a href="{{ route('user_profile_show') }}" class="cancel-edit-btn">
+                        <a href="{{ route('system_users.user_profile_show') }}" class="cancel-edit-btn">
                             <i class="fas fa-times"></i>
                             Cancel
                         </a>
